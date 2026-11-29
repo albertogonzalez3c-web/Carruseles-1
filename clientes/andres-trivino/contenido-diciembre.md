@@ -10,7 +10,7 @@
 - **(apta anuncio)** = la versión de anuncio "sígueme" va solo con clips tuyos (sin antes/después) y con el gancho marcado, que ya cumple Meta: primera persona o "la mayoría", sin preguntar por el cuerpo de quien mira.
 - Clientes de 60 o más: primero el visto bueno de su médico; tú hablas de hábitos y entreno, nunca de salud.
 
-**Reparto (50):** 26 voces en off (13 sobre casos, 13 de mecanismo, rol de entrenador y objeciones, 6 aptas anuncio) · 6 yapping · 3 green screen · 15 carruseles (8 conexión · 7 valor). Sesión del domingo: lees las voces de la semana, 1–2 yapping y, cada 2 semanas, el green screen.
+**Reparto (50):** 24 voces en off (13 sobre casos, 11 de mecanismo, rol de entrenador y objeciones; 6 aptas anuncio) · 6 yapping · 3 green screen · 17 carruseles (9 conexión · 8 valor; mínimo 3 por semana). Sesión del domingo: lees las voces de la semana, 1–2 yapping y, cada 2 semanas, el green screen.
 
 | Nº | Semana | Formato | Título | Ángulo |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@
 | 05 | S1 | Yapping | Si fueras mi cliente el día de la cena de empresa | Rol entrenador |
 | 06 | S1 | Carrusel valor | La cena de empresa cuando trabajas todo el día | Comer trabajando |
 | 07 | S1 | Voz en off | El mes de más horas: el plan mínimo | Caso «varios trabajos» |
-| 08 | S1 | Voz en off | El check-in del puente | Rol entrenador / 31/31 |
+| 08 | S1 | Carrusel valor | El check-in del puente | Rol entrenador / 31/31 |
 | 09 | S1 | Green screen | Desmonto: "reto de 30 días para empezar el año" | Solo no lo consigues |
 | 10 | S1 | Voz en off | Si a los 64 no era tarde, en diciembre tampoco | Caso «64 años» · Nunca es tarde |
 | 11 | S2 (7–13 dic) | Voz en off | 22 kilos en 6 meses no se hacen sin semanas malas | Caso Bryan Torres |
@@ -40,7 +40,7 @@
 | 24 | S3 | Carrusel valor | Comer fuera toda la semana sin cargártela | Comer trabajando |
 | 25 | S3 | Voz en off | El miedo de pagar y que no funcione | Garantía (apta anuncio) |
 | 26 | S3 | Voz en off | Cuando el estrés te quita el hambre | Caso «ganar peso» |
-| 27 | S3 | Voz en off | Respondo el check-in de alguien que hoy ha tenido cena | Rol entrenador |
+| 27 | S3 | Carrusel conexión | Respondo el check-in de alguien que hoy ha tenido cena | Rol entrenador |
 | 28 | S3 | Carrusel conexión | Mi día como entrenador online en diciembre | Día a día |
 | 29 | S3 | Voz en off | Mantener en diciembre también es avanzar | Caso «ya entrenaba» |
 | 30 | S3 | Yapping | "Lo retomo en enero": lo que le contesto | Objeciones |
@@ -211,20 +211,19 @@ Cuatro historias al día, una por bloque, 10 minutos en total. Todo lo que respo
 **Cierre / CTA:** Escríbeme CAMBIO y lo montamos con tu horario.
 **Pie de post:** El mes en que más trabajas no es el mes de dejarlo. Es el mes del plan mínimo: lo que quepa, y un check-in cada noche.
 
-### 08 · Semana 1 · VOZ EN OFF — "El check-in del puente"
+### 08 · Semana 1 · CARRUSEL VALOR — "El check-in del puente"
 **Ángulo:** Rol de entrenador / 31/31 — "En el puente me desconecto de todo."
 **Mensaje central:** Los días de fiesta también tienen check-in, aunque sea para decir "hoy descanso".
-**Ganchos:**
-1. "Puente de diciembre. Mis clientes me siguen escribiendo. Te enseño por qué."
-2. "El puente es donde más gente se desconecta. Y el lunes no vuelve."
-3. "Así es un check-in en un día de fiesta."
-**Guion:**
-> Del 5 al 8 muchos tenéis puente. Y es donde más gente se desconecta del todo.
-> Mis clientes me escriben igual. No para contarme un día perfecto.
-> "Hoy comida familiar, 8.000 pasos, sin entreno." Y yo contesto: "Perfecto. Mañana toca".
-> Un día de fiesta no rompe nada. Cuatro días sin hablar con nadie, sí.
-> Por eso el check-in no descansa: es un minuto.
-**Cierre / CTA:** Sígueme para ver cómo es el seguimiento por dentro.
+**Ganchos:** Portada: "Puente de diciembre: por qué mis clientes me siguen escribiendo." · Alt. 1: "El puente es donde más gente se desconecta. Y el lunes no vuelve." · Alt. 2: "Así es un check-in en un día de fiesta."
+**Guion (slide a slide):**
+> 1. Portada.
+> 2. "Del 5 al 8, muchos tenéis puente. Es cuando más gente se desconecta del todo."
+> 3. "Un check-in de fiesta no es perfecto: 'Comida familiar, 8.000 pasos, sin entreno'."
+> 4. "Lo que contesto: 'Perfecto. Mañana toca'."
+> 5. "Un día de fiesta no rompe nada. Cuatro días sin hablar con nadie, sí."
+> 6. "Tu mínimo de puente: un paseo al día, proteína en cada comida y un minuto de check-in."
+> 7. "Escríbeme CAMBIO."
+**Cierre / CTA:** Escríbeme CAMBIO.
 **Pie de post:** Puente sí, desaparecer no. Un minuto cada noche, aunque sea para decir "hoy he descansado".
 
 ### 09 · Semana 1 · GREEN SCREEN — "Desmonto: 'reto de 30 días para empezar el año'"
@@ -518,20 +517,19 @@ Cuatro historias al día, una por bloque, 10 minutos en total. Todo lo que respo
 **Cierre / CTA:** Sígueme si a ti también te cuesta ganar.
 **Pie de post:** Ganar peso con estrés: comidas fijas, opciones fáciles y alguien que pregunte. El hambre no siempre ayuda; el plan, sí.
 
-### 27 · Semana 3 · VOZ EN OFF — "Respondo el check-in de alguien que hoy ha tenido cena"
+### 27 · Semana 3 · CARRUSEL CONEXIÓN — "Respondo el check-in de alguien que hoy ha tenido cena"
 **Ángulo:** Rol de entrenador — "Me da vergüenza contar que me he pasado."
 **Mensaje central:** El check-in del día malo es el que más importa; la respuesta es un plan para mañana, no una bronca.
-**Ganchos:**
-1. "Un cliente me escribe después de su cena de empresa. Esto le contesto."
-2. "El check-in del día malo es el que más me importa."
-3. "Así contesto cuando alguien me dice 'hoy me he pasado'."
-**Guion:**
-> Check-in de esta noche, sin nombre: "Cena de empresa. Me he pasado con todo. Sin entreno".
-> Lo que le contesto: gracias por mandarlo. Este es el más importante.
-> Mañana, desayuno normal, agua y a caminar. El entreno, el que toca.
-> No hay nada que compensar. Una cena no rompe nada.
-> Lo que rompe es dejar de escribir tres días por vergüenza.
-**Cierre / CTA:** Escríbeme CAMBIO si quieres alguien que te conteste así.
+**Ganchos:** Portada: "'Me he pasado con todo.' Lo que le contesté." · Alt. 1: "El check-in del día malo es el que más me importa." · Alt. 2: "Así contesto cuando alguien me dice 'hoy la he liado'."
+**Guion (slide a slide):**
+> 1. Portada: captura del check-in sin nombre ni foto. [Uno real, con permiso.]
+> 2. "Cena de empresa. Me he pasado con todo. Sin entreno."
+> 3. "Mi respuesta: gracias por mandarlo. Este es el más importante."
+> 4. "Mañana: desayuno normal, agua y a caminar. El entreno, el que toca."
+> 5. "No hay nada que compensar. Una cena no rompe nada."
+> 6. "Lo que rompe es dejar de escribir tres días por vergüenza."
+> 7. "Si quieres alguien que te conteste así, escríbeme CAMBIO."
+**Cierre / CTA:** Escríbeme CAMBIO.
 **Pie de post:** El check-in del día malo es el que más importa. Nadie te va a echar la bronca. El problema no es el día malo: es desaparecer.
 
 ### 28 · Semana 3 · CARRUSEL CONEXIÓN — "Mi día como entrenador online en diciembre"
