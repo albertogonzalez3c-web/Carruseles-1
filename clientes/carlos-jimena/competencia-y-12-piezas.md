@@ -29,6 +29,22 @@ Enlaces para ver los anuncios: Fight Science Club https://www.facebook.com/ads/l
 2. **"Preparación física para peleadores" ya lo dice más gente.** Decir eso no diferencia. Lo que nadie más tiene es la **prueba con nombre**: atletas reales, combates reales, qué se preparó y qué falló.
 3. **Hueco libre:** el **amateur que trabaja o estudia** y el que entrena por hobby. Los demás hablan al "fighter" en abstracto o al preparador. Carlos le habla al que entrena su disciplina 5 días, trabaja, y mete fuerza sin criterio, y le enseña cómo se prepara a un profesional.
 
+### Competencia en orgánico (Instagram, búsqueda web)
+
+Cifras sacadas de lo que muestran sus perfiles en buscadores: aproximadas, hay que comprobarlas abriendo cada perfil.
+
+| Cuenta | Qué es | Lo que se ve |
+|---|---|---|
+| **@alvaro_fightcoach** (Álvaro Rodríguez) | "Prep físico de luchadores", online 1:1 | El referente orgánico del nicho en España: unos 39K seguidores, método con nombre propio (ARES), "más de 200 peleadores", y canal de YouTube "Preparador Físico Peleadores". Es el espejo directo de Fight Programming. |
+| **@keruxhardtraining** (Ismael Cordero) | Preparador físico deportes de combate | Unos 5,7K seguidores; vende un programa para practicantes y competidores (justo el amateur). |
+| **Fight Science Club**, **flamma_fight**, **Mario.Combat Science**, **oscarnavarro.fightprep** | Ver tabla de anuncios | Además de orgánico, empujan sus posts con dinero. |
+| **Antonio Expósito** (referente que le gusta a Carlos) | — | No aparece ni en anuncios ni en buscadores con ese nombre: falta su @ exacto. |
+
+**Qué sacar de aquí:**
+- Álvaro Rodríguez demuestra que en España funciona: método con nombre + cifra de peleadores + YouTube. Carlos tiene algo que él no enseña igual: atletas con nombre en WOW, PFL y Cage Warriors. Ahí está la diferencia: **prueba concreta, no cifra genérica**.
+- Nadie de la lista le habla de forma clara al que **entrena por hobby**: es el hueco.
+- Para ver qué reels les funcionan (lo único que no se ve desde aquí): abrir sus perfiles, ordenar reels por visualizaciones y mandar capturas o enlaces de los 5 mejores de cada uno.
+
 ## 3 · Las 12 piezas (formato que pautó Alberto)
 
 Reparto: 5 reacción · 3 método · 2 contra el sector · 2 día a día. Todo lo que es un dato de combate va en [CARLOS: completar]. Sin cargas con nombre, sin pautas de bajada de peso, sin nombrar a otros preparadores.
