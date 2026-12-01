@@ -38,12 +38,20 @@ Cifras sacadas de lo que muestran sus perfiles en buscadores: aproximadas, hay q
 | **@alvaro_fightcoach** (Álvaro Rodríguez) | "Prep físico de luchadores", online 1:1 | El referente orgánico del nicho en España: unos 39K seguidores, método con nombre propio (ARES), "más de 200 peleadores", y canal de YouTube "Preparador Físico Peleadores". Es el espejo directo de Fight Programming. |
 | **@keruxhardtraining** (Ismael Cordero) | Preparador físico deportes de combate | Unos 5,7K seguidores; vende un programa para practicantes y competidores (justo el amateur). |
 | **Fight Science Club**, **flamma_fight**, **Mario.Combat Science**, **oscarnavarro.fightprep** | Ver tabla de anuncios | Además de orgánico, empujan sus posts con dinero. |
-| **Antonio Expósito** (referente que le gusta a Carlos) | — | No aparece ni en anuncios ni en buscadores con ese nombre: falta su @ exacto. |
+| **@coach_antonioexposito** (Antonio Expósito, referente que le gusta a Carlos) | Preparador físico de deportistas profesionales y olímpicos | Unos 107K seguidores y 832 publicaciones. Estuvo en París 2024 como preparador externo de Ray Zapata (gimnasia) y de los taekwondistas Adrián Vicente y Javier Pérez. Tiene sistema propio con nombre, **Human Ability**, por componentes (Sprint, Jump & Throw, Lift, Play…), y vende formación online ("Curso 1%"). No hace anuncios: todo orgánico. |
 
 **Qué sacar de aquí:**
 - Álvaro Rodríguez demuestra que en España funciona: método con nombre + cifra de peleadores + YouTube. Carlos tiene algo que él no enseña igual: atletas con nombre en WOW, PFL y Cage Warriors. Ahí está la diferencia: **prueba concreta, no cifra genérica**.
 - Nadie de la lista le habla de forma clara al que **entrena por hobby**: es el hueco.
 - Para ver qué reels les funcionan (lo único que no se ve desde aquí): abrir sus perfiles, ordenar reels por visualizaciones y mandar capturas o enlaces de los 5 mejores de cada uno.
+
+### Qué copiar del modelo de Antonio Expósito (sin copiarle)
+1. **Un sistema con nombre y piezas que se repiten en cada vídeo.** Él no dice "preparación física": dice Human Ability y sus componentes. Carlos ya tiene los suyos en su semana de competidor: **sprints, explosivos, fuerza, contraste y cardio**. Ponerle nombre al sistema de Fight Programming [confirmar nombre con Carlos] y nombrar siempre el componente que sale en cada pieza.
+2. **La élite como prueba, el método como protagonista.** Sus atletas olímpicos dan la autoridad, pero el contenido explica el porqué del entrenamiento. Es justo la línea de reacción de Carlos: el atleta es la prueba; el criterio es lo que se enseña.
+3. **Dos públicos con dos productos:** atletas (servicio) y entrenadores (formación). Para Carlos, más adelante: el Fight Programming Lab (269 miembros) puede ser su "formación". Ahora no: primero, clientes.
+4. **Sin anuncios y con 107K:** el crecimiento le viene del contenido orgánico con autoridad. Por eso las piezas de reacción y método son las que más hay que cuidar.
+
+Pendiente: capturas o enlaces de sus 5 reels más vistos para ver gancho, estructura y edición, y adaptar las 12 piezas a ese ritmo.
 
 ## 3 · Las 12 piezas (formato que pautó Alberto)
 
