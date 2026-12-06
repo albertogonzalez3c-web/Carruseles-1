@@ -1,0 +1,2032 @@
+<title>Sergio · Conversaciones y mi día</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Organizador de diciembre de un cliente de la mentoría. Plantilla: tools/calendario/plantilla.html.
+   Todo lo específico del cliente va en CFG (script) y en el bloque THEME (colores de marca). Lo genera tools/calendario/build_mes.py. */
+:root {
+  --paper: #f3f2ef; --white: #ffffff; --sand: #e3e1dc; --sand-line: #c9c5bd;
+  --ink: #141414; --soft: #5d5a55; --chip: #efede8;
+  --t1: #b8322a; --t2: #1f5f8b; --t3: #c25a12; --t4: #2f6b57; --t5: #7b3fa0; --t6: #8a6a00; --t7: #a1373a; --t8: #3d5a99; --t9: #5b6b2e; --t10: #9b3f74; --t11: #3c7d84; --t12: #6b5a4a; --t-grab: #4a4646;
+  --f-tofu: #2f6b57; --f-mofu: #44568a; --f-bofu: #a1373a;
+  --s-idea: #b9b4b4; --s-guion: #6d86b8; --s-grabado: #c9932e; --s-editado: #8a6bb0; --s-publicado: #3f8a5a;
+  --shade: rgba(20,20,20,.45); --on-done: #ffffff;
+  --xp-bg: #0d0d0d; --xp-fg: #f5f2f2; --xp-soft: #b3abab; --xp-track: rgba(255,255,255,.13);
+  --me: #f6f1e3; --them: #ffffff;
+  --f-body: "Manrope", "Helvetica Neue", Arial, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #0f0f10; --white: #1b1b1c; --sand: #2c2a2a; --sand-line: #4a4646;
+  --ink: #f0ecec; --soft: #a8a2a2; --chip: #262425;
+  --t1: #ff7a70; --t2: #6aa8d8; --t3: #f08a45; --t4: #5fae92; --t5: #c08ae0; --t6: #e0c050; --t7: #e0777a; --t8: #8ea2dc; --t9: #a9c06a; --t10: #e08ac0; --t11: #6cc4cc; --t12: #c4ad97; --t-grab: #a8a2a2;
+  --f-tofu: #5fae92; --f-mofu: #8ea2dc; --f-bofu: #e0777a;
+  --s-idea: #6b6767; --s-guion: #8aa3d6; --s-grabado: #e0ad4a; --s-editado: #b296d6; --s-publicado: #66b884;
+  --shade: rgba(0,0,0,.6); --on-done: #10200f; --xp-bg: #1c1b1d; --xp-fg: #f2eeee; --xp-soft: #b5a5a7; --xp-track: rgba(255,255,255,.1);
+  --me: #2a2618; --them: #1b1b1c; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --paper: #0f0f10; --white: #1b1b1c; --sand: #2c2a2a; --sand-line: #4a4646;
+  --ink: #f0ecec; --soft: #a8a2a2; --chip: #262425;
+  --t1: #ff7a70; --t2: #6aa8d8; --t3: #f08a45; --t4: #5fae92; --t5: #c08ae0; --t6: #e0c050; --t7: #e0777a; --t8: #8ea2dc; --t9: #a9c06a; --t10: #e08ac0; --t11: #6cc4cc; --t12: #c4ad97; --t-grab: #a8a2a2;
+  --f-tofu: #5fae92; --f-mofu: #8ea2dc; --f-bofu: #e0777a;
+  --s-idea: #6b6767; --s-guion: #8aa3d6; --s-grabado: #e0ad4a; --s-editado: #b296d6; --s-publicado: #66b884;
+  --shade: rgba(0,0,0,.6); --on-done: #10200f; --xp-bg: #1c1b1d; --xp-fg: #f2eeee; --xp-soft: #b5a5a7; --xp-track: rgba(255,255,255,.1);
+  --me: #2a2618; --them: #1b1b1c; color-scheme: dark; }
+/*THEME-START*/
+:root { --gold: #7f6114; --gold-text: #7a6225; --on-gold: #fbfaf8; --today: #fff3cf; --xp-accent: #e2c46e; --xp-accent2: #f5e2a6; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --gold: #b38f35; --gold-text: #d4b25e; --on-gold: #171614; --today: #3a3220; } }
+:root[data-theme="dark"] { --gold: #b38f35; --gold-text: #d4b25e; --on-gold: #171614; --today: #3a3220; }
+/*THEME-END*/
+[hidden] { display: none !important; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 15px/1.5 var(--f-body); -webkit-font-smoothing: antialiased; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--paper); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { margin: 0; letter-spacing: -.025em; text-wrap: balance; }
+h1 { font: 800 clamp(30px, 5vw, 50px)/1.04 var(--f-body); letter-spacing: -.035em; }
+h2 { font: 800 20px/1.2 var(--f-body); }
+h3 { font: 800 16px/1.25 var(--f-body); }
+p { margin: 0; }
+.label { font: 500 11px/1.3 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--gold-text); }
+.soft { color: var(--soft); }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+a { color: var(--gold-text); }
+
+header { padding-block: clamp(26px, 4vw, 44px) 18px; display: grid; gap: 10px; }
+header .lede { color: var(--soft); max-width: 70ch; font-size: 16px; }
+.hlinks { display: flex; flex-wrap: wrap; gap: 8px; }
+.hlinks a { text-decoration: none; background: var(--white); color: var(--ink); border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 700; border: 1.5px solid var(--sand); }
+.totals { display: grid; grid-template-columns: 1.3fr repeat(5, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
+.tot { background: var(--white); border-radius: 14px; padding: 12px 14px; display: grid; gap: 4px; align-content: start; min-width: 0; }
+.tot b { font: 800 26px/1 var(--f-body); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.tot b small { font-size: 15px; color: var(--soft); font-weight: 700; }
+.tot span { font-size: 12.5px; font-weight: 700; display: flex; gap: 6px; align-items: center; min-width: 0; }
+.tot .meter { height: 4px; border-radius: 4px; background: var(--chip); overflow: hidden; }
+.tot .meter i { display: block; height: 100%; background: currentColor; }
+.tot.main { background: var(--gold); color: var(--on-gold); }
+.tot.main b, .tot.main b small, .tot.main span { color: var(--on-gold); }
+.tot.main .meter { background: rgba(255,255,255,.3); }
+.dot { width: 9px; height: 9px; border-radius: 50%; flex: none; background: var(--c, var(--soft)); display: inline-block; }
+
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: color-mix(in srgb, var(--paper) 94%, transparent); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-block: 1px solid var(--sand); }
+.bar .wrap { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; padding-block: 10px; }
+.chipbtn { border: 1.5px solid transparent; background: var(--white); border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 700; display: inline-flex; gap: 6px; align-items: center; }
+.chipbtn[aria-pressed="false"] { opacity: .45; }
+.spacer { flex: 1; }
+.seg { display: inline-flex; background: var(--white); border-radius: 999px; padding: 3px; }
+.seg button { border: 0; background: none; border-radius: 999px; padding: 5px 12px; font-size: 13px; font-weight: 700; color: var(--soft); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.primary { border: 0; background: var(--gold); color: var(--on-gold); border-radius: 999px; padding: 8px 14px; font-weight: 800; font-size: 13.5px; }
+select.mini { border: 0; background: var(--white); border-radius: 999px; padding: 6px 10px; font-size: 13px; font-weight: 700; max-width: 100%; }
+.tabs { display: flex; background: var(--ink); border-radius: 999px; padding: 3px; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+.tabs button { border: 0; background: none; border-radius: 999px; padding: 7px 13px; font-size: 13.5px; font-weight: 800; color: var(--paper); opacity: .72; white-space: nowrap; }
+.tabs button[aria-pressed="true"] { background: var(--gold); color: var(--on-gold); opacity: 1; }
+#filters { display: flex; gap: 6px; flex-wrap: wrap; }
+
+main { padding-block: 18px 40px; display: grid; gap: 22px; min-width: 0; }
+.notice { background: var(--white); border-radius: 14px; padding: 16px 18px; color: var(--soft); }
+.notice b { color: var(--ink); }
+
+/* Semanas */
+.week { display: grid; gap: 8px; min-width: 0; }
+.week-head { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: baseline; }
+.week-head .focus { font: 500 11px/1 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; background: var(--chip); color: var(--gold-text); padding: 6px 9px; border-radius: 999px; }
+.week-head .focus.lead { background: var(--gold); color: var(--on-gold); }
+.week-head p { font-size: 13.5px; color: var(--soft); flex-basis: 100%; max-width: 110ch; }
+.grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.dow { font: 500 10.5px/1 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--soft); padding: 0 4px; }
+.day { background: var(--white); border-radius: 12px; padding: 8px; display: grid; gap: 5px; align-content: start; min-height: 150px; min-width: 0; }
+.day.out { background: transparent; border: 1.5px dashed var(--sand); }
+.day.today { box-shadow: inset 0 0 0 2px var(--gold); background: var(--today); }
+.day .dn { display: flex; justify-content: space-between; align-items: center; font-weight: 800; font-size: 14px; font-variant-numeric: tabular-nums; gap: 4px; }
+.day .dn small { font: 500 9.5px/1.15 var(--f-mono); color: var(--soft); text-transform: uppercase; letter-spacing: .04em; text-align: right; }
+.day .dn small.hol { color: var(--gold-text); }
+.item { all: unset; box-sizing: border-box; cursor: pointer; display: grid; grid-template-columns: 4px 1fr; gap: 0 7px; background: var(--chip); border-radius: 8px; padding: 5px 7px 5px 0; overflow: hidden; min-width: 0; }
+.item:focus-visible { outline: 2px solid var(--gold); }
+.item:hover { background: var(--sand); }
+.item .rail { grid-row: span 2; background: var(--c); border-radius: 0 3px 3px 0; }
+.item .k { font: 500 9.5px/1.3 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--c); display: flex; justify-content: space-between; gap: 4px; min-width: 0; }
+.item .k > span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.item .t { font-size: 12.5px; font-weight: 700; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.item.done .t { text-decoration: line-through; text-decoration-color: var(--soft); color: var(--soft); }
+.item.opt { background: transparent; box-shadow: inset 0 0 0 1.5px var(--sand); }
+.grid .item .ftag:not(.adtag), .grid .item .hasScript { display: none; }
+.st { display: inline-flex; align-items: center; gap: 4px; color: var(--soft); white-space: nowrap; }
+.st i { width: 7px; height: 7px; border-radius: 50%; background: var(--sc); display: inline-block; }
+.stories { display: flex; gap: 4px; margin-top: auto; padding-top: 4px; align-items: center; }
+.stories .lbl { font: 500 9.5px/1 var(--f-mono); color: var(--soft); text-transform: uppercase; letter-spacing: .06em; margin-right: 2px; }
+.tick { width: 22px; height: 22px; border-radius: 6px; border: 1.5px solid var(--sand-line); background: transparent; padding: 0; font: 700 9.5px/1 var(--f-mono); color: var(--soft); display: grid; place-items: center; flex: none; }
+.tick[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: var(--on-gold); }
+
+/* Agenda */
+.agenda { display: grid; gap: 8px; }
+.aday { background: var(--white); border-radius: 14px; padding: 12px; display: grid; gap: 8px; min-width: 0; }
+.aday.today { box-shadow: inset 0 0 0 2px var(--gold); }
+.aday .dn { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.aday .dn b { font-size: 15px; }
+.aday .dn .hol { font: 500 10.5px/1.2 var(--f-mono); color: var(--gold-text); text-transform: uppercase; letter-spacing: .06em; }
+.aday .item .t { -webkit-line-clamp: 3; font-size: 14px; }
+.aday .item { padding-block: 8px; }
+.aday .item .k { font-size: 10.5px; }
+
+/* Ficha */
+.shade { position: fixed; inset: 0; background: var(--shade); z-index: 20; }
+.panel { position: fixed; z-index: 21; top: 0; right: 0; bottom: 0; width: min(480px, 100%); background: var(--paper); overflow-y: auto; padding: calc(18px + env(safe-area-inset-top, 0px)) max(18px, env(safe-area-inset-right, 0px)) calc(24px + env(safe-area-inset-bottom, 0px)) 18px; display: grid; gap: 14px; align-content: start; }
+.panel .top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.close { border: 0; background: var(--white); border-radius: 999px; width: 34px; height: 34px; font-size: 18px; font-weight: 700; flex: none; }
+.field { display: grid; gap: 5px; min-width: 0; }
+.field label { font: 500 10.5px/1 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--gold-text); }
+.field input, .field select, .field textarea { border: 1.5px solid var(--sand); background: var(--white); border-radius: 10px; padding: 9px 11px; font-size: 14.5px; width: 100%; min-width: 0; }
+.field textarea { resize: vertical; min-height: 64px; line-height: 1.45; }
+.field textarea.script { min-height: 380px; font-size: 14px; line-height: 1.55; white-space: pre-wrap; }
+.fhead { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.fhead button { border: 0; background: var(--white); border-radius: 999px; padding: 5px 11px; font-size: 12.5px; font-weight: 700; }
+.trialtag, .opttag { font: 500 9px/1 var(--f-mono); letter-spacing: .06em; background: var(--gold); color: var(--on-gold); padding: 3px 5px; border-radius: 999px; }
+.opttag { background: var(--chip); color: var(--soft); }
+.ftag { font: 500 9px/1 var(--f-mono); letter-spacing: .06em; padding: 3px 5px; border-radius: 999px; border: 1px solid var(--fcol); color: var(--fcol); }
+.ftag.adtag { background: var(--fcol); color: var(--on-gold); }
+.fmix { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 10px; font-size: 13px; color: var(--soft); }
+.fmix b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.hasScript { font: 500 9px/1 var(--f-mono); color: var(--soft); }
+.check { display: flex; gap: 8px; align-items: center; font-size: 14px; font-weight: 600; }
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.statuses { display: flex; flex-wrap: wrap; gap: 6px; }
+.statuses button { border: 1.5px solid var(--sand); background: var(--white); border-radius: 999px; padding: 6px 11px; font-size: 13px; font-weight: 700; display: inline-flex; gap: 6px; align-items: center; }
+.statuses button[aria-pressed="true"] { border-color: var(--sc); box-shadow: inset 0 0 0 1px var(--sc); }
+.statuses i { width: 8px; height: 8px; border-radius: 50%; background: var(--sc); }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.ghost { border: 1.5px solid var(--sand); background: transparent; border-radius: 999px; padding: 8px 14px; font-weight: 700; font-size: 13.5px; }
+.danger { color: var(--t7); border-color: color-mix(in srgb, var(--t7) 40%, transparent); }
+.msg { font-size: 13px; color: var(--soft); min-height: 1.2em; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; color: var(--soft); }
+.legend span { display: inline-flex; gap: 5px; align-items: center; }
+footer { padding-block: 10px 40px; color: var(--soft); font-size: 13px; }
+
+/* XP */
+.xpcard { background: var(--xp-bg); color: var(--xp-fg); border-radius: 18px; padding: 16px 18px; display: grid; gap: 10px; margin-top: 6px; }
+.xptop { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 6px 16px; }
+.xplvl { font: 500 11px/1 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--xp-accent); }
+.xpname { font: 800 clamp(24px, 3.6vw, 36px)/1.05 var(--f-body); letter-spacing: -.03em; margin-top: 6px; }
+.xpnum { font: 800 clamp(22px, 3vw, 30px)/1 var(--f-body); color: var(--xp-accent); font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+.xpnum small { font-size: 13px; font-weight: 700; color: var(--xp-soft); margin-left: 4px; }
+.xpbar { height: 14px; border-radius: 999px; background: var(--xp-track); overflow: hidden; }
+.xpbar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--xp-accent), var(--xp-accent2)); border-radius: inherit; transition: width .7s cubic-bezier(.2,.8,.2,1); }
+.xpmeta { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; color: var(--xp-soft); font-variant-numeric: tabular-nums; }
+.xpmeta b { color: var(--xp-fg); }
+.ladder { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 4px; }
+.ladder span { height: 5px; border-radius: 3px; background: var(--xp-track); }
+.ladder span.on { background: var(--xp-accent); }
+.xpinfo { font-size: 12.5px; color: var(--xp-soft); }
+.xpinfo summary { cursor: pointer; font-weight: 700; color: var(--xp-fg); width: fit-content; }
+.xpinfo ul { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 2px; }
+.xpinfo .lv { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 4px 12px; margin-top: 8px; }
+.xpinfo .lv span.cur { color: var(--xp-accent); font-weight: 800; }
+.iw { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px; align-items: center; min-width: 0; }
+.donebtn { all: unset; box-sizing: border-box; cursor: pointer; width: 24px; height: 24px; border-radius: 7px; border: 1.5px solid var(--sand-line); display: grid; place-items: center; font: 800 12px/1 var(--f-body); color: transparent; }
+.donebtn:hover { border-color: var(--s-publicado); color: var(--s-publicado); }
+.donebtn:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.donebtn[aria-pressed="true"] { background: var(--s-publicado); border-color: var(--s-publicado); color: var(--on-done); }
+.aday .donebtn { width: 36px; height: 36px; font-size: 16px; border-radius: 10px; }
+.bigdone { border: 0; border-radius: 14px; padding: 14px 16px; font: 800 16px/1.2 var(--f-body); background: var(--s-publicado); color: var(--on-done); display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.bigdone small { font: 500 12px/1 var(--f-mono); opacity: .85; }
+.bigdone.undo { background: var(--white); color: var(--ink); border: 1.5px solid var(--sand); }
+.xpfloat { position: fixed; z-index: 40; pointer-events: none; transform: translate(-50%, -50%); background: var(--xp-bg); color: var(--xp-accent); font: 800 17px/1 var(--f-body); padding: 8px 12px; border-radius: 999px; white-space: nowrap; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+.xpfloat.neg { color: var(--xp-soft); }
+.lvlup { position: fixed; inset: 0; z-index: 45; display: grid; place-items: center; pointer-events: none; padding: 16px; }
+.lvlup div { background: var(--xp-bg); color: var(--xp-fg); border-radius: 22px; padding: 26px 30px; text-align: center; display: grid; gap: 8px; box-shadow: 0 20px 60px rgba(0,0,0,.35); border: 2px solid var(--xp-accent); max-width: 92vw; }
+.lvlup span { font: 500 12px/1 var(--f-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--xp-accent); }
+.lvlup b { font: 800 clamp(28px, 6vw, 46px)/1.05 var(--f-body); letter-spacing: -.03em; }
+@media (prefers-reduced-motion: no-preference) {
+  .xpfloat { animation: xpup 1.2s ease-out forwards; }
+  .xpfloat.neg { animation: xpdown 1s ease-out forwards; }
+  @keyframes xpup { 0% { opacity: 0; transform: translate(-50%, -30%) scale(.7); } 15% { opacity: 1; transform: translate(-50%, -60%) scale(1.15); } 100% { opacity: 0; transform: translate(-50%, -260%) scale(1); } }
+  @keyframes xpdown { 0% { opacity: 1; transform: translate(-50%, -50%); } 100% { opacity: 0; transform: translate(-50%, 40%); } }
+  .xpcard.pulse { animation: cardpulse .7s ease-out; }
+  @keyframes cardpulse { 30% { box-shadow: 0 0 0 4px var(--xp-accent); } }
+  .lvlup div { animation: pop 2.6s cubic-bezier(.2,.9,.3,1.2) forwards; }
+  @keyframes pop { 0% { opacity: 0; transform: scale(.6) rotate(-3deg); } 12% { opacity: 1; transform: scale(1.06) rotate(1deg); } 20% { transform: scale(1) rotate(0); } 85% { opacity: 1; } 100% { opacity: 0; transform: scale(.96); } }
+  .panel { animation: slide .18s ease-out; } @keyframes slide { from { transform: translateX(24px); opacity: .6; } }
+}
+
+/* Registro de volumen */
+.registro { background: var(--white); border-radius: 16px; padding: 16px 18px; display: grid; gap: 12px; border-left: 4px solid var(--gold); margin-top: 6px; }
+.reghead { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.wknav { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: 13.5px; }
+.wknav button { border: 1.5px solid var(--sand); background: var(--white); border-radius: 999px; width: 30px; height: 30px; font-weight: 800; }
+.regcols { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.5fr) minmax(0, 1.2fr); gap: 16px; align-items: start; }
+.regcount { display: grid; gap: 6px; }
+.regcount .big b { font: 800 46px/1 var(--f-body); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.regcount .big b small { font-size: 20px; color: var(--soft); }
+.regcount span { font-size: 13px; font-weight: 700; color: var(--soft); }
+.regcount .meter { height: 6px; border-radius: 6px; background: var(--chip); overflow: hidden; }
+.regcount .meter i { display: block; height: 100%; width: 0; background: var(--gold); }
+.regform { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.regrule { display: grid; gap: 6px; font-size: 14px; }
+.regrule ul { margin: 0; padding-left: 18px; color: var(--soft); display: grid; gap: 2px; }
+.regrule .verdict { font-weight: 800; color: var(--gold-text); }
+
+/* Tarjetas genéricas */
+.card { background: var(--white); border-radius: 16px; padding: 18px; display: grid; gap: 12px; min-width: 0; align-content: start; }
+.card.accent { border-left: 4px solid var(--gold); }
+.card h2 { font-size: 21px; }
+.card ul, .card ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 14.5px; color: var(--soft); }
+.card li b { color: var(--ink); }
+.cols2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; }
+.rot { width: 100%; border-collapse: separate; border-spacing: 0 4px; font-size: 14px; }
+.rot td { background: var(--chip); padding: 8px 10px; vertical-align: top; }
+.rot td:first-child { border-radius: 10px 0 0 10px; font: 500 11px/1.3 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--soft); width: 92px; }
+.rot td:last-child { border-radius: 0 10px 10px 0; }
+.fbadge { display: inline-flex; align-items: center; gap: 6px; font: 500 10.5px/1.2 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; padding: 5px 8px; border-radius: 999px; background: color-mix(in srgb, var(--fc) 18%, transparent); color: var(--fc); max-width: 100%; }
+.fbadge::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--fc); flex: none; }
+.guide { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 10px; }
+.guide div { background: var(--chip); border-radius: 12px; padding: 12px 14px; display: grid; gap: 6px; align-content: start; }
+.guide div b { font-size: 14px; }
+.guide ul { padding-left: 18px; font-size: 13.5px; }
+
+/* Historias */
+.sgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr)); gap: 10px; }
+.sday { background: var(--white); border-radius: 14px; padding: 14px; display: grid; gap: 10px; align-content: start; min-width: 0; border-top: 3px solid var(--fc); }
+.sday.today { box-shadow: inset 0 0 0 2px var(--gold); }
+.sday.past { opacity: .72; }
+.sday .head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.sday .head b { font-size: 15px; }
+.sday .goal { font-size: 13px; color: var(--soft); }
+.sday .hol { font-size: 12.5px; font-weight: 700; color: var(--gold-text); }
+.sday .links { display: flex; flex-wrap: wrap; gap: 5px; min-width: 0; }
+.sday .links button { border: 0; background: var(--chip); border-radius: 999px; padding: 4px 9px; font-size: 12px; font-weight: 700; display: inline-flex; gap: 5px; align-items: center; max-width: 100%; min-width: 0; overflow: hidden; }
+.sday .links button span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sblk { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 10px; align-items: start; }
+.sblk .tick { width: 34px; height: 34px; border-radius: 9px; font-size: 11px; }
+.sblk .tx { font-size: 13.5px; line-height: 1.45; white-space: pre-wrap; overflow-wrap: anywhere; }
+.sblk .tx small { display: block; font: 500 10px/1.2 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--gold-text); margin-bottom: 3px; }
+.sday .stk { font-size: 12.5px; color: var(--soft); display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+.sday .stk button { border: 0; background: var(--chip); border-radius: 999px; padding: 5px 10px; font-size: 12px; font-weight: 700; flex: none; }
+
+/* Conversaciones */
+.counter { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.cnt { background: var(--chip); border-radius: 14px; padding: 12px; display: grid; gap: 8px; min-width: 0; }
+.cnt > span { font-size: 12.5px; font-weight: 700; color: var(--soft); }
+.cnt .ctl { display: grid; grid-template-columns: 38px minmax(0, 1fr) 38px; gap: 6px; align-items: center; }
+.cnt .ctl button { border: 0; background: var(--white); border-radius: 10px; height: 38px; font-size: 18px; font-weight: 800; }
+.cnt .ctl input { border: 1.5px solid var(--sand); background: var(--white); border-radius: 10px; height: 38px; text-align: center; font: 800 20px/1 var(--f-body); width: 100%; min-width: 0; font-variant-numeric: tabular-nums; }
+.cnt small { font-size: 12px; color: var(--soft); }
+.daynav { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.daynav button { border: 1.5px solid var(--sand); background: var(--white); border-radius: 999px; min-width: 34px; height: 34px; font-weight: 800; padding: 0 10px; }
+.daynav b { font-size: 16px; }
+.mstats { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13.5px; color: var(--soft); }
+.mstats b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.sit { background: var(--white); border-radius: 16px; min-width: 0; }
+.sit > summary { list-style: none; cursor: pointer; padding: 16px 18px; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: center; }
+.sit > summary::-webkit-details-marker { display: none; }
+.sit > summary .n { font: 800 13px/1 var(--f-mono); width: 32px; height: 32px; border-radius: 10px; background: var(--chip); color: var(--gold-text); display: grid; place-items: center; }
+.sit > summary h3 { font-size: 16.5px; }
+.sit > summary p { font-size: 13px; color: var(--soft); margin-top: 2px; }
+.sit > summary .chev { font-weight: 800; color: var(--soft); transition: transform .15s; }
+.sit[open] > summary .chev { transform: rotate(90deg); }
+.sitbody { padding: 0 18px 18px; display: grid; gap: 14px; }
+.variants { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 10px; }
+.variant { background: var(--chip); border-radius: 14px; padding: 12px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.variant > b { font: 500 10.5px/1 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--gold-text); }
+.bub { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: start; background: var(--me); border-radius: 14px 14px 4px 14px; padding: 10px 10px 10px 12px; min-width: 0; }
+.bub.them { background: var(--them); border-radius: 14px 14px 14px 4px; grid-template-columns: minmax(0, 1fr); box-shadow: inset 0 0 0 1.5px var(--sand); }
+.bub p { font-size: 14.5px; line-height: 1.45; white-space: pre-wrap; overflow-wrap: anywhere; }
+.bub .who { display: block; font: 500 9.5px/1 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--soft); margin-bottom: 4px; }
+.copy { border: 0; background: var(--white); border-radius: 999px; padding: 5px 10px; font-size: 12px; font-weight: 800; white-space: nowrap; color: var(--ink); }
+.bub.them .copy { display: none; }
+.copy.ok { background: var(--s-publicado); color: var(--on-done); }
+.thread { display: grid; gap: 8px; max-width: 720px; }
+.thread .bub { max-width: 92%; }
+.thread .bub.me { justify-self: end; }
+.step { font: 500 10.5px/1.3 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--gold-text); margin-top: 6px; }
+.note { font-size: 13.5px; color: var(--soft); }
+.note b { color: var(--ink); }
+
+/* Mi día */
+.sprint { display: grid; grid-template-columns: 25fr 10fr 25fr; gap: 4px; }
+.sprint div { border-radius: 10px; padding: 10px; font-size: 13px; font-weight: 800; text-align: center; background: var(--gold); color: var(--on-gold); }
+.sprint div.rest { background: var(--chip); color: var(--ink); }
+.blocks { display: flex; gap: 6px; flex-wrap: wrap; }
+.blocks button { width: 46px; height: 46px; border-radius: 12px; border: 1.5px solid var(--sand-line); background: var(--white); font: 800 15px/1 var(--f-body); color: var(--soft); }
+.blocks button[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: var(--on-gold); }
+.checks { display: grid; gap: 8px; }
+.checks label { display: flex; gap: 10px; align-items: flex-start; font-size: 14.5px; font-weight: 600; background: var(--chip); border-radius: 12px; padding: 10px 12px; cursor: pointer; }
+.checks input { width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--gold); flex: none; }
+.checks small { display: block; font-weight: 500; color: var(--soft); font-size: 12.5px; }
+.streak { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.streak div { background: var(--chip); border-radius: 14px; padding: 12px; display: grid; gap: 2px; }
+.streak b { font: 800 28px/1 var(--f-body); font-variant-numeric: tabular-nums; }
+.streak span { font-size: 12.5px; font-weight: 700; color: var(--soft); }
+.dots { display: grid; grid-template-columns: repeat(auto-fill, minmax(30px, 1fr)); gap: 4px; }
+.dots button { height: 30px; border-radius: 8px; border: 0; background: var(--chip); font: 700 11px/1 var(--f-mono); color: var(--soft); padding: 0; }
+.dots button.ok { background: var(--gold); color: var(--on-gold); }
+.dots button.sel { box-shadow: inset 0 0 0 2px var(--ink); }
+.timer { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.timer b { font: 800 34px/1 var(--f-mono); font-variant-numeric: tabular-nums; }
+.timer span { font-size: 13px; font-weight: 700; color: var(--soft); }
+.sched { width: 100%; border-collapse: separate; border-spacing: 0 4px; font-size: 14px; }
+.sched td { background: var(--chip); padding: 9px 10px; vertical-align: top; }
+.sched td:first-child { border-radius: 10px 0 0 10px; font: 600 12px/1.3 var(--f-mono); color: var(--soft); white-space: nowrap; width: 1%; }
+.sched td:last-child { border-radius: 0 10px 10px 0; }
+.sched td b { display: block; }
+.sched tr.sp td { background: color-mix(in srgb, var(--gold) 16%, var(--chip)); }
+.sched td small { color: var(--soft); font-size: 12.5px; display: block; margin-top: 2px; }
+
+@media (max-width: 1100px) { .totals { grid-template-columns: repeat(3, minmax(0, 1fr)); } .tot.main { grid-column: span 3; } }
+@media (max-width: 900px) { .regcols, .cols2 { grid-template-columns: 1fr; } .counter { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { #filters { flex-wrap: nowrap; overflow-x: auto; width: 100%; scrollbar-width: none; padding-bottom: 2px; } #filters .chipbtn { flex: none; } .tabs { width: 100%; } .tabs button { flex: 1 1 auto; } }
+@media (max-width: 480px) { .tabs button { font-size: 12.5px; padding: 7px 8px; } }
+@media (max-width: 560px) { .totals { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tot.main { grid-column: span 2; } .row2, .regform { grid-template-columns: 1fr; } .streak b { font-size: 22px; } .sit > summary { padding: 14px; } .sitbody { padding: 0 14px 14px; } .card { padding: 14px; } }
+</style>
+
+<style>#contentHead, #legend { display: none !important; }</style>
+<div class="wrap">
+  <header>
+    <span class="label" id="hLabel"></span>
+    <h1 id="hTitle"></h1>
+    <p class="lede" id="hLede"></p>
+    <div class="hlinks" id="hLinks"></div>
+    <div class="xpcard" id="xp" aria-live="polite"></div>
+    <div id="contentHead">
+      <div class="totals" id="totals"></div>
+      <div class="fmix" id="fmix" aria-live="polite"></div>
+      <section class="registro" id="registro"></section>
+    </div>
+  </header>
+</div>
+
+<div class="bar">
+  <div class="wrap" id="toolbar">
+    <div class="tabs" role="group" id="tabs"></div>
+    <div id="filters"></div>
+    <select class="mini" id="statusFilter"></select>
+    <select class="mini" id="funnelFilter"></select>
+    <span class="spacer"></span>
+    <div class="seg" role="group" id="viewSeg"><button id="vMes" aria-pressed="true"></button><button id="vAgenda" aria-pressed="false"></button></div>
+    <button class="primary" id="addBtn"></button>
+  </div>
+</div>
+
+<main class="wrap" id="main"><div class="notice"><b>…</b></div></main>
+
+<div class="wrap"><footer>
+  <div class="legend" id="legend"></div>
+  <p style="margin-top:10px" id="footText"></p>
+</footer></div>
+
+<div id="panelHost"></div>
+
+<script>
+/*CFG-START*/
+const CFG = {
+ "lang": "es-ES",
+ "nombre": "Sergio Cámara",
+ "corto": "Sergio",
+ "palabra": "INFO",
+ "title": "Sergio · Conversaciones y mi día",
+ "label": "Sergio Cámara · @sergio_camsfit · 7–31 diciembre 2026",
+ "h1": "Tus conversaciones y tu día",
+ "lede": "Tu contenido y tus historias siguen en tu calendario de diciembre. Aquí va lo demás: las conversaciones de cada día, del primer mensaje a la llamada, y tus bloques de trabajo. Cada bloque, cada check y cada consulta agendada suman XP. Lo que va entre [corchetes] lo completas tú.",
+ "FIRST": "2026-12-07",
+ "LAST": "2026-12-31",
+ "storageKey": "org-landing-camsfit",
+ "TYPES": {
+  "youtube": {
+   "name": "YouTube",
+   "c": "--t1",
+   "xp": 80
+  },
+  "clase": {
+   "name": "Clase (Loom)",
+   "c": "--t2",
+   "xp": 80
+  },
+  "personal": {
+   "name": "Marca personal",
+   "c": "--t3",
+   "xp": 25
+  },
+  "reserva": {
+   "name": "Reserva",
+   "c": "--t4",
+   "xp": 20
+  },
+  "grabacion": {
+   "name": "Grabación",
+   "c": "--t-grab",
+   "xp": 50
+  }
+ },
+ "totalsTypes": [
+  "youtube"
+ ],
+ "ANGLES": [
+  "Método",
+  "Marca personal"
+ ],
+ "LEVELS": [
+  [
+   0,
+   "Calentando"
+  ],
+  [
+   80,
+   "Algo es algo"
+  ],
+  [
+   190,
+   "No está mal"
+  ],
+  [
+   340,
+   "Vamos bien"
+  ],
+  [
+   520,
+   "Wow, estás haciendo algo"
+  ],
+  [
+   750,
+   "Esto ya es otra cosa"
+  ],
+  [
+   1030,
+   "Máquina de contenido"
+  ],
+  [
+   1350,
+   "Eres un puto pro"
+  ]
+ ],
+ "WEEKS": [
+  {
+   "start": "2026-12-07",
+   "name": "Semana 2 · 7–13 dic",
+   "focus": "",
+   "note": "14 reserva · Grabación: 7 · Días señalados: 8 Inmaculada",
+   "lead": true
+  },
+  {
+   "start": "2026-12-14",
+   "name": "Semana 3 · 14–20 dic",
+   "focus": "",
+   "note": "14 reserva, 1 clase (loom) · Grabación: 14",
+   "lead": false
+  },
+  {
+   "start": "2026-12-21",
+   "name": "Semana 4 · 21–27 dic",
+   "focus": "",
+   "note": "14 reserva · Grabación: 21 · Días señalados: 24 Nochebuena, 25 Navidad",
+   "lead": false
+  },
+  {
+   "start": "2026-12-28",
+   "name": "Semana 5 · 28–31 dic",
+   "focus": "",
+   "note": "8 reserva · Grabación: 28 · Días señalados: 31 Nochevieja",
+   "lead": false
+  }
+ ],
+ "holidays": {
+  "2026-12-08": {
+   "short": "Inmaculada",
+   "long": "Inmaculada Concepción (festivo nacional): se publica lo grabado; historias de día a día."
+  },
+  "2026-12-24": {
+   "short": "Nochebuena",
+   "long": "Nochebuena: solo día a día y felicitación. Sin venta."
+  },
+  "2026-12-25": {
+   "short": "Navidad",
+   "long": "Navidad: felicitación. Sin venta."
+  },
+  "2026-12-31": {
+   "short": "Nochevieja",
+   "long": "Nochevieja: solo felicitación. Sin venta."
+  }
+ },
+ "links": [
+  {
+   "t": "Mi calendario de diciembre",
+   "url": "https://claude.ai/artifact/Xk5TPQ2w36S6uAGtRy3fTY"
+  },
+  {
+   "t": "Mi sistema",
+   "url": "https://claude.ai/artifact/6aRZxb6vX8bKfebThANviT"
+  },
+  {
+   "t": "Mi CRM",
+   "url": "https://claude.ai/artifact/SNdSbkZJYXYTivfLQktH47"
+  },
+  {
+   "t": "Reporte diario",
+   "url": "https://claude.ai/artifact/KguNwGW2HpZ9BqEWrs5TMp"
+  }
+ ],
+ "storyXP": 5,
+ "storyBonus": 10,
+ "dayXP": {
+  "block": 10,
+  "check": 5,
+  "bonus": 20,
+  "consulta": 25
+ },
+ "registro": {
+  "title": "Registro de volumen",
+  "h": "Cada semana medimos cuánto volumen aguantas.",
+  "ruleTitle": "La regla para la semana siguiente",
+  "rules": [
+   "Todo publicado y sin agobio → la semana siguiente sube a 3 al día (máximo 3)",
+   "Del 70 al 99 %, o con agobio → se mantiene en 2 al día",
+   "Menos del 70 % → baja a 1 al día y se prioriza voz en off y rol de entrenador"
+  ]
+ },
+ "stories": {
+  "label": "Historias · Cada día, la misma estructura",
+  "h": "Lo que haces, lo que enseñas y lo que pides.",
+  "rules": [
+   [
+    "Tres bloques al día.",
+    "Mañana: tú y tu rutina. Mediodía: valor o rol de entrenador. Tarde: prueba y conversación, y recompartir la pieza del día."
+   ],
+   [
+    "Un sticker cada día.",
+    "Encuesta, quiz o caja de preguntas. **A todo el que responda, le escribes** (pestaña Conversaciones, situación 4)."
+   ],
+   [
+    "La secuencia de venta, solo los días marcados.",
+    "Problema, por qué pasa, prueba, oferta y acción con tu palabra clave. El resto de días no se vende."
+   ],
+   [
+    "Gente, siempre con su sí.",
+    "Clientes y socios, con permiso y sin datos de salud. Casos solo con permiso por escrito."
+   ],
+   [
+    "Días señalados.",
+    "Felicitación y día a día, sin venta."
+   ]
+  ],
+  "rotation": [
+   [
+    "Lunes",
+    "Arranque de semana"
+   ],
+   [
+    "Martes",
+    "Valor"
+   ],
+   [
+    "Miércoles",
+    "Prueba"
+   ],
+   [
+    "Jueves",
+    "Rol de entrenador"
+   ],
+   [
+    "Viernes",
+    "Valor"
+   ],
+   [
+    "Sábado",
+    "Tu vida"
+   ],
+   [
+    "Domingo",
+    "Cierre de semana"
+   ]
+  ],
+  "guide": [],
+  "extra": []
+ },
+ "storyFormats": {
+  "Día de grabación": "--t-grab",
+  "Inmaculada": "--t2",
+  "Prueba": "--t3",
+  "Rol de entrenador": "--t4",
+  "Valor": "--t5",
+  "Tu vida": "--t6",
+  "Cierre de semana": "--t7",
+  "Nochebuena": "--t8",
+  "Navidad": "--t9",
+  "Nochevieja": "--t10",
+  "Arranque de semana": "--t11",
+  "Secuencia INFO": "--gold"
+ },
+ "conv": {
+  "h": "Tus conversaciones del día",
+  "meta": "Primera semana: **20–30 conversaciones nuevas al día**. Luego subes cada semana hasta la meta de tu sistema: **100 al día en 2 rondas de 50 [confirmar]**. Cada consulta agendada suma XP.",
+  "estiloH": "Que suene a ti, no a un vendedor",
+  "intro": "Escribe como le escribirías a alguien que acabas de conocer y te cae bien. Lógico, tranquilo y con interés real por su caso.",
+  "estilo": [
+   "**Todo en minúsculas**, también los nombres si queda raro. **Sin ¿ ni ¡. Sin emoticonos.**",
+   "**Frases cortas.** Un mensaje, una idea. Si es largo, pártelo en dos.",
+   "**Termina con una pregunta fácil de contestar.** De dónde es, qué objetivo lleva, qué ha probado.",
+   "**Nada de tono vendedor**: ni ofertas, ni plazas, ni enlaces en los primeros mensajes.",
+   "**Sin muletillas repetidas.** \"oye\" como mucho una vez en toda la conversación.",
+   "**Mete algo suyo** (su ciudad, su deporte, lo que comentó) para que se note que no es un mensaje en cadena.",
+   "Si puedes, el segundo o tercer mensaje **por audio de 20–30 segundos**. Tu voz convence más que cualquier texto.",
+   "Lo que va entre [corchetes] lo cambias tú. **Nunca inventes un caso ni una cifra.**"
+  ],
+  "recorridoH": "De un hola a una consulta",
+  "recorridoIntro": "Así se ve una conversación entera: 3–4 intercambios, pasa a WhatsApp y acaba en una consulta gratuita con día y hora. Tus mensajes se pueden copiar.",
+  "recorrido": [
+   {
+    "step": "1 · Abrir · nuevo seguidor"
+   },
+   {
+    "who": "me",
+    "txt": "hola [nombre], vi que me seguiste, me alegra mucho"
+   },
+   {
+    "who": "me",
+    "txt": "misión cumplida jaja. quiero aportar con el contenido, así que si hay algo que te interese, dímelo. me conectas desde dónde?"
+   },
+   {
+    "who": "them",
+    "txt": "hola! desde [ciudad]. me salió uno de tus vídeos y me gustó"
+   },
+   {
+    "step": "2 · El segundo mensaje"
+   },
+   {
+    "who": "me",
+    "txt": "qué bien. cuál fue, el de [tema del vídeo]?"
+   },
+   {
+    "who": "them",
+    "txt": "sí, ese. me pasa justo eso"
+   },
+   {
+    "who": "me",
+    "txt": "te escribo porque me dedico a ayudar a un grupo pequeño de personas con nutrición y entrenamiento"
+   },
+   {
+    "who": "me",
+    "txt": "ahora que llega el año nuevo y todos nos ponemos algún propósito, cuéntame qué te gustaría lograr. perder grasa, ganar músculo, algo así"
+   },
+   {
+    "who": "them",
+    "txt": "perder grasa sobre todo. lo he intentado varias veces pero siempre lo acabo dejando"
+   },
+   {
+    "step": "3 · Entender su caso"
+   },
+   {
+    "who": "me",
+    "txt": "te entiendo, es lo más normal"
+   },
+   {
+    "who": "me",
+    "txt": "y cuando lo dejas, qué suele pasar. falta de tiempo, te aburres, no ves resultados?"
+   },
+   {
+    "who": "them",
+    "txt": "el trabajo. llego tarde a casa y no me da la vida"
+   },
+   {
+    "step": "4 · Proponer la consulta"
+   },
+   {
+    "who": "me",
+    "txt": "vale, eso tiene solución, pero hay que verlo bien"
+   },
+   {
+    "who": "me",
+    "txt": "te puedo explicar cómo trabajo. le doy la máxima atención a cada persona, es un proyecto que llevo tiempo haciendo y ahora lo estoy desarrollando más a fondo"
+   },
+   {
+    "who": "me",
+    "txt": "antes me gustaría ver bien tu situación. podemos hacer una consulta, es totalmente gratuita. sales con lo que tienes que hacer, y si tiene sentido y ves que necesitas guía y no solo información, ahí te haría una propuesta de trabajo"
+   },
+   {
+    "who": "them",
+    "txt": "vale, me parece bien"
+   },
+   {
+    "step": "5 · Pasar a WhatsApp"
+   },
+   {
+    "who": "me",
+    "txt": "genial. me pasas tu número y te escribo por whatsapp? así no se pierde entre tantos mensajes"
+   },
+   {
+    "who": "them",
+    "txt": "[número]"
+   },
+   {
+    "step": "6 · Confirmar la consulta, ya en WhatsApp"
+   },
+   {
+    "who": "me",
+    "txt": "hola [nombre], soy [tu nombre], el de instagram"
+   },
+   {
+    "who": "me",
+    "txt": "te va bien el [día] a las [hora] o mejor el [día] a las [hora]?"
+   },
+   {
+    "who": "them",
+    "txt": "el [día] mejor"
+   },
+   {
+    "who": "me",
+    "txt": "perfecto, apuntado. el día antes te escribo para recordártelo"
+   },
+   {
+    "step": "→ Al CRM: nombre, de dónde viene, su objetivo con sus palabras, número y fecha de la consulta"
+   }
+  ],
+  "situaciones": [
+   {
+    "id": "seguidor",
+    "t": "Nuevo seguidor",
+    "cuando": "El mismo día que te sigue. Son los más calientes.",
+    "variantes": [
+     {
+      "label": "La de tu embudo",
+      "msgs": [
+       "hola [nombre], bienvenido, he visto que me has seguido",
+       "misión cumplida por mi parte si el contenido te está siendo útil",
+       "cuéntame, desde qué parte de españa me ves?"
+      ]
+     },
+     {
+      "label": "La de Alberto",
+      "msgs": [
+       "hola [nombre], vi que me seguiste, me alegra mucho",
+       "misión cumplida jaja. quiero aportar con el contenido, así que si hay algo que te interese que trate, dímelo",
+       "por cierto, me conectas desde dónde?"
+      ]
+     },
+     {
+      "label": "Más corta",
+      "msgs": [
+       "hola [nombre], gracias por seguirme",
+       "intento que cada vídeo le sirva a alguien de verdad, así que cualquier tema que te interese, me lo dices",
+       "de qué ciudad eres?"
+      ]
+     },
+     {
+      "label": "Directa al objetivo",
+      "msgs": [
+       "buenas [nombre], acabo de ver que me sigues, gracias",
+       "subo cosas de perder grasa y entender tu metabolismo después de los 30 casi todos los días",
+       "tú ahora mismo estás entrenando o te lo estás planteando?"
+      ]
+     }
+    ],
+    "sigue": [
+     "[ciudad], qué bien",
+     "y qué te hizo seguirme, algo de lo que subo te tocó más?"
+    ],
+    "nota": "Cuando conteste, sigue con **el segundo mensaje** (situación 6)."
+   },
+   {
+    "id": "like",
+    "t": "Like en un reel o guardado",
+    "cuando": "Lo ves en la actividad o en las estadísticas del reel. El guardado es oro: le interesa de verdad.",
+    "variantes": [
+     {
+      "label": "Like",
+      "msgs": [
+       "hola [nombre], vi que te gustó el vídeo de [tema del reel]",
+       "te pasa a ti también o lo tienes controlado?"
+      ]
+     },
+     {
+      "label": "Guardado",
+      "msgs": [
+       "buenas [nombre], gracias por guardar el de [tema del reel]",
+       "lo guardaste para ponerlo en práctica o para pasárselo a alguien?"
+      ]
+     },
+     {
+      "label": "Con pregunta de su caso",
+      "msgs": [
+       "hola [nombre], me alegra que te sirviera el de [tema del reel]",
+       "es de lo que más me preguntan. tú cómo lo llevas?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "comentario",
+    "t": "Comentario en un post",
+    "cuando": "Primero contestas en público, corto. Después le escribes por privado.",
+    "variantes": [
+     {
+      "label": "Comentó reprogramar",
+      "msgs": [
+       "hola [nombre], vi que comentaste reprogramar",
+       "te paso la masterclass por aquí",
+       "una pregunta antes, qué te cuesta más ahora mismo, la barriga, el hambre o la energía?"
+      ]
+     },
+     {
+      "label": "En el comentario (público)",
+      "msgs": [
+       "gracias [nombre], justo por eso lo subí"
+      ]
+     },
+     {
+      "label": "Por privado",
+      "msgs": [
+       "hola [nombre], te escribo por aquí por lo que comentaste en [post]",
+       "me quedé con lo de [lo que dijo]. te ha pasado a ti?"
+      ]
+     },
+     {
+      "label": "Por privado, otra",
+      "msgs": [
+       "buenas [nombre], gracias por comentar",
+       "lo de [lo que dijo] me lo cuenta mucha gente. desde cuándo te pasa?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "historia",
+    "t": "Respuesta a una historia o a un sticker",
+    "cuando": "Encuesta, quiz, caja de preguntas o una respuesta a tu historia. Contesta en menos de una hora.",
+    "variantes": [
+     {
+      "label": "Escribió info",
+      "msgs": [
+       "hola [nombre], gracias por escribirme",
+       "para ver si te puedo ayudar, cuéntame tres cosas. qué edad tienes, cuántas horas pasas sentado y qué te gustaría cambiar"
+      ]
+     },
+     {
+      "label": "Votó una encuesta",
+      "msgs": [
+       "hola [nombre], gracias por votar",
+       "pusiste [su respuesta]. por qué esa y no la otra?"
+      ]
+     },
+     {
+      "label": "Respondió a la historia",
+      "msgs": [
+       "gracias por contestar [nombre]",
+       "lo que dices de [lo que dijo] tiene más miga de lo que parece. te pasa a menudo?"
+      ]
+     },
+     {
+      "label": "Caja de preguntas",
+      "msgs": [
+       "hola [nombre], te contesto en historias, pero te escribo también por aquí",
+       "para responderte bien, [pregunta concreta sobre su caso]?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "frio",
+    "t": "En frío: gente de cuentas de tu nicho",
+    "cuando": "Perfiles que siguen o comentan en cuentas de gimnasios, comida preparada, tiendas de suplementos u otros influencers de tu nicho. Mira su perfil antes: fotos suyas y algo de actividad.",
+    "variantes": [
+     {
+      "label": "Trabajo de oficina",
+      "msgs": [
+       "hola [nombre], soy sergio",
+       "te vi comentando en [cuenta] lo de pasar todo el día sentado",
+       "yo ayudo justo a hombres de más de 30 con trabajo de oficina a perder la barriga comiendo lo de casa",
+       "tú cuántas horas pasas sentado al día?"
+      ]
+     },
+     {
+      "label": "La de Alberto",
+      "msgs": [
+       "hola [nombre], soy [tu nombre]",
+       "me has aparecido entre gente relacionada con nutrición y deporte",
+       "tengo un proyecto donde ayudo a hombres de 30 a 50 que pasan 8 o 10 horas sentados a perder la barriga y que no vuelva, comiendo lo de casa, la verdad que le pongo mucha energía",
+       "cuéntame, estás entrenando ahora? qué objetivo llevas?"
+      ]
+     },
+     {
+      "label": "Por un comentario",
+      "msgs": [
+       "hola [nombre], vi tu comentario en [cuenta]",
+       "yo me dedico a ayudar a hombres de 30 a 50 que pasan 8 o 10 horas sentados a perder la barriga y que no vuelva, comiendo lo de casa",
+       "tú estás entrenando ahora o lo tienes parado?"
+      ]
+     },
+     {
+      "label": "Por una cuenta que sigue",
+      "msgs": [
+       "buenas [nombre], soy [tu nombre]",
+       "te vi por [gimnasio, tienda o cuenta] y me dio por escribirte, me dedico a esto de perder grasa y entender tu metabolismo después de los 30",
+       "llevas tiempo entrenando o estás empezando?"
+      ]
+     }
+    ],
+    "nota": "Como mucho 3 mensajes seguidos en el primer contacto. Si no contesta, ese día no insistas: entra en el seguimiento de los días 2, 7 y 14."
+   },
+   {
+    "id": "segundo",
+    "t": "El segundo mensaje",
+    "cuando": "Cuando ya te ha contestado al primero. Aquí cuentas a qué te dedicas y preguntas por su objetivo.",
+    "variantes": [
+     {
+      "label": "Para tu nicho",
+      "msgs": [
+       "te escribo porque ayudo a un grupo pequeño de hombres de más de 30 con trabajo sedentario a perder grasa y que no vuelva",
+       "ahora que llegan las cenas y el año nuevo, cuéntame qué te gustaría lograr. perder la barriga, recuperar energía, algo así"
+      ]
+     },
+     {
+      "label": "En diciembre",
+      "msgs": [
+       "te escribo porque me dedico a ayudar a un grupo pequeño de personas con nutrición y entrenamiento",
+       "ahora que llega el año nuevo y todos nos ponemos algún propósito, cuéntame qué te gustaría lograr. perder grasa, ganar músculo, algo así"
+      ]
+     },
+     {
+      "label": "Desde enero (la de Alberto)",
+      "msgs": [
+       "te escribo porque me dedico a ayudar a un grupo pequeño de personas con nutrición y entrenamiento",
+       "ahora a inicio de año que todos nos ponemos algún propósito, cuéntame qué te gustaría lograr. perder grasa, ganar músculo, algo así"
+      ]
+     },
+     {
+      "label": "Con lo que ya ha probado",
+      "msgs": [
+       "yo trabajo con poca gente a la vez, para poder estar encima de cada uno",
+       "por eso te pregunto. qué te gustaría cambiar ahora mismo, y qué has probado ya?"
+      ]
+     }
+    ],
+    "sigue": [
+     "y qué es lo que más te ha costado hasta ahora?",
+     "lo has intentado por tu cuenta o con alguien?"
+    ],
+    "nota": "Escucha y repregunta 1 o 2 veces antes de proponer nada. Apunta su objetivo con sus palabras."
+   },
+   {
+    "id": "consulta",
+    "t": "El paso a consulta",
+    "cuando": "Cuando ya sabes su objetivo y qué ha probado, después de 3–4 intercambios. Nunca antes.",
+    "variantes": [
+     {
+      "label": "La de Alberto",
+      "msgs": [
+       "te puedo explicar cómo trabajo",
+       "le doy la máxima atención a cada persona, es un proyecto que llevo tiempo haciendo y ahora lo estoy desarrollando más a fondo",
+       "pero antes me gustaría ver bien tu situación",
+       "podemos hacer una consulta, es totalmente gratuita. sales con lo que tienes que hacer, y si tiene sentido y ves que necesitas guía y no solo información, ahí te haría una propuesta de trabajo"
+      ]
+     },
+     {
+      "label": "Con dos opciones de día",
+      "msgs": [
+       "por lo que me cuentas, creo que te puedo ayudar",
+       "lo que hago es una consulta gratuita de [30] minutos. vemos tu caso con calma y te vas con un plan claro",
+       "si luego quieres que lo hagamos juntos, te cuento cómo. y si no, el plan te lo llevas igual",
+       "te viene mejor el [día] o el [día]?"
+      ]
+     },
+     {
+      "label": "Corta",
+      "msgs": [
+       "por mensajes esto se queda corto",
+       "si quieres hacemos una consulta gratis y te digo qué haría yo en tu caso",
+       "sin compromiso. qué día te va bien?"
+      ]
+     }
+    ],
+    "nota": "Siempre dos opciones de día, como mucho a 2–3 días vista. Si dice que sí, pasa a WhatsApp."
+   },
+   {
+    "id": "whatsapp",
+    "t": "Pasar a WhatsApp",
+    "cuando": "Cuando acepta la consulta o la conversación va bien y es más cómodo seguir por ahí.",
+    "variantes": [
+     {
+      "label": "Al agendar",
+      "msgs": [
+       "genial. para no perderte entre tantos mensajes de aquí, me pasas tu número y te escribo por whatsapp?",
+       "así te mando la hora y lo que necesito que tengas preparado"
+      ]
+     },
+     {
+      "label": "Natural",
+      "msgs": [
+       "perfecto. por aquí a veces se me pierden los mensajes",
+       "si te parece seguimos por whatsapp. me dejas tu número?"
+      ]
+     },
+     {
+      "label": "Primer mensaje en WhatsApp",
+      "msgs": [
+       "hola [nombre], soy [tu nombre], el de instagram",
+       "te escribo por aquí como quedamos. la consulta es el [día] a las [hora], te va bien?",
+       "guárdame el número para que te lleguen bien los mensajes"
+      ]
+     }
+    ],
+    "nota": "Si no quiere dar el número, no pasa nada: agendas por Instagram igual. Pide que te guarde el contacto para que vea tus estados."
+   },
+   {
+    "id": "noresponde",
+    "t": "No responde: días 2, 7 y 14",
+    "cuando": "Desde el CRM, lo primero de la mañana. Tres toques y se cierra.",
+    "variantes": [
+     {
+      "label": "Día 2",
+      "msgs": [
+       "hola [nombre], te lo dejo por aquí por si se te pasó",
+       "sigues con ganas de [su objetivo]?"
+      ]
+     },
+     {
+      "label": "Día 7",
+      "msgs": [
+       "[nombre], me acordé de ti viendo [un caso, un vídeo, algo relacionado]",
+       "lo de [su objetivo] sigue en pie o lo has dejado para más adelante?"
+      ]
+     },
+     {
+      "label": "Día 14",
+      "msgs": [
+       "hola [nombre], entiendo que ahora no es tu momento y está bien",
+       "si en algún momento quieres retomarlo, aquí estoy. que te vaya muy bien"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "objeciones",
+    "t": "Objeciones cortas",
+    "cuando": "Primero entender, luego responder. Sin discutir y sin presionar.",
+    "variantes": [
+     {
+      "label": "Ya perdí kilos y los recuperé",
+      "msgs": [
+       "te entiendo, es lo que más me cuentan",
+       "no fallaste tú, falló el método. bajar rápido y sin músculo casi siempre acaba en rebote",
+       "cuántas veces te ha pasado?"
+      ]
+     },
+     {
+      "label": "No quiero comer aparte",
+      "msgs": [
+       "no hace falta",
+       "trabajo con la comida de casa, la misma que tu familia, cambiando cantidades y orden",
+       "qué soléis comer en casa entre semana?"
+      ]
+     },
+     {
+      "label": "No tengo dinero",
+      "msgs": [
+       "te entiendo, y no quiero que hagas algo que te ahogue",
+       "la consulta es gratis igual y sales con lo que tienes que hacer. luego decides tú con calma"
+      ]
+     },
+     {
+      "label": "No tengo tiempo",
+      "msgs": [
+       "es lo que más me dicen, y tiene sentido",
+       "justo por eso lo planteo para que quepa en tu día. cuánto tiempo real tienes a la semana, siendo sincero?"
+      ]
+     },
+     {
+      "label": "Ya entreno solo",
+      "msgs": [
+       "eso está muy bien, ya tienes lo más difícil",
+       "y estás consiguiendo lo que quieres o sientes que te has estancado?"
+      ]
+     },
+     {
+      "label": "Me lo pienso",
+      "msgs": [
+       "claro, piénsalo bien",
+       "para ayudarte a decidir, qué es lo que te hace dudar. el dinero, el tiempo o si te va a funcionar?",
+       "lo hablamos el [día], te parece?"
+      ]
+     }
+    ],
+    "nota": "En la llamada, las objeciones se trabajan con tu guion de cierre. Aquí solo se trata de no cerrar la puerta."
+   },
+   {
+    "id": "reactivar",
+    "t": "Reactivar antiguos clientes y leads parados",
+    "cuando": "Antes de buscar gente nueva: quien ya te dijo que sí o que se lo pensaba vale más que cien seguidores nuevos.",
+    "variantes": [
+     {
+      "label": "Antiguo cliente",
+      "msgs": [
+       "hola [nombre], cuánto tiempo",
+       "me acordé de ti el otro día viendo [fotos de su cambio, algo que hicisteis]. cómo lo llevas?"
+      ]
+     },
+     {
+      "label": "Lead parado",
+      "msgs": [
+       "hola [nombre], hace un tiempo hablamos de [su objetivo]",
+       "te escribo porque he cambiado cosas en cómo trabajo y me acordé de ti. cómo estás ahora con eso?"
+      ]
+     },
+     {
+      "label": "Pedir referidos",
+      "msgs": [
+       "una cosa [nombre], si conoces a alguien que esté como estabas tú al empezar, pásale mi contacto",
+       "le voy a cuidar igual que a ti, eso te lo prometo"
+      ]
+     }
+    ],
+    "nota": "Primero escuchar. Si responde, sigue el recorrido desde el paso a consulta. Apunta fecha y estado en el CRM."
+   }
+  ],
+  "volumenH": "Cuántas y cuándo",
+  "volumen": [
+   "Empieza con **20–30 conversaciones nuevas al día** la primera semana y sube cada semana hasta la meta de tu sistema (**100 al día en 2 rondas de 50 [confirmar]**).",
+   "Repártelas en **2–3 tandas al día**: mañana, mediodía y tarde-noche. **Por la tarde-noche es cuando más responde la gente.**",
+   "**Antes de abrir nuevas, responde a todos los que te han contestado.** Una conversación viva vale más que diez nuevas.",
+   "**Varía el texto**: usa las variantes, cambia el orden y mete algo de su perfil. Nunca copiar y pegar idéntico a todo el mundo.",
+   "**Nunca automatices.** Ni bots ni programas de mensajes masivos: te pueden bloquear la cuenta y se nota.",
+   "Si Instagram te limita los mensajes, para ese día y vuelve al siguiente con menos volumen.",
+   "Los seguimientos de los días 2, 7 y 14, lo primero de la mañana y desde el CRM."
+  ],
+  "crmH": "Qué apuntar",
+  "crm": [
+   "Cada persona que te responde entra al CRM **ese mismo día**: nombre, usuario, **de dónde viene** (nuevo seguidor, frío, historia, comentario, info), **su objetivo con sus palabras** y **en qué paso está**.",
+   "Cuando te da el número: apúntalo y cambia el estado a **WhatsApp**.",
+   "Consulta agendada: **día y hora**, y el recordatorio del día antes.",
+   "Si no responde: la fecha del **siguiente seguimiento** (día 2, 7 o 14).",
+   "Cierra el día con **10–15 minutos de CRM** (está en tu plantilla de Mi día)."
+  ],
+  "registro": [
+   "**Conversaciones abiertas**: solo las nuevas que abres tú ese día, no los seguimientos.",
+   "**Te han respondido**: personas que contestan ese día, sean de hoy o de antes.",
+   "**WhatsApp**: números que te dan. **Consultas**: agendadas con día y hora.",
+   "Los mismos números van a tu reporte diario para Alberto."
+  ],
+  "crmUrl": "https://claude.ai/artifact/SNdSbkZJYXYTivfLQktH47"
+ },
+ "midia": {
+  "h": "Tus bloques de hoy",
+  "metodoH": "Sprints: bloques de 1 hora",
+  "intro": "Trabajas por **sprints**: un bloque de 1 hora = **25 minutos de trabajo + 10 de descanso + 25 de trabajo**. Haz **entre 3 y 6 bloques al día**. Cada bloque tiene **una sola tarea**, decidida antes de empezar. Tu horario exacto no consta en tu sistema [confirmar]: los bloques siguen el orden de un día normal y los ajustas a tus horas (la tanda de la tarde-noche, al salir de trabajar tu cliente). Con 3 bloques el día cuenta como cumplido.",
+  "minBloques": 3,
+  "maxBloques": 6,
+  "checks": [
+   {
+    "k": "cConv",
+    "t": "Conversaciones (1–2 bloques)",
+    "d": "Mañana y tarde-noche, que es cuando más responde la gente"
+   },
+   {
+    "k": "cCont",
+    "t": "Contenido publicado e historias",
+    "d": "Las piezas del día y los 3 bloques de historias"
+   },
+   {
+    "k": "cGrab",
+    "t": "Grabación o edición",
+    "d": "Los días de grabación por lotes, varios bloques seguidos; el resto, editar con Claude"
+   },
+   {
+    "k": "cAcad",
+    "t": "Academia (1 bloque)",
+    "d": "Empieza por el módulo de conversaciones y el de productividad"
+   },
+   {
+    "k": "cCrm",
+    "t": "CRM al cerrar el día",
+    "d": "10–15 minutos: quién respondió, seguimientos de mañana, consultas"
+   }
+  ],
+  "diaH": "Un día normal",
+  "dia": [
+   {
+    "h": "Mañana",
+    "b": "Bloque 1 · Conversaciones, tanda 1",
+    "d": "Primero respondes a todos, luego seguimientos 2/7/14 desde el CRM y después nuevas.",
+    "sp": true
+   },
+   {
+    "h": "Media mañana",
+    "b": "Bloque 2 · Contenido del día",
+    "d": "Publicar lo que toca, historias de la mañana y responder comentarios."
+   },
+   {
+    "h": "Mediodía",
+    "b": "Historias del mediodía (10 min)",
+    "d": "No es un bloque: lo haces en un descanso."
+   },
+   {
+    "h": "Tarde",
+    "b": "Bloque 3 · Edición y organización con Claude / Claude Code",
+    "d": "Montajes, subtítulos, versiones de gancho y preparar los guiones de la próxima grabación.",
+    "sp": true
+   },
+   {
+    "h": "Tarde",
+    "b": "Bloque 4 · Academia de Alberto",
+    "d": "Un módulo y aplicarlo en el siguiente bloque."
+   },
+   {
+    "h": "Tarde-noche",
+    "b": "Bloque 5 · Conversaciones, tanda 2",
+    "d": "La tanda que más responde. Primero los que contestaron, luego nuevas.",
+    "sp": true
+   },
+   {
+    "h": "Al cerrar",
+    "b": "CRM 10–15 min",
+    "d": "Quién respondió, seguimientos de mañana, consultas. Y marca aquí tu día."
+   }
+  ],
+  "diaGrabH": "Tu día de grabación por lotes (lunes)",
+  "diaGrab": [
+   {
+    "h": "Mañana",
+    "b": "Bloque 1 · Conversaciones, tanda 1",
+    "d": "No se salta ni el día de grabar.",
+    "sp": true
+   },
+   {
+    "h": "Bloques 2–4",
+    "b": "Grabación por lotes, 3 bloques seguidos",
+    "d": "La lista de piezas está en la tarjeta de Grabación del calendario. En los descansos, cambia de ropa o de plano.",
+    "sp": true
+   },
+   {
+    "h": "Bloque 5",
+    "b": "Volcar y primer montaje",
+    "d": "Vídeos a la carpeta 1-sin-editar y pedir a Claude Code el primer montaje."
+   },
+   {
+    "h": "Tarde-noche",
+    "b": "Bloque 6 · Conversaciones, tanda 2",
+    "d": "La que más responde.",
+    "sp": true
+   },
+   {
+    "h": "Al cerrar",
+    "b": "CRM 10–15 min",
+    "d": "Y apunta en el Registro de volumen cuánto has tardado en grabar."
+   }
+  ],
+  "semanaH": "Qué va cada día",
+  "semana": [
+   [
+    "Lunes",
+    "**Grabación por lotes** de la semana · conversaciones ×2 · CRM"
+   ],
+   [
+    "Martes",
+    "Conversaciones ×2 · edición con Claude · CRM"
+   ],
+   [
+    "Miércoles",
+    "Conversaciones ×2 · **YouTube \"Mi día\"** · caso de la semana en historias (INFO) · CRM"
+   ],
+   [
+    "Jueves",
+    "Conversaciones ×2 · **directo a las 20:30** (30 min) · CRM"
+   ],
+   [
+    "Viernes",
+    "Conversaciones ×2 · **YouTube explicativo** · academia · CRM"
+   ],
+   [
+    "Sábado",
+    "Conversaciones: 1 tanda + responder · revisión de la semana · CRM"
+   ],
+   [
+    "Domingo",
+    "Responder · preparar guiones y lista de planos del lunes"
+   ]
+  ],
+  "consejos": [
+   "**Móvil fuera** durante los 25 minutos (otra habitación o modo avión), salvo en los bloques de conversaciones.",
+   "**Una sola tarea por bloque.** Si te acuerdas de otra cosa, la apuntas y sigues.",
+   "**En el descanso, prepara el bloque siguiente**: abre el guion, la carpeta o la lista del CRM. Nada de redes.",
+   "Decide la noche anterior qué va en cada bloque de mañana.",
+   "Si un día solo puedes 3 bloques: conversaciones, contenido y conversaciones otra vez. Y el CRM al cerrar.",
+   "Lo que más te cuesta, en el primer bloque del día."
+  ],
+  "academia": [
+   "**1 bloque al día** (o 3–4 a la semana) en la academia de Alberto.",
+   "Empieza por el **módulo de conversaciones** y el **de productividad**: son los que más se notan este mes.",
+   "Lo que veas, aplícalo en el bloque siguiente. Ver sin aplicar no cuenta.",
+   "Apunta tus dudas y llévaselas a Alberto."
+  ]
+ },
+ "footer": "",
+ "ui": {},
+ "soloTabs": [
+  "conversaciones",
+  "midia"
+ ]
+};
+/*CFG-END*/
+
+const T = s => (CFG.ui && CFG.ui[s]) || s;
+const TYPES = CFG.TYPES;
+const FUNNEL = {
+  tofu: { name: "TOFU", long: T("TOFU · que te descubran y te sigan"), c: "--f-tofu" },
+  mofu: { name: "MOFU", long: T("MOFU · que vean cómo trabajas y confíen"), c: "--f-mofu" },
+  bofu: { name: "BOFU", long: T("BOFU · que te escriban") + " " + CFG.palabra, c: "--f-bofu" },
+};
+const STATUSES = {
+  idea: { name: T("Idea"), c: "--s-idea" }, guion: { name: T("Guion"), c: "--s-guion" },
+  grabado: { name: T("Grabado"), c: "--s-grabado" }, editado: { name: T("Editado"), c: "--s-editado" },
+  publicado: { name: T("Publicado"), c: "--s-publicado" },
+};
+const GRAB_STATUSES = ["idea", "publicado"];
+const XPOF = t => (TYPES[t] && TYPES[t].xp) || 30;
+const FIRST = CFG.FIRST, LAST = CFG.LAST, MONTH = FIRST.slice(0, 7);
+const DOW = CFG.lang === "en" ? ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"] : ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"];
+const MONTHS = CFG.lang === "en" ? ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"] : ["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+const MON = MONTHS[Number(MONTH.slice(5)) - 1];
+const SECTIONS = [["contenido", T("Contenido")], ["historias", T("Historias")], ["conversaciones", T("Conversaciones")], ["midia", T("Mi día")]].filter(s => !Array.isArray(CFG.soloTabs) || CFG.soloTabs.includes(s[0]));
+
+const state = { items: new Map(), stories: new Map(), dias: new Map(), loaded: { items: false, stories: false, dias: false }, error: null,
+  view: null, types: new Set(Object.keys(TYPES)), status: "all", funnel: "all", open: null, db: null, canWrite: true, regWeek: null, convDay: null, dayDay: null };
+
+const store = { get(k) { try { return localStorage.getItem(CFG.storageKey + "-" + k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(CFG.storageKey + "-" + k, v); } catch (e) {} } };
+state.view = store.get("view");
+const mq = matchMedia("(max-width: 760px)");
+const view = () => state.view || (mq.matches ? "agenda" : "mes");
+mq.addEventListener?.("change", () => render());
+
+const $ = (s, r = document) => r.querySelector(s);
+const el = (tag, attrs = {}, ...kids) => {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "style") n.setAttribute("style", v);
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+    else if (v === true) n.setAttribute(k, "");
+    else if (v !== false && v != null) n.setAttribute(k, v);
+  }
+  for (const c of kids.flat()) if (c != null && c !== false) n.append(c.nodeType ? c : document.createTextNode(c));
+  return n;
+};
+/* Texto con **negritas** simples (contenido propio del CFG, nunca datos de usuarios). */
+const rich = s => { const out = []; String(s || "").split(/(\*\*[^*]+\*\*)/).forEach(p => out.push(p.startsWith("**") && p.endsWith("**") ? el("b", {}, p.slice(2, -2)) : p)); return out; };
+const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const parse = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const addDays = (s, n) => { const d = parse(s); d.setDate(d.getDate()+n); return iso(d); };
+const todayIso = iso(new Date());
+const clampDay = d => d < FIRST ? FIRST : d > LAST ? LAST : d;
+const dayLabel = d => { const dd = parse(d); return `${DOW[(dd.getDay()+6)%7]} ${dd.getDate()} ${MON}`; };
+const allDays = (() => { const out = []; for (let d = FIRST; d <= LAST; d = addDays(d, 1)) out.push(d); return out; })();
+const typeOrder = Object.keys(TYPES);
+const isFeed = i => i.type !== "grabacion" && i.type !== "clase" && !i.optional;
+const weekOf = d => { let w = CFG.WEEKS[0]; for (const x of CFG.WEEKS) if (x.start <= d) w = x; return w; };
+
+async function copyText(text, btn) {
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {
+    const ta = el("textarea", { style: "position:fixed;left:-9999px;top:0" }); ta.value = text; document.body.append(ta); ta.select();
+    try { ok = document.execCommand("copy"); } catch (_) {} ta.remove();
+  }
+  if (btn) { const old = btn.dataset.label || btn.textContent; btn.dataset.label = old; btn.textContent = ok ? T("Copiado") : T("Selecciona y copia"); btn.classList.toggle("ok", ok); setTimeout(() => { btn.textContent = old; btn.classList.remove("ok"); }, 1600); }
+  return ok;
+}
+
+function itemsFor(date) {
+  return [...state.items.values()].filter(i => i.date === date)
+    .sort((a, b) => (a.type === "grabacion" ? -1 : b.type === "grabacion" ? 1 : (a.optional ? 1 : 0) - (b.optional ? 1 : 0) || (a.slot || 0) - (b.slot || 0) || typeOrder.indexOf(a.type) - typeOrder.indexOf(b.type)));
+}
+const visible = i => state.types.has(i.type) && (state.funnel === "all" || (state.funnel === "ad" ? !!i.followAd : i.funnel === state.funnel)) && (state.status === "all" || i.status === state.status ||
+  (state.status === "pendiente" && i.status !== "publicado"));
+
+/* ---------- Cabecera ---------- */
+function renderHeader() {
+  document.title = CFG.title;
+  $("#hLabel").textContent = CFG.label; $("#hTitle").textContent = CFG.h1; $("#hLede").replaceChildren(...rich(CFG.lede));
+  $("#hLinks").replaceChildren(...(CFG.links || []).filter(l => /^https:\/\//.test(l.url)).map(l => el("a", { href: l.url, target: "_blank", rel: "noopener" }, l.t + " ↗")));
+  $("#footText").replaceChildren(...rich(CFG.footer));
+}
+
+/* ---------- Totales ---------- */
+function renderTotals() {
+  const all = [...state.items.values()].filter(isFeed);
+  const pub = all.filter(i => i.status === "publicado").length;
+  const box = $("#totals"); box.replaceChildren();
+  const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
+  box.append(el("div", { class: "tot main" },
+    el("b", {}, String(pub), el("small", {}, ` / ${all.length}`)),
+    el("span", {}, T("Piezas publicadas")),
+    el("div", { class: "meter" }, el("i", { style: `width:${pct(pub, all.length)}%` }))));
+  for (const t of CFG.totalsTypes) {
+    if (!TYPES[t]) continue;
+    const list = all.filter(i => i.type === t), done = list.filter(i => i.status === "publicado").length;
+    box.append(el("div", { class: "tot", style: `color:var(${TYPES[t].c})` },
+      el("b", { style: "color:var(--ink)" }, String(done), el("small", {}, ` / ${list.length}`)),
+      el("span", { style: "color:var(--ink)" }, el("i", { class: "dot", style: `--c:var(${TYPES[t].c})` }), TYPES[t].name),
+      el("div", { class: "meter" }, el("i", { style: `width:${pct(done, list.length)}%` }))));
+  }
+  const mix = $("#fmix"); mix.replaceChildren(el("span", {}, T("Embudo del mes:")));
+  for (const [k, v] of Object.entries(FUNNEL)) mix.append(el("span", {}, el("i", { class: "dot", style: `--c:var(${v.c})` }), `${v.name} `, el("b", {}, String(all.filter(i => i.funnel === k).length))));
+  mix.append(el("span", {}, T("Aptas para anuncio") + " ", el("b", {}, String(all.filter(i => i.followAd).length))));
+  const opt = [...state.items.values()].filter(i => i.optional);
+  if (opt.length) mix.append(el("span", {}, T("Opcionales de marca personal") + " ", el("b", {}, `${opt.filter(i => i.status === "publicado").length}/${opt.length}`)));
+  const st = [...state.stories.values()];
+  const full = st.filter(s => s.m && s.md && s.t).length;
+  box.append(el("div", { class: "tot", style: "color:var(--gold)" },
+    el("b", { style: "color:var(--ink)" }, String(full), el("small", {}, ` / ${st.length}`)),
+    el("span", { style: "color:var(--ink)" }, T("Días con historias completas")),
+    el("div", { class: "meter" }, el("i", { style: `width:${pct(full, st.length)}%` }))));
+}
+
+/* ---------- Barra ---------- */
+const section = () => { const h = location.hash.slice(1); return SECTIONS.some(s => s[0] === h) ? h : SECTIONS[0][0]; };
+function renderToolbar() {
+  const tabs = $("#tabs"); tabs.setAttribute("aria-label", T("Sección"));
+  if (!tabs.children.length) for (const [k, n] of SECTIONS) tabs.append(el("button", { id: "s-" + k, onclick: () => { location.hash = k; } }, n));
+  for (const [k] of SECTIONS) $("#s-" + k).setAttribute("aria-pressed", String(section() === k));
+  const f = $("#filters"); f.replaceChildren();
+  for (const [k, t] of Object.entries(TYPES)) {
+    f.append(el("button", { class: "chipbtn", "aria-pressed": String(state.types.has(k)),
+      onclick: () => { state.types.has(k) ? state.types.delete(k) : state.types.add(k); render(); } },
+      el("i", { class: "dot", style: `--c:var(${t.c})` }), t.name));
+  }
+  const ff = $("#funnelFilter");
+  if (!ff.options.length) {
+    ff.setAttribute("aria-label", T("Filtrar por fase del embudo"));
+    ff.append(el("option", { value: "all" }, T("Todo el embudo")));
+    for (const [k, v] of Object.entries(FUNNEL)) ff.append(el("option", { value: k }, v.long));
+    ff.append(el("option", { value: "ad" }, T("Solo aptas para anuncio")));
+    ff.addEventListener("change", () => { state.funnel = ff.value; render(); });
+  }
+  const s = $("#statusFilter");
+  if (!s.options.length) {
+    s.setAttribute("aria-label", T("Filtrar por estado"));
+    s.append(el("option", { value: "all" }, T("Todos los estados")), el("option", { value: "pendiente" }, T("Sin publicar")));
+    for (const [k, v] of Object.entries(STATUSES)) s.append(el("option", { value: k }, v.name));
+    s.addEventListener("change", () => { state.status = s.value; render(); });
+  }
+  $("#vMes").textContent = T("Mes"); $("#vAgenda").textContent = T("Agenda"); $("#viewSeg").setAttribute("aria-label", T("Vista"));
+  $("#addBtn").textContent = T("+ Añadir pieza");
+  $("#vMes").setAttribute("aria-pressed", String(view() === "mes"));
+  $("#vAgenda").setAttribute("aria-pressed", String(view() === "agenda"));
+  const cont = section() === "contenido";
+  $("#addBtn").hidden = !state.canWrite || !cont;
+  f.hidden = !cont; s.hidden = !cont; ff.hidden = !cont; $("#viewSeg").hidden = !cont;
+  $("#contentHead").hidden = !cont;
+}
+const setView = v => { state.view = v; store.set("view", v); render(); };
+$("#vMes").onclick = () => setView("mes");
+$("#vAgenda").onclick = () => setView("agenda");
+$("#addBtn").onclick = () => openPanel(null);
+addEventListener("hashchange", () => { render(); scrollTo({ top: Math.min(scrollY, $(".bar").offsetTop), behavior: "instant" }); });
+
+function renderLegend() {
+  const l = $("#legend"); l.replaceChildren(el("span", {}, el("b", { style: "color:var(--ink)" }, T("Estados:"))));
+  for (const s of Object.values(STATUSES)) l.append(el("span", {}, el("i", { class: "dot", style: `--c:var(${s.c})` }), s.name));
+  l.append(el("span", {}, el("b", { style: "color:var(--ink)" }, T("Embudo:")), T("TOFU descubrir · MOFU confiar · BOFU escribir") + " " + CFG.palabra + " · " + T("AD apta para anuncio · PRUEBA subir antes como reel de prueba · OPC opcional")));
+  l.append(el("span", {}, el("b", { style: "color:var(--ink)" }, T("Historias:")), T("M mañana · D mediodía · T tarde")));
+}
+
+/* ---------- Piezas ---------- */
+function itemNode(i) {
+  const t = TYPES[i.type] || Object.values(TYPES)[0], s = STATUSES[i.status] || STATUSES.idea;
+  const kind = i.sub ? `${t.name} · ${i.sub}` : t.name;
+  const node = el("button", { class: "item" + (i.status === "publicado" ? " done" : "") + (i.optional ? " opt" : ""), style: `--c:var(${t.c})`,
+      title: `${t.name} · ${i.title}`, onclick: () => openPanel(i.id) },
+    el("span", { class: "rail" }),
+    el("span", { class: "k" }, el("span", {}, kind),
+      el("span", { class: "st", style: `--sc:var(${s.c})` },
+        i.funnel && FUNNEL[i.funnel] ? el("span", { class: "ftag", style: `--fcol:var(${FUNNEL[i.funnel].c})`, title: FUNNEL[i.funnel].long }, FUNNEL[i.funnel].name) : null,
+        i.followAd ? el("span", { class: "ftag adtag", style: "--fcol:var(--gold)", title: T("Apta para anuncio") }, "AD") : null,
+        i.trial ? el("span", { class: "trialtag", title: T("Subir primero como reel de prueba") }, T("PRUEBA")) : null,
+        i.optional ? el("span", { class: "opttag", title: T("Opcional") }, "OPC") : null,
+        i.script ? el("span", { class: "hasScript", title: T("Tiene guion") }, "✎") : null, el("i"))),
+    el("span", { class: "t" }, i.title || T("Sin título")));
+  const done = i.status === "publicado";
+  return el("div", { class: "iw" }, node,
+    el("button", { class: "donebtn", "aria-pressed": String(done), disabled: !state.canWrite,
+      "aria-label": done ? `${T("Desmarcar")} ${i.title}` : `${T("Marcar como hecho")}: ${i.title} (+${XPOF(i.type)} XP)`,
+      title: done ? T("Hecho · pulsa para deshacer") : `${T("Marcar como hecho")} (+${XPOF(i.type)} XP)`,
+      onclick: e => toggleDone(i.id, e) }, "✓"));
+}
+function storiesNode(date) {
+  const s = state.stories.get(date);
+  if (!s) return null;
+  const tk = (k, lab, full) => el("button", { class: "tick", "aria-pressed": String(!!s[k]), "aria-label": `${T("Historias")} ${full} ${date}`,
+    title: `${T("Historias")} · ${full}`, disabled: !state.canWrite,
+    onclick: e => { e.stopPropagation(); toggleStory(date, k, e); } }, lab);
+  return el("div", { class: "stories" }, el("span", { class: "lbl" }, T("Hist.")),
+    tk("m", "M", T("mañana")), tk("md", "D", T("mediodía")), tk("t", "T", T("tarde")));
+}
+const weekHead = w => el("div", { class: "week-head" }, el("h2", {}, w.name),
+  w.focus ? el("span", { class: "focus" + (w.lead ? " lead" : "") }, w.focus) : null, w.note ? el("p", {}, ...rich(w.note)) : null);
+
+function renderMonth(main) {
+  for (const w of CFG.WEEKS) {
+    const days = [...Array(7)].map((_, k) => addDays(w.start, k));
+    const grid = el("div", { class: "grid" });
+    DOW.forEach(d => grid.append(el("div", { class: "dow" }, d)));
+    for (const d of days) {
+      const inRange = d >= FIRST && d <= LAST, dd = parse(d), hol = CFG.holidays[d];
+      const cell = el("div", { class: "day" + (inRange ? "" : " out") + (d === todayIso ? " today" : "") },
+        el("div", { class: "dn" }, String(dd.getDate()), d === todayIso ? el("small", {}, T("Hoy")) : hol ? el("small", { class: "hol" }, hol.short) : !inRange ? el("small", {}, MONTHS[dd.getMonth()]) : null));
+      if (inRange) {
+        itemsFor(d).filter(visible).forEach(i => cell.append(itemNode(i)));
+        const sn = storiesNode(d); if (sn) cell.append(sn);
+      }
+      grid.append(cell);
+    }
+    main.append(el("section", { class: "week", "aria-label": w.name }, weekHead(w),
+      el("div", { style: "overflow-x:auto" }, el("div", { style: "min-width:860px" }, grid))));
+  }
+}
+function renderAgenda(main) {
+  for (const w of CFG.WEEKS) {
+    const days = [...Array(7)].map((_, k) => addDays(w.start, k)).filter(d => d >= FIRST && d <= LAST);
+    const withContent = days.filter(d => itemsFor(d).some(visible) || state.stories.has(d));
+    if (!withContent.length) continue;
+    const list = el("div", { class: "agenda" });
+    for (const d of withContent) {
+      const items = itemsFor(d).filter(visible), hol = CFG.holidays[d];
+      const box = el("div", { class: "aday" + (d === todayIso ? " today" : "") },
+        el("div", { class: "dn" }, el("div", {}, el("b", {}, `${dayLabel(d)}${d === todayIso ? " · " + T("hoy") : ""}`), hol ? el("div", { class: "hol" }, hol.short) : null), storiesNode(d)));
+      items.forEach(i => box.append(itemNode(i)));
+      list.append(box);
+    }
+    main.append(el("section", { class: "week" }, weekHead(w), list));
+  }
+}
+
+function render() {
+  renderToolbar(); renderTotals(); renderXP(); renderRegistro();
+  const main = $("#main"); main.replaceChildren();
+  if (state.error) { main.append(el("div", { class: "notice" }, el("b", {}, T("No se pudo cargar el organizador.") + " "), state.error)); return; }
+  const sec = section();
+  if (sec === "conversaciones") { renderConv(main); return; }
+  if (sec === "midia") { renderDay(main); return; }
+  if (!(state.loaded.items && state.loaded.stories)) {
+    main.append(el("div", { class: "notice" }, el("b", {}, T("Cargando el calendario…") + " "), T("Las piezas aparecerán aquí en un momento."))); return;
+  }
+  if (!state.items.size) {
+    main.append(el("div", { class: "notice" }, el("b", {}, T("Todavía no hay piezas.") + " "), T("Pulsa “+ Añadir pieza” o pídele a Claude que cargue el plan."))); return;
+  }
+  if (sec === "historias") renderStories(main);
+  else view() === "mes" ? renderMonth(main) : renderAgenda(main);
+}
+
+/* ---------- Historias ---------- */
+const fcol = f => CFG.storyFormats[f] || "--soft";
+function renderStories(main) {
+  const S = CFG.stories;
+  main.append(el("section", { class: "card" },
+    el("div", {}, el("span", { class: "label" }, S.label), el("h2", { style: "margin-top:8px" }, S.h)),
+    el("div", { class: "cols2" },
+      el("ol", {}, S.rules.map(([b, t]) => el("li", {}, el("b", {}, b + " "), ...rich(t)))),
+      S.rotation.length ? el("table", { class: "rot", "aria-label": T("Rotación semanal") }, el("tbody", {},
+        S.rotation.map(([d, f]) => el("tr", {}, el("td", {}, d), el("td", {}, el("span", { class: "fbadge", style: `--fc:var(${fcol(f)})` }, f)))))) : null),
+    S.guide.length ? el("details", {}, el("summary", { style: "cursor:pointer;font-weight:800" }, T("Tu orden de historias completo")),
+      el("div", { class: "guide", style: "margin-top:10px" }, S.guide.map(g => el("div", {}, el("b", {}, g.t), g.items.length ? el("ul", {}, g.items.map(x => el("li", {}, ...rich(x)))) : null))),
+      S.extra.map(p => el("p", { class: "note", style: "margin-top:10px" }, ...rich(p)))) : null));
+  for (const w of CFG.WEEKS) {
+    const days = [...Array(7)].map((_, k) => addDays(w.start, k)).filter(d => state.stories.has(d));
+    if (!days.length) continue;
+    const grid = el("div", { class: "sgrid" });
+    for (const d of days) {
+      const s = state.stories.get(d), f = s.format || T("Historias"), hol = CFG.holidays[d];
+      const its = itemsFor(d).filter(i => i.type !== "grabacion");
+      const blk = (k, lab, label, txt) => el("div", { class: "sblk" },
+        el("button", { class: "tick", "aria-pressed": String(!!s[k]), disabled: !state.canWrite, "aria-label": `${T("Historias")} ${label} ${d}`,
+          onclick: e => toggleStory(d, k, e) }, lab),
+        el("div", { class: "tx" }, el("small", {}, label), txt || "—"));
+      grid.append(el("article", { class: "sday" + (d === todayIso ? " today" : d < todayIso ? " past" : ""), style: `--fc:var(${fcol(f)})` },
+        el("div", { class: "head" }, el("b", {}, `${dayLabel(d)}${d === todayIso ? " · " + T("hoy") : ""}`), el("span", { class: "fbadge" }, f)),
+        hol && !(s.goal || "").includes(hol.long) ? el("p", { class: "hol" }, hol.long) : null,
+        s.goal ? el("p", { class: "goal" }, s.goal) : null,
+        its.length ? el("div", { class: "links" }, its.map(i => el("button", { title: `${T("Abrir")}: ${i.title}`, onclick: () => openPanel(i.id) },
+          el("i", { class: "dot", style: `--c:var(${(TYPES[i.type] || {}).c})` }), el("span", {}, `${(TYPES[i.type] || {}).name}: ${i.title}`)))) : null,
+        blk("m", "M", T("Mañana"), s.mText), blk("md", "D", T("Mediodía"), s.mdText), blk("t", "T", T("Tarde"), s.tText),
+        el("div", { class: "stk" }, el("span", {}, el("b", { style: "color:var(--ink)" }, T("Stickers:") + " "), s.sticker || "—"),
+          state.canWrite ? el("button", { onclick: () => openStoryPanel(d) }, T("Editar")) : null)));
+    }
+    main.append(el("section", { class: "week", "aria-label": w.name }, weekHead(w), grid));
+  }
+}
+let storyDraft = null;
+function openStoryPanel(d) {
+  const s = state.stories.get(d); if (!s) return;
+  storyDraft = { id: d, format: s.format || "", goal: s.goal || "", mText: s.mText || "", mdText: s.mdText || "", tText: s.tText || "", sticker: s.sticker || "" };
+  const host = $("#panelHost"); host.replaceChildren();
+  const b = k => e => { storyDraft[k] = e.target.value; };
+  const msg = el("p", { class: "msg", "aria-live": "polite" });
+  const close = () => { storyDraft = null; host.replaceChildren(); };
+  host.append(el("div", { class: "shade", onclick: close }),
+    el("aside", { class: "panel", role: "dialog", "aria-modal": "true", "aria-label": T("Editar historias") },
+      el("div", { class: "top" }, el("span", { class: "label" }, `${T("Historias")} · ${dayLabel(d)}`), el("button", { class: "close", "aria-label": T("Cerrar"), onclick: close }, "×")),
+      el("div", { class: "row2" },
+        field("s-format", T("Formato del día"), el("input", { id: "s-format", value: storyDraft.format, oninput: b("format") })),
+        field("s-sticker", T("Stickers"), el("input", { id: "s-sticker", value: storyDraft.sticker, oninput: b("sticker") }))),
+      field("s-goal", T("Objetivo"), el("textarea", { id: "s-goal", oninput: b("goal") }, storyDraft.goal)),
+      field("s-m", T("Mañana"), el("textarea", { id: "s-m", style: "min-height:110px", oninput: b("mText") }, storyDraft.mText)),
+      field("s-md", T("Mediodía"), el("textarea", { id: "s-md", style: "min-height:130px", oninput: b("mdText") }, storyDraft.mdText)),
+      field("s-t", T("Tarde"), el("textarea", { id: "s-t", style: "min-height:130px", oninput: b("tText") }, storyDraft.tText)),
+      el("div", { class: "actions" },
+        el("button", { class: "primary", onclick: async () => {
+          msg.textContent = T("Guardando…");
+          const { id, ...data } = storyDraft;
+          try { await state.db.collection("stories").doc(id).update(data); close(); }
+          catch (e) { msg.textContent = writeErr(e); }
+        } }, T("Guardar cambios")),
+        el("button", { class: "ghost", onclick: close }, T("Cancelar"))),
+      msg));
+}
+
+/* ---------- Ficha ---------- */
+let draft = null, confirmDel = false;
+function openPanel(id) {
+  state.open = id;
+  const base = id ? state.items.get(id) : null;
+  draft = base ? { ...base } : { id: "", date: clampDay(todayIso), type: typeOrder.find(k => k !== "grabacion") || "grabacion", sub: "", angle: "", title: "", hook: "", cta: "", notes: "", status: "idea", result: "" };
+  confirmDel = false; renderPanel();
+  setTimeout(() => $("#f-title")?.focus(), 30);
+}
+function closePanel() { state.open = null; draft = null; $("#panelHost").replaceChildren(); }
+addEventListener("keydown", e => { if (e.key === "Escape") { if (state.open !== null) closePanel(); else if (storyDraft) { storyDraft = null; $("#panelHost").replaceChildren(); } } });
+
+function field(id, label, input) { return el("div", { class: "field" }, el("label", { for: id }, label), input); }
+function renderPanel() {
+  const host = $("#panelHost"); host.replaceChildren();
+  if (state.open === null || !draft) return;
+  const isNew = !state.open, ro = !state.canWrite, grab = draft.type === "grabacion";
+  const bind = (k) => e => { draft[k] = e.target.value; };
+  const typeSel = el("select", { id: "f-type", disabled: ro, onchange: e => { draft.type = e.target.value; renderPanel(); } },
+    Object.entries(TYPES).map(([k, t]) => el("option", { value: k, selected: draft.type === k }, t.name)));
+  const angles = [...new Set([...(CFG.ANGLES || []), draft.angle].filter(Boolean))];
+  const angleSel = el("select", { id: "f-angle", disabled: ro, onchange: bind("angle") },
+    el("option", { value: "" }, "—"), angles.map(a => el("option", { value: a, selected: draft.angle === a }, a)));
+  const statuses = el("div", { class: "statuses", role: "group", "aria-label": T("Estado") },
+    (grab ? GRAB_STATUSES : Object.keys(STATUSES)).map(k =>
+      el("button", { type: "button", disabled: ro, "aria-pressed": String(draft.status === k), style: `--sc:var(${STATUSES[k].c})`,
+        onclick: () => { draft.status = k; renderPanel(); } }, el("i"), grab && k === "publicado" ? T("Hecho") : grab ? T("Pendiente") : STATUSES[k].name)));
+  const ta = (id, k, ph) => el("textarea", { id, placeholder: ph, disabled: ro, oninput: bind(k) }, draft[k] || "");
+  const msg = el("p", { class: "msg", id: "f-msg", "aria-live": "polite" });
+  const cur = state.items.get(state.open), d = cur && cur.status === "publicado";
+  const panel = el("aside", { class: "panel", role: "dialog", "aria-modal": "true", "aria-label": isNew ? T("Nueva pieza") : T("Editar pieza") },
+    el("div", { class: "top" }, el("span", { class: "label" }, isNew ? T("Nueva pieza") : `${TYPES[draft.type]?.name || T("Pieza")}${draft.sub ? " · " + draft.sub : ""}${draft.optional ? " · " + T("opcional") : ""}`),
+      el("button", { class: "close", "aria-label": T("Cerrar"), onclick: closePanel }, "×")),
+    field("f-title", T("Título / idea"), el("input", { id: "f-title", value: draft.title, disabled: ro, oninput: bind("title") })),
+    isNew || ro ? null : el("button", { class: "bigdone" + (d ? " undo" : ""), onclick: e => toggleDone(state.open, e) },
+        d ? T("✓ Hecho · deshacer") : T("✓ Marcar como hecho"), el("small", {}, d ? `−${XPOF(draft.type)} XP` : `+${XPOF(draft.type)} XP`)),
+    el("div", { class: "field" }, el("label", {}, T("Estado")), statuses),
+    el("div", { class: "row2" },
+      field("f-date", T("Fecha"), el("input", { id: "f-date", type: "date", min: FIRST, max: LAST, value: draft.date, disabled: ro, onchange: bind("date") })),
+      field("f-type", T("Formato"), typeSel)),
+    grab ? null : el("div", { class: "row2" },
+      field("f-angle", T("Ángulo"), angleSel),
+      field("f-sub", T("Nº o tipo dentro del formato"), el("input", { id: "f-sub", value: draft.sub || "", disabled: ro, oninput: bind("sub") }))),
+    grab ? null : el("div", { class: "row2" },
+      field("f-funnel", T("Fase del embudo"), el("select", { id: "f-funnel", disabled: ro, onchange: e => { draft.funnel = e.target.value; } },
+        el("option", { value: "" }, "—"), Object.entries(FUNNEL).map(([k, v]) => el("option", { value: k, selected: draft.funnel === k }, v.long)))),
+      el("label", { class: "check", style: "align-self:end" }, el("input", { type: "checkbox", id: "f-ad", checked: !!draft.followAd, disabled: ro, onchange: e => { draft.followAd = e.target.checked; } }), T("Apta para anuncio"))),
+    grab ? null : field("f-hook", T("Gancho"), ta("f-hook", "hook", T("La primera frase"))),
+    grab ? null : field("f-cta", T("Cierre / CTA"), el("input", { id: "f-cta", value: draft.cta || "", disabled: ro, oninput: bind("cta") })),
+    field("f-notes", T("Notas"), ta("f-notes", "notes", T("Referencias, tomas, recordatorios"))),
+    grab ? null : el("div", { class: "field" },
+      el("div", { class: "fhead" }, el("label", { for: "f-script" }, T("Guion")),
+        el("button", { type: "button", onclick: e => copyText($("#f-script").value, e.currentTarget) }, T("Copiar guion"))),
+      el("textarea", { id: "f-script", class: "script", placeholder: T("Todavía sin guion. Pídeselo a Claude o escríbelo aquí."), disabled: ro, oninput: bind("script") }, draft.script || "")),
+    grab ? null : field("f-result", T("Resultado"), ta("f-result", "result", T("Seguidores nuevos, mensajes por privado, guardados…"))),
+    ro ? el("p", { class: "msg" }, T("Solo lectura: no tienes permiso para editar este organizador.")) :
+    el("div", { class: "actions" },
+      el("button", { class: "primary", onclick: save }, isNew ? T("Añadir al calendario") : T("Guardar cambios")),
+      el("button", { class: "ghost", onclick: closePanel }, T("Cancelar")),
+      el("span", { class: "spacer" }),
+      isNew ? null : el("button", { class: "ghost danger", onclick: () => { if (confirmDel) remove(); else { confirmDel = true; renderPanel(); } } },
+        confirmDel ? T("Pulsa otra vez para borrar") : T("Borrar"))),
+    msg);
+  host.append(el("div", { class: "shade", onclick: closePanel }), panel);
+}
+
+async function save() {
+  const m = $("#f-msg");
+  if (!draft.title.trim()) { m.textContent = T("Escribe un título para guardar la pieza."); return; }
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(draft.date)) { m.textContent = T("Elige una fecha."); return; }
+  if (draft.type === "grabacion" && !GRAB_STATUSES.includes(draft.status)) draft.status = "idea";
+  const data = { ...draft, title: draft.title.trim() };
+  if (!data.id) data.id = `${data.date}-${data.type}-${Date.now().toString(36)}`;
+  const { id, ...rest } = data;
+  m.textContent = T("Guardando…");
+  const prev = state.items.get(id);
+  const wasDone = prev?.status === "publicado", nowDone = data.status === "publicado";
+  if (wasDone !== nowDone) { const r = m.getBoundingClientRect(); xpFx({ x: r.left + 80, y: r.top }, nowDone ? XPOF(data.type) : -XPOF(data.type)); }
+  try { await state.db.collection("items").doc(id).set(rest); m.textContent = T("Guardado"); closePanel(); }
+  catch (e) { m.textContent = writeErr(e); }
+}
+async function remove() {
+  const m = $("#f-msg"); m.textContent = T("Borrando…");
+  try { await state.db.collection("items").doc(state.open).delete(); closePanel(); }
+  catch (e) { m.textContent = writeErr(e); }
+}
+const pending = new Set();
+async function toggleStory(date, k, ev) {
+  const s = state.stories.get(date); if (!s || pending.has("s" + date)) return;
+  const c = ["m", "md", "t"].filter(x => s[x]).length;
+  const delta = s[k] ? -(CFG.storyXP + (c === 3 ? CFG.storyBonus : 0)) : CFG.storyXP + (c + 1 === 3 ? CFG.storyBonus : 0);
+  pending.add("s" + date);
+  xpFx(ev, delta);
+  try { await state.db.collection("stories").doc(date).update({ [k]: !s[k] }); }
+  catch (e) { alertBar(writeErr(e)); }
+  finally { pending.delete("s" + date); }
+}
+async function toggleDone(id, ev) {
+  const i = state.items.get(id); if (!i || pending.has(id)) return;
+  const was = i.status === "publicado";
+  const next = was ? (i.prevStatus && i.prevStatus !== "publicado" ? i.prevStatus : (i.type === "grabacion" ? "idea" : "editado")) : "publicado";
+  pending.add(id);
+  xpFx(ev, was ? -XPOF(i.type) : XPOF(i.type));
+  if (draft && state.open === id) draft.status = next;
+  try { await state.db.collection("items").doc(id).update(was ? { status: next, doneAt: "" } : { status: "publicado", prevStatus: i.status, doneAt: new Date().toISOString() }); if (state.open === id) renderPanel(); }
+  catch (e) { alertBar(writeErr(e)); }
+  finally { pending.delete(id); }
+}
+
+/* ---------- XP ---------- */
+function dayXP(x) {
+  if (!x) return 0;
+  const D = CFG.dayXP, b = Math.min(Number(x.bloques) || 0, CFG.midia.maxBloques || 6);
+  const checks = (CFG.midia.checks || []).filter(c => x[c.k]).length;
+  return b * D.block + checks * D.check + (b >= (CFG.midia.minBloques || 3) ? D.bonus : 0) + (Number(x.consultas) || 0) * D.consulta;
+}
+function computeXP() {
+  let xp = 0;
+  for (const i of state.items.values()) if (i.status === "publicado") xp += XPOF(i.type);
+  for (const s of state.stories.values()) { const c = ["m", "md", "t"].filter(x => s[x]).length; xp += c * CFG.storyXP + (c === 3 ? CFG.storyBonus : 0); }
+  for (const x of state.dias.values()) xp += dayXP(x);
+  return xp;
+}
+const levelOf = xp => { let l = 0; CFG.LEVELS.forEach(([min], k) => { if (xp >= min) l = k; }); return l; };
+let xpEls = null;
+function renderXP() {
+  const box = $("#xp"), L = CFG.LEVELS;
+  if (!xpEls) {
+    xpEls = { lvl: el("span", { class: "xplvl" }), name: el("div", { class: "xpname" }), num: el("div", { class: "xpnum" }),
+      fill: el("i"), meta: el("div", { class: "xpmeta" }), ladder: el("div", { class: "ladder", "aria-hidden": "true" }), lv: el("div", { class: "lv" }) };
+    const feedTypes = Object.entries(TYPES).filter(([k]) => k !== "grabacion").sort((a, b) => b[1].xp - a[1].xp);
+    const D = CFG.dayXP;
+    box.append(
+      el("div", { class: "xptop" }, el("div", {}, xpEls.lvl, xpEls.name), xpEls.num),
+      el("div", { class: "xpbar", role: "img", "aria-label": T("Barra de experiencia") }, xpEls.fill),
+      xpEls.meta, xpEls.ladder,
+      el("details", { class: "xpinfo" }, el("summary", {}, T("Cuánto vale cada cosa")),
+        el("ul", {},
+          el("li", {}, `${T("Mi día")}: ${D.block} XP ${T("por bloque de 1 hora")}, ${D.check} XP ${T("por cada check")}, +${D.bonus} XP ${T("si cumples el mínimo de bloques")}`),
+          el("li", {}, `${T("Conversaciones")}: +${D.consulta} XP ${T("por cada consulta agendada")}`)),
+        xpEls.lv));
+  }
+  const xp = computeXP(), l = levelOf(xp);
+  const [min, name] = L[l], nextL = L[l + 1];
+  xpEls.lvl.textContent = `${T("Nivel")} ${l + 1} ${T("de")} ${L.length}`;
+  xpEls.name.textContent = name;
+  xpEls.num.replaceChildren(String(xp), el("small", {}, "XP"));
+  const pct = nextL ? (xp - min) / (nextL[0] - min) * 100 : 100;
+  xpEls.fill.style.width = Math.max(0, Math.min(100, pct)) + "%";
+  xpEls.meta.replaceChildren(
+    nextL ? el("span", {}, T("Siguiente:") + " ", el("b", {}, nextL[1]), ` · ${T("faltan")} ${nextL[0] - xp} XP`) : el("span", {}, el("b", {}, T("Nivel máximo.")), " " + T("Ahora a mantenerlo.")),
+    el("span", {}, `${T("Racha")}: ${streak().cur} ${streak().cur === 1 ? T("día") : T("días")}`));
+  xpEls.ladder.replaceChildren(...L.map(([m, n], k) => el("span", { class: k <= l ? "on" : "", title: `${n} · ${m} XP` })));
+  xpEls.lv.replaceChildren(...L.map(([m, n], k) => el("span", { class: k === l ? "cur" : "" }, `${k + 1}. ${n} · ${m} XP`)));
+}
+function xpFx(ev, delta) {
+  if (!delta) return;
+  const before = computeXP(), after = before + delta;
+  let x = innerWidth / 2, y = innerHeight / 2;
+  if (ev && "clientX" in ev && (ev.clientX || ev.clientY)) { x = ev.clientX; y = ev.clientY; }
+  else if (ev?.currentTarget?.getBoundingClientRect) { const r = ev.currentTarget.getBoundingClientRect(); x = r.left + r.width / 2; y = r.top; }
+  else if (ev && "x" in ev) { x = ev.x; y = ev.y; }
+  const f = el("div", { class: "xpfloat" + (delta < 0 ? " neg" : ""), style: `left:${x}px;top:${y}px` }, `${delta > 0 ? "+" : "−"}${Math.abs(delta)} XP`);
+  document.body.append(f); setTimeout(() => f.remove(), 1300);
+  if (delta > 0) {
+    const card = $("#xp"); card.classList.remove("pulse"); void card.offsetWidth; card.classList.add("pulse");
+    const lb = levelOf(before), la = levelOf(after);
+    if (la > lb) {
+      const t = el("div", { class: "lvlup", role: "status" }, el("div", {}, el("span", {}, `${T("Subes al nivel")} ${la + 1}`), el("b", {}, CFG.LEVELS[la][1])));
+      setTimeout(() => { document.body.append(t); setTimeout(() => t.remove(), 2700); }, 350);
+    }
+  }
+}
+function writeErr(e) {
+  if (e && (e.code === "permission_denied" || e.code === "not_granted")) { state.canWrite = false; render(); return T("No tienes permiso para editar este organizador."); }
+  if (e && e.code === "quota_exceeded") return T("Se ha llenado el espacio de datos. Avisa a Alberto.");
+  return T("No se ha podido guardar. Revisa la conexión y vuelve a intentarlo.");
+}
+function alertBar(t) { const n = el("div", { class: "notice", role: "status" }, t); $("#main").prepend(n); setTimeout(() => n.remove(), 5000); }
+
+/* ---------- Registro de volumen (por semana, guardado en la 1.ª grabación de la semana) ---------- */
+let regEls = null;
+const weekDays = w => [...Array(7)].map((_, k) => addDays(w.start, k)).filter(d => d >= FIRST && d <= LAST);
+const grabOfWeek = w => { const ds = weekDays(w); return [...state.items.values()].filter(i => i.type === "grabacion" && ds.includes(i.date)).sort((a, b) => a.date < b.date ? -1 : 1)[0]; };
+function renderRegistro() {
+  const box = $("#registro"), R = CFG.registro;
+  if (state.regWeek == null) { const t = clampDay(todayIso); state.regWeek = Math.max(0, CFG.WEEKS.findIndex(w => w === weekOf(t))); }
+  const w = CFG.WEEKS[state.regWeek];
+  if (!regEls) {
+    const saveF = k => async e => {
+      const v = e.target.value, g = grabOfWeek(CFG.WEEKS[state.regWeek]);
+      if (!state.db || !g) return;
+      try { await state.db.collection("items").doc(g.id).update({ [k]: v }); regEls.msg.textContent = T("Guardado"); setTimeout(() => { regEls.msg.textContent = ""; }, 1600); }
+      catch (err) { regEls.msg.textContent = writeErr(err); }
+    };
+    const mv = dlt => { state.regWeek = Math.max(0, Math.min(CFG.WEEKS.length - 1, state.regWeek + dlt)); renderRegistro(); };
+    regEls = { num: el("b"), fill: el("i"), verdict: el("p", { class: "verdict" }), msg: el("span", { class: "msg", "aria-live": "polite" }), wk: el("span"),
+      grab: el("input", { id: "r-grab", type: "number", min: "0", inputmode: "numeric", placeholder: "0", onchange: saveF("tGrab") }),
+      edit: el("input", { id: "r-edit", type: "number", min: "0", inputmode: "numeric", placeholder: "0", onchange: saveF("tEdit") }),
+      feel: el("select", { id: "r-feel", onchange: saveF("feeling") }, el("option", { value: "" }, "—"), el("option", { value: "bien" }, T("Sin agobio")),
+        el("option", { value: "justo" }, T("Justo, pero llego")), el("option", { value: "agobio" }, T("Agobiado"))) };
+    box.setAttribute("aria-label", R.title);
+    box.append(
+      el("div", { class: "reghead" }, el("div", {}, el("span", { class: "label" }, R.title), el("h2", { style: "margin-top:6px" }, R.h)),
+        el("div", { class: "wknav" }, el("button", { "aria-label": T("Semana anterior"), onclick: () => mv(-1) }, "‹"), regEls.wk, el("button", { "aria-label": T("Semana siguiente"), onclick: () => mv(1) }, "›"))),
+      el("div", { class: "regcols" },
+        el("div", { class: "regcount" }, el("div", { class: "big" }, regEls.num), el("span", {}, T("piezas publicadas esta semana")), el("div", { class: "meter" }, regEls.fill)),
+        el("div", { class: "regform" }, field("r-grab", T("Minutos grabando"), regEls.grab), field("r-edit", T("Minutos editando"), regEls.edit), field("r-feel", T("Cómo te has sentido"), regEls.feel)),
+        el("div", { class: "regrule" }, el("b", {}, R.ruleTitle), el("ul", {}, R.rules.map(r => el("li", {}, r))), regEls.verdict, regEls.msg)));
+  }
+  regEls.wk.textContent = w.name;
+  const ds = weekDays(w);
+  const feed = [...state.items.values()].filter(i => isFeed(i) && ds.includes(i.date));
+  const total = feed.length, pub = feed.filter(i => i.status === "publicado").length;
+  regEls.num.replaceChildren(String(pub), el("small", {}, ` / ${total}`));
+  regEls.fill.style.width = (total ? Math.round(pub / total * 100) : 0) + "%";
+  const g = grabOfWeek(w) || {};
+  if (document.activeElement !== regEls.grab) regEls.grab.value = g.tGrab || "";
+  if (document.activeElement !== regEls.edit) regEls.edit.value = g.tEdit || "";
+  if (document.activeElement !== regEls.feel) regEls.feel.value = g.feeling || "";
+  const dis = !state.canWrite || !g.id;
+  regEls.grab.disabled = regEls.edit.disabled = regEls.feel.disabled = dis;
+  const p = total ? pub / total : 0;
+  let v;
+  if (!total) v = "";
+  else if (p >= 1 && g.feeling === "bien") v = T("Todo publicado y sin agobio: la semana que viene sube el volumen.");
+  else if (p >= 1 && g.feeling === "agobio") v = T("Todo publicado, pero con agobio: la semana que viene se mantiene.");
+  else if (p >= 1) v = T("Todo publicado. Marca cómo te has sentido para decidir la semana que viene.");
+  else if (p >= .7) v = `${T("Hoy por hoy")}: ${pub} ${T("de")} ${total}. ${T("Si acabas así, la semana que viene se mantiene.")}`;
+  else v = `${T("Hoy por hoy")}: ${pub} ${T("de")} ${total}. ${T("Si la semana acaba por debajo del 70 %, la que viene baja el volumen.")}`;
+  regEls.verdict.textContent = v;
+}
+
+/* ---------- Días (Conversaciones + Mi día): colección "dias", doc = fecha ---------- */
+const dayDoc = d => state.dias.get(d) || {};
+const dayBusy = new Set();
+async function setDay(d, patch) {
+  if (!state.db) return false;
+  if (dayBusy.has(d)) await new Promise(r => setTimeout(r, 120));
+  dayBusy.add(d);
+  const before = dayXP(dayDoc(d));
+  const { id, ...cur } = dayDoc(d);
+  const next = { ...cur, date: d, ...patch };
+  state.dias.set(d, { ...next, id: d });
+  try { await state.db.collection("dias").doc(d).set(next); return dayXP(next) - before; }
+  catch (e) { alertBar(writeErr(e)); return 0; }
+  finally { dayBusy.delete(d); }
+}
+const cumplido = x => (Number(x.bloques) || 0) >= (CFG.midia.minBloques || 3);
+function streak() {
+  let cur = 0, best = 0, run = 0, done = 0;
+  for (const d of allDays) { if (cumplido(dayDoc(d))) { run++; done++; best = Math.max(best, run); } else run = 0; }
+  const t = clampDay(todayIso);
+  let k = t; if (!cumplido(dayDoc(k))) k = addDays(k, -1);
+  while (k >= FIRST && k <= LAST && cumplido(dayDoc(k))) { cur++; k = addDays(k, -1); }
+  return { cur, best, done };
+}
+function dayNav(key, onChange) {
+  if (!state[key]) state[key] = clampDay(todayIso);
+  const d = state[key];
+  const mv = n => { state[key] = clampDay(addDays(state[key], n)); onChange(); };
+  return el("div", { class: "daynav" },
+    el("button", { "aria-label": T("Día anterior"), onclick: () => mv(-1), disabled: d <= FIRST }, "‹"),
+    el("b", {}, dayLabel(d) + (d === todayIso ? " · " + T("hoy") : "")),
+    el("button", { "aria-label": T("Día siguiente"), onclick: () => mv(1), disabled: d >= LAST }, "›"),
+    d !== clampDay(todayIso) ? el("button", { onclick: () => { state[key] = clampDay(todayIso); onChange(); } }, T("Hoy")) : null);
+}
+const bubble = (txt, who) => el("div", { class: "bub " + (who === "them" ? "them" : "me") },
+  el("p", {}, who === "them" ? el("span", { class: "who" }, T("Te responde")) : null, txt),
+  el("button", { class: "copy", type: "button", "aria-label": T("Copiar mensaje"), onclick: e => copyText(txt, e.currentTarget) }, T("Copiar")));
+
+/* ---------- Conversaciones ---------- */
+function renderConv(main) {
+  const C = CFG.conv;
+  const rerender = () => render();
+  const d = state.convDay || (state.convDay = clampDay(todayIso));
+  const x = dayDoc(d);
+  const F = [["conv", T("Conversaciones abiertas"), T("nuevas, escritas por ti")], ["resp", T("Te han respondido"), T("de las de hoy o de antes")], ["whatsapp", T("Pasan a WhatsApp"), T("te dan el número")], ["consultas", T("Consultas agendadas"), T("con día y hora")]];
+  const counter = el("div", { class: "counter" }, F.map(([k, lab, sub]) => {
+    const inp = el("input", { type: "number", min: "0", inputmode: "numeric", value: String(Number(x[k]) || 0), "aria-label": lab, disabled: !state.canWrite || !state.db,
+      onchange: async e => { const v = Math.max(0, parseInt(e.target.value, 10) || 0); const dl = await setDay(d, { [k]: v }); if (dl) xpFx(e, dl); renderXP(); renderConvStats(); } });
+    const bump = n => async e => { const v = Math.max(0, (Number(dayDoc(d)[k]) || 0) + n); inp.value = String(v); const dl = await setDay(d, { [k]: v }); if (dl) xpFx(e, dl); renderXP(); renderConvStats(); };
+    return el("div", { class: "cnt" }, el("span", {}, lab),
+      el("div", { class: "ctl" }, el("button", { "aria-label": `${T("Restar")} ${lab}`, disabled: !state.canWrite || !state.db, onclick: bump(-1) }, "−"), inp, el("button", { "aria-label": `${T("Sumar")} ${lab}`, disabled: !state.canWrite || !state.db, onclick: bump(1) }, "+")),
+      el("small", {}, sub));
+  }));
+  const stats = el("div", { class: "mstats", id: "convStats" });
+  main.append(el("section", { class: "card accent" },
+    el("div", { class: "reghead" }, el("div", {}, el("span", { class: "label" }, T("Contador de hoy")), el("h2", { style: "margin-top:6px" }, C.h || T("Tus conversaciones del día"))), dayNav("convDay", rerender)),
+    C.meta ? el("p", { class: "note" }, ...rich(C.meta)) : null,
+    !state.loaded.dias ? el("p", { class: "note" }, T("Cargando tus números…")) : null,
+    counter, stats));
+  renderConvStats();
+  main.append(el("section", { class: "card" }, el("span", { class: "label" }, T("Cómo escribir")), el("h2", {}, C.estiloH || T("Que suene a ti, no a un vendedor")),
+    C.intro ? el("p", { class: "note" }, ...rich(C.intro)) : null,
+    el("ul", {}, C.estilo.map(s => el("li", {}, ...rich(s))))));
+  if (C.recorrido.length) main.append(el("section", { class: "card" }, el("span", { class: "label" }, T("El recorrido completo")), el("h2", {}, C.recorridoH || T("De un hola a una consulta")),
+    C.recorridoIntro ? el("p", { class: "note" }, ...rich(C.recorridoIntro)) : null,
+    el("div", { class: "thread" }, C.recorrido.map(m => m.step ? el("div", { class: "step" }, m.step) : bubble(m.txt, m.who)))));
+  main.append(el("div", { class: "week-head" }, el("h2", {}, T("Guiones por situación")), el("p", {}, T("Toca una situación para ver las variantes. Cambia [nombre] y lo que va entre corchetes, y no mandes el mismo texto idéntico a todo el mundo."))));
+  C.situaciones.forEach((s, k) => main.append(el("details", { class: "sit", open: k === 0 },
+    el("summary", {}, el("span", { class: "n" }, String(k + 1).padStart(2, "0")), el("div", {}, el("h3", {}, s.t), s.cuando ? el("p", {}, s.cuando) : null), el("span", { class: "chev", "aria-hidden": "true" }, "›")),
+    el("div", { class: "sitbody" },
+      el("div", { class: "variants" }, s.variantes.map((v, j) => el("div", { class: "variant" }, el("b", {}, v.label || `${T("Variante")} ${j + 1}`), v.msgs.map(m => typeof m === "string" ? bubble(m) : bubble(m.txt, m.who))))),
+      s.sigue ? el("div", { class: "variant" }, el("b", {}, s.sigueLabel || T("Si te responde")), s.sigue.map(m => typeof m === "string" ? bubble(m) : bubble(m.txt, m.who))) : null,
+      s.nota ? el("p", { class: "note" }, ...rich(s.nota)) : null))));
+  main.append(el("div", { class: "cols2" },
+    el("section", { class: "card" }, el("span", { class: "label" }, T("Volumen y ritmo")), el("h2", {}, C.volumenH || T("Cuántas y cuándo")), el("ul", {}, C.volumen.map(s => el("li", {}, ...rich(s))))),
+    el("section", { class: "card" }, el("span", { class: "label" }, T("CRM y registro")), el("h2", {}, C.crmH || T("Qué apuntar")),
+      el("ul", {}, C.crm.map(s => el("li", {}, ...rich(s)))),
+      C.crmUrl && /^https:\/\//.test(C.crmUrl) ? el("a", { class: "primary", style: "text-decoration:none;width:fit-content", href: C.crmUrl, target: "_blank", rel: "noopener" }, T("Abrir mi CRM") + " ↗") : null,
+      C.registro.length ? el("ul", {}, C.registro.map(s => el("li", {}, ...rich(s)))) : null)));
+}
+function renderConvStats() {
+  const box = $("#convStats"); if (!box) return;
+  const sum = k => allDays.reduce((a, d) => a + (Number(dayDoc(d)[k]) || 0), 0);
+  const c = sum("conv"), r = sum("resp"), w = sum("whatsapp"), q = sum("consultas");
+  const pct = (a, b) => b ? Math.round(a / b * 100) + " %" : "—";
+  box.replaceChildren(el("span", {}, T("En el mes:")), el("span", {}, el("b", {}, String(c)), " " + T("abiertas")), el("span", {}, el("b", {}, String(r)), ` ${T("respuestas")} (${pct(r, c)})`),
+    el("span", {}, el("b", {}, String(w)), " WhatsApp"), el("span", {}, el("b", {}, String(q)), " " + T("consultas")));
+}
+
+/* ---------- Mi día ---------- */
+let timer = null;
+function renderDay(main) {
+  const M = CFG.midia;
+  const d = state.dayDay || (state.dayDay = clampDay(todayIso));
+  const x = dayDoc(d), b = Number(x.bloques) || 0, ro = !state.canWrite || !state.db;
+  const st = streak();
+  const setBlocks = async (n, e) => { const v = n === b ? n - 1 : n; const dl = await setDay(d, { bloques: v }); if (dl) xpFx(e, dl); render(); };
+  main.append(el("section", { class: "card accent" },
+    el("div", { class: "reghead" }, el("div", {}, el("span", { class: "label" }, T("Checklist del día")), el("h2", { style: "margin-top:6px" }, M.h || T("Tus bloques de hoy"))), dayNav("dayDay", () => render())),
+    el("div", { class: "streak" },
+      el("div", {}, el("b", {}, String(st.cur)), el("span", {}, T("días de racha"))),
+      el("div", {}, el("b", {}, `${st.done}/${allDays.length}`), el("span", {}, T("días cumplidos"))),
+      el("div", {}, el("b", {}, String(dayXP(x))), el("span", {}, T("XP de este día")))),
+    el("div", {}, el("p", { style: "font-weight:800;margin-bottom:8px" }, `${T("Bloques de 1 hora hechos")}: ${b} / ${M.maxBloques}  ·  ${T("mínimo")} ${M.minBloques}`),
+      el("div", { class: "blocks", role: "group", "aria-label": T("Bloques hechos") }, [...Array(M.maxBloques)].map((_, k) =>
+        el("button", { "aria-pressed": String(k < b), "aria-label": `${k + 1} ${T("bloques")}`, disabled: ro, onclick: e => setBlocks(k + 1, e) }, String(k + 1))))),
+    el("div", { class: "checks" }, M.checks.map(c => el("label", {},
+      el("input", { type: "checkbox", checked: !!x[c.k], disabled: ro, onchange: async e => { const dl = await setDay(d, { [c.k]: e.target.checked }); if (dl) xpFx(e, dl); render(); } }),
+      el("span", {}, c.t, c.d ? el("small", {}, c.d) : null)))),
+    el("p", { class: "note" }, cumplido(x) ? T("Día cumplido. Mañana, lo mismo.") : `${T("Te faltan")} ${Math.max(0, M.minBloques - b)} ${T("bloques para dar el día por cumplido.")}`),
+    el("div", { class: "dots", "aria-label": T("Días del mes") }, allDays.map(k => el("button", { class: (cumplido(dayDoc(k)) ? "ok" : "") + (k === d ? " sel" : ""), title: dayLabel(k), onclick: () => { state.dayDay = k; render(); } }, String(parse(k).getDate()))))));
+  // Método
+  const tBox = el("b", {}, "25:00"), tLab = el("span", {}, T("Trabajo")), tBtn = el("button", { class: "primary" }, T("Empezar sprint"));
+  const runTimer = () => {
+    if (timer) { clearInterval(timer.id); timer = null; tBtn.textContent = T("Empezar sprint"); tBox.textContent = "25:00"; tLab.textContent = T("Trabajo"); return; }
+    const phases = [[25, T("Trabajo")], [10, T("Descanso: prepara el siguiente bloque")], [25, T("Trabajo")]];
+    let p = 0, left = phases[0][0] * 60;
+    tBtn.textContent = T("Parar");
+    timer = { id: setInterval(() => {
+      left--; if (left < 0) { p++; if (p >= phases.length) { runTimer(); tLab.textContent = T("Bloque terminado. Márcalo arriba."); return; } left = phases[p][0] * 60; }
+      if (!document.body.contains(tBox)) { clearInterval(timer.id); timer = null; return; }
+      tBox.textContent = `${String(Math.floor(left / 60)).padStart(2, "0")}:${String(left % 60).padStart(2, "0")}`; tLab.textContent = phases[p][1];
+    }, 1000) };
+  };
+  tBtn.onclick = runTimer;
+  main.append(el("section", { class: "card" }, el("span", { class: "label" }, T("El método")), el("h2", {}, M.metodoH || T("Sprints: bloques de 1 hora")),
+    el("p", { class: "note" }, ...rich(M.intro)),
+    el("div", { class: "sprint", "aria-hidden": "true" }, el("div", {}, T("25 min trabajo")), el("div", { class: "rest" }, T("10 descanso")), el("div", {}, T("25 min trabajo"))),
+    el("div", { class: "timer" }, tBox, tLab, tBtn)));
+  const sched = (rows) => el("table", { class: "sched" }, el("tbody", {}, rows.map(r => el("tr", { class: r.sp ? "sp" : "" }, el("td", {}, r.h), el("td", {}, el("b", {}, r.b), r.d ? el("small", {}, ...rich(r.d)) : null)))));
+  main.append(el("div", { class: "cols2" },
+    el("section", { class: "card" }, el("span", { class: "label" }, T("Plantilla de día")), el("h2", {}, M.diaH || T("Un día normal")), sched(M.dia)),
+    el("section", { class: "card" }, el("span", { class: "label" }, T("Día de grabación")), el("h2", {}, M.diaGrabH || T("Los 2 días de grabar por lotes")), sched(M.diaGrab))));
+  main.append(el("section", { class: "card" }, el("span", { class: "label" }, T("Plantilla de semana")), el("h2", {}, M.semanaH || T("Qué va cada día")),
+    el("table", { class: "rot" }, el("tbody", {}, M.semana.map(([dd, t]) => el("tr", {}, el("td", {}, dd), el("td", {}, ...rich(t))))))));
+  main.append(el("div", { class: "cols2" },
+    el("section", { class: "card" }, el("span", { class: "label" }, T("Foco")), el("h2", {}, T("Consejos para cada sprint")), el("ul", {}, M.consejos.map(s => el("li", {}, ...rich(s))))),
+    el("section", { class: "card" }, el("span", { class: "label" }, T("Academia")), el("h2", {}, T("Tu bloque de formación")), el("ul", {}, M.academia.map(s => el("li", {}, ...rich(s)))))));
+}
+
+/* ---------- Datos ---------- */
+renderHeader(); renderLegend(); render();
+(async () => {
+  const timerId = setTimeout(() => { if (!(state.loaded.items && state.loaded.stories)) { state.error = T("El organizador tarda en responder. Recarga la página para intentarlo de nuevo."); render(); } }, 10000);
+  const db = await window.claude?.use?.("db");
+  if (!db) { clearTimeout(timerId); state.error = T("Abre este organizador con tu cuenta de Claude para ver y editar tu mes."); render(); return; }
+  state.db = db;
+  const fail = e => { clearTimeout(timerId); state.error = e?.code === "revoked" ? T("Se ha retirado el acceso a este organizador.") : T("Recarga la página para intentarlo de nuevo."); render(); };
+  const done = () => { if (state.loaded.items && state.loaded.stories) { clearTimeout(timerId); state.error = null; }
+    const a = document.activeElement; if (a && a.matches && a.matches(".cnt input, .field input, .field textarea, .field select")) { renderXP(); renderTotals(); renderConvStats(); return; } render(); };
+  db.collection("items").onSnapshot(snap => { state.items = new Map(snap.docs.map(d => [d.id, { ...d.data(), id: d.id }])); state.loaded.items = true; done(); }, fail);
+  db.collection("stories").onSnapshot(snap => { state.stories = new Map(snap.docs.map(d => [d.id, { ...d.data(), id: d.id }])); state.loaded.stories = true; done(); }, fail);
+  db.collection("dias").onSnapshot(snap => { state.dias = new Map(snap.docs.map(d => [d.id, { ...d.data(), id: d.id }])); state.loaded.dias = true; done(); }, () => { state.loaded.dias = true; });
+})();
+</script>
