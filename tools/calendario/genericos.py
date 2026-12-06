@@ -494,3 +494,21 @@ UI_EN = {
     "La primera frase": "The first line", "Referencias, tomas, recordatorios": "References, shots, reminders", "Seguidores nuevos, mensajes por privado, guardados…": "New followers, DMs, saves…",
     "Todavía sin guion. Pídeselo a Claude o escríbelo aquí.": "No script yet. Ask Claude or write it here.",
 }
+
+# Solo con el flag enCompleto (cfg-extra.json): textos de la plantilla que UI_EN no cubre.
+UI_EN_EXTRA = {
+    "Barra de experiencia": "Experience bar", "Bloques hechos": "Blocks done", "Vista": "View", "Opcional": "Optional", "Tiene guion": "Has a script",
+    "Filtrar por estado": "Filter by status", "Filtrar por fase del embudo": "Filter by funnel stage", "Subir primero como reel de prueba": "Post first as a trial reel",
+    "El organizador tarda en responder. Recarga la página para intentarlo de nuevo.": "The organizer is taking a while to respond. Reload the page to try again.",
+    "No se ha podido guardar. Revisa la conexión y vuelve a intentarlo.": "Couldn't save. Check your connection and try again.",
+    "No tienes permiso para editar este organizador.": "You don't have permission to edit this organizer.",
+    "Solo lectura: no tienes permiso para editar este organizador.": "Read only: you don't have permission to edit this organizer.",
+    "Se ha llenado el espacio de datos. Avisa a Alberto.": "The data space is full. Let Alberto know.",
+    "Se ha retirado el acceso a este organizador.": "Access to this organizer has been removed.",
+    "Todavía no hay piezas.": "No pieces yet.", "Pulsa “+ Añadir pieza” o pídele a Claude que cargue el plan.": "Tap “+ Add piece” or ask Claude to load the plan.",
+    "Todo publicado y sin agobio: la semana que viene sube el volumen.": "All posted and no overwhelm: next week the volume goes up.",
+    "Todo publicado, pero con agobio: la semana que viene se mantiene.": "All posted, but overwhelmed: next week stays the same.",
+    "Todo publicado. Marca cómo te has sentido para decidir la semana que viene.": "All posted. Mark how it felt to decide next week.",
+    "Si acabas así, la semana que viene se mantiene.": "If you finish like this, next week stays the same.",
+    "Si la semana acaba por debajo del 70 %, la que viene baja el volumen.": "If the week ends under 70 %, next week the volume goes down.",
+}

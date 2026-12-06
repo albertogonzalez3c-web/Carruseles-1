@@ -28,6 +28,11 @@ cfg-extra.json (todas las claves son opcionales):
   historias {rotacion: [[día, formato]…], secuencia: [días], stickers: […]}
   pines {"regex": "AAAA-MM-DD"}         fija piezas por título a una fecha
   links [{t, url}] · crmUrl · reglas (texto del pie)
+  Flags aditivos (si no están, la salida no cambia):
+  enCompleto true      con lang "en": clase, grabación, marca personal, notas, Mi día y UI también en inglés; "hey" como mucho 1 vez
+  soloTabs ["conversaciones","midia"]   solo esas pestañas (sin Contenido ni Historias), niveles con XP de Mi día y sin items/stories en la db
+  nombre · fila (inicio del nombre en datos.json)   para carpetas cuyo nombre no coincide con su fila (p. ej. landing-*)
+  clase {paraQuien, cierre, cta, nota}  (con enCompleto)
 """
 import copy, glob, html as H, json, os, re, sys, unicodedata
 from datetime import date, timedelta
@@ -375,16 +380,35 @@ def theme_css(t):
     return f"{light}\n@media (prefers-color-scheme: dark) {{ :root:not([data-theme=\"light\"]) {{ {dk} }} }}\n:root[data-theme=\"dark\"] {{ {dk} }}"
 
 
+def solo_patch(out):
+    """CFG.soloTabs: deja solo las pestañas pedidas. Se aplica sobre la salida (la plantilla no cambia para el resto)."""
+    subs = [
+        ('const SECTIONS = [["contenido", T("Contenido")], ["historias", T("Historias")], ["conversaciones", T("Conversaciones")], ["midia", T("Mi día")]];',
+         'const SECTIONS = [["contenido", T("Contenido")], ["historias", T("Historias")], ["conversaciones", T("Conversaciones")], ["midia", T("Mi día")]]'
+         '.filter(s => !Array.isArray(CFG.soloTabs) || CFG.soloTabs.includes(s[0]));'),
+        ('return SECTIONS.some(s => s[0] === h) ? h : "contenido"; };', 'return SECTIONS.some(s => s[0] === h) ? h : SECTIONS[0][0]; };'),
+        ('          el("li", {}, feedTypes.map(([, t]) => `${t.name} ${t.xp}`).join(" · ") + " XP"),\n'
+         '          TYPES.grabacion ? el("li", {}, `${TYPES.grabacion.name}: ${TYPES.grabacion.xp} XP`) : null,\n'
+         '          el("li", {}, `${T("Historias")}: ${CFG.storyXP} XP ${T("por bloque")}, +${CFG.storyBonus} XP ${T("si haces los 3 del día")}`),\n', ''),
+        ('<div class="wrap">\n  <header>', '<style>#contentHead, #legend { display: none !important; }</style>\n<div class="wrap">\n  <header>'),
+    ]
+    for a, b in subs:
+        assert out.count(a) == 1, "soloTabs: la plantilla ha cambiado, revisa solo_patch: " + a[:60]
+        out = out.replace(a, b)
+    return out
+
+
 # ------------------------------------------------------------------ principal
 def main(folder):
     folder = folder.rstrip("/")
     cid = os.path.basename(folder)
+    extra_path = os.path.join(folder, "calendario", "cfg-extra.json")
+    X = json.load(open(extra_path, encoding="utf-8")) if os.path.exists(extra_path) else {}
+    solo = X.get("soloTabs")  # flag: solo Conversaciones / Mi día (no se leen ni se cargan piezas)
     md_path = os.path.join(folder, "contenido-diciembre.md")
     if not os.path.exists(md_path):
         md_path = os.path.join(folder, "guiones-semanas-3-5.md")
-    md = open(md_path, encoding="utf-8").read()
-    extra_path = os.path.join(folder, "calendario", "cfg-extra.json")
-    X = json.load(open(extra_path, encoding="utf-8")) if os.path.exists(extra_path) else {}
+    md = "" if solo else open(md_path, encoding="utf-8").read()
     sistema = strip_html(os.path.join(folder, "partes", "3-contenido.html"))
     embudo = strip_html(os.path.join(folder, "partes", "4-embudo.html"))
     historia = open(os.path.join(folder, "historia.md"), encoding="utf-8").read() if os.path.exists(os.path.join(folder, "historia.md")) else ""
@@ -394,12 +418,19 @@ def main(folder):
     pais = X.get("pais") or ("PL" if re.search(r"Pol(and|ska|onia)", historia) else "MX" if re.search(r"🇲🇽|USD|latin", allsys + historia, re.I) else "ES")
     lang = X.get("lang") or ("en" if en else "es-MX" if pais in ("MX", "US") else "es-ES")
     mx = lang == "es-MX"
+    E = en and bool(X.get("enCompleto"))  # flag: todo en inglés (clase, grabación, notas, Mi día, UI)
 
     # Datos del sistema
-    datos = json.load(open(os.path.join(os.path.dirname(folder), "_maestra", "datos.json"), encoding="utf-8"))
+    dpath = os.path.join(os.path.dirname(folder), "_maestra", "datos.json")
+    if not os.path.exists(dpath):  # carpetas fuera de clientes/ (landing-*)
+        dpath = os.path.join(HERE, "..", "..", "clientes", "_maestra", "datos.json")
+    datos = json.load(open(dpath, encoding="utf-8"))
     datos = datos.get("clientes", []) if isinstance(datos, dict) else datos
     row = next((r for r in datos if slug(r["n"]).startswith(cid)), {})
+    if X.get("fila"):
+        row = next((r for r in datos if r["n"].startswith(X["fila"])), row)
     nombre = re.sub(r"\s*\(.*\)", "", row.get("n", cid.replace("-", " ").title()))
+    nombre = X.get("nombre", nombre)
     corto = X.get("corto", nombre.split()[0])
     pm = re.search(r"[Pp]alabra(?: clave)?:?\s*\n?\s*([A-ZÁÉÍÓÚÑ]{3,})", allsys) or re.search(r"(?:keyword|Keyword):?\s*\n?\s*([A-Z]{3,})", allsys)
     palabra = X.get("palabra") or (pm.group(1) if pm else "")
@@ -423,7 +454,7 @@ def main(folder):
 
     # Piezas
     pieces = parse_pieces(md, en)
-    if len(pieces) < 40:
+    if len(pieces) < 40 and not solo:
         print(f"AVISO: solo {len(pieces)} piezas leídas en {md_path}")
     TYPES, colors = {}, iter(COLORS)
     for p in pieces:
@@ -465,7 +496,7 @@ def main(folder):
             angle = p["tableAngle"] or (p["fields"].get("angle", "").split(".")[0][:60])
             data = {"date": ds(d), "type": p["type"], "angle": angle, "sub": str(p["num"]).zfill(num_w), "title": p["title"],
                     "hook": hooks[0] if hooks else "", "script": script, "cta": cta,
-                    "notes": ((f"Semana original: {p['week']}. " if not en else f"Original week: {p['week']}. ") if p["week"] == 1 else "") + (f"{p['dayHint']}. " if p["dayHint"] else "") + ("Pon a prueba los ganchos alternativos como reels de prueba." if p["type"] == "voz" else ""),
+                    "notes": ((f"Semana original: {p['week']}. " if not en else f"Original week: {p['week']}. ") if p["week"] == 1 else "") + (f"{p['dayHint']}. " if p["dayHint"] else "") + (("Test the alternative hooks as trial reels." if E else "Pon a prueba los ganchos alternativos como reels de prueba.") if p["type"] == "voz" else ""),
                     "status": "guion", "funnel": funnel_of(cta, palabra, p["type"]), "followAd": p["followAd"], "trial": p["type"] == "voz" and len(hooks) > 1,
                     "result": "", "slot": slot}
             data["notes"] = data["notes"].strip()
@@ -508,8 +539,8 @@ def main(folder):
         for i in range(4):
             d = yt_date(i)
             banco = yt_cfg.get("banco") or []
-            t = banco[i] if i < len(banco) else "[título del banco de YouTube de tu sistema]"
-            add(f"{ds(d)}-yt-{i + 1}", {"date": ds(d), "type": "youtube", "angle": "", "sub": "", "title": f"Reserva YouTube · {t}", "hook": "", "script": "RESERVA YOUTUBE (sin guion todavía).\nTítulo del banco de tu sistema. Pídele el guion a Claude con la estructura de tu sistema (gancho 30 s, quién eres, 3 puntos, CTA a mitad y al final).",
+            t = banco[i] if i < len(banco) else ("[title from your system's YouTube bank]" if E else "[título del banco de YouTube de tu sistema]")
+            add(f"{ds(d)}-yt-{i + 1}", {"date": ds(d), "type": "youtube", "angle": "", "sub": "", "title": (f"YouTube backup · {t}" if E else f"Reserva YouTube · {t}"), "hook": "", "script": ("YOUTUBE BACKUP (no script yet).\nTitle from your system's bank. Ask Claude for the script with your system's structure (30 s hook, who you are, 3 points, CTA halfway and at the end)." if E else "RESERVA YOUTUBE (sin guion todavía).\nTítulo del banco de tu sistema. Pídele el guion a Claude con la estructura de tu sistema (gancho 30 s, quién eres, 3 puntos, CTA a mitad y al final)."),
                                          "cta": "", "notes": "", "status": "idea", "funnel": "tofu", "followAd": False, "trial": False, "result": "", "slot": 9})
 
     # Clase tipo Loom (semana 14–20)
@@ -547,8 +578,42 @@ def main(folder):
         "",
         "GRÁBALA en un bloque de 1 hora: 25 min preparar diapositivas con Claude, 10 de descanso, 25 grabar del tirón. No la repitas mil veces.",
     ])
-    add(f"{cdate}-clase", {"date": cdate, "type": "clase", "angle": "Método", "sub": "", "title": ctitle, "hook": "", "script": cscript,
-                          "cta": f"Escríbeme {palabra} y vemos tu caso en una consulta gratuita.", "notes": "No cuenta como pieza del feed. Úsala en conversaciones (antes de la consulta) y en WhatsApp.",
+    ccta = f"Escríbeme {palabra} y vemos tu caso en una consulta gratuita."
+    cnotes = "No cuenta como pieza del feed. Úsala en conversaciones (antes de la consulta) y en WhatsApp."
+    if E:
+        quien_en = cl.get("paraQuien") or "[your ideal client]"
+        cscript = "\n".join([
+            "LOOM-STYLE CLASS · 10–15 minutes · Screen (slides or whiteboard) + your face in the corner.",
+            f"TOPIC: {cl.get('tema', 'your method explained from start to finish')}",
+            "WHAT IT'S FOR: send it to people who message you before the consultation, pin it in your story highlights and use it on WhatsApp.",
+            *([cl["nota"]] if cl.get("nota") else []),
+            "",
+            "0:00–1:00 · HOOK AND WHO IT'S FOR",
+            f"\"If you're {quien_en}, in the next few minutes I'll show you how I work and why it works.\"",
+            "",
+            "1:00–3:00 · WHO I AM",
+            met.get("historia", "[your story in 3 sentences: where you come from, what happened to you, why you do this]"),
+            "",
+            "3:00–5:00 · THE MISTAKE I SEE ALL THE TIME",
+            met.get("error", "[what almost everyone who messages you has done before and why it doesn't work]"),
+            "",
+            f"5:00–11:00 · {mname.upper()} IN 3 PILLARS",
+            *[f"{k}. {x}" for k, x in enumerate(pil, 1)],
+            *(["", "THE PHASES:"] + [f"- {f}" for f in fas] if fas else []),
+            "For each pillar: what it is, why (your story) and a real example with no personal data.",
+            "",
+            "11:00–13:00 · ONE CASE",
+            met.get("caso", "[a real case with written permission: how they came in, what you did, what changed. No permission, no case]"),
+            "",
+            "13:00–15:00 · CLOSE AND PROPOSAL",
+            cl.get("cierre") or f"\"If you want me to look at your case, let's do a consultation. It's free: you leave knowing what to do, and if it makes sense and you see you need guidance and not just information, then I'll make you a proposal. Message me {palabra} on Instagram.\"",
+            "",
+            "RECORD IT in one 1-hour block: 25 min preparing the slides with Claude, 10 off, 25 recording in one go. Don't redo it a hundred times.",
+        ])
+        ccta = cl.get("cta") or f"Message me {palabra} and we'll look at your case in a free consultation."
+        cnotes = "Doesn't count as a feed piece. Use it in conversations (before the consultation) and on WhatsApp."
+    add(f"{cdate}-clase", {"date": cdate, "type": "clase", "angle": "Method" if E else "Método", "sub": "", "title": ctitle, "hook": "", "script": cscript,
+                          "cta": ccta, "notes": cnotes,
                           "status": "idea", "funnel": "bofu", "followAd": False, "trial": False, "result": "", "slot": 8})
 
     # Marca personal (opcionales)
@@ -557,10 +622,16 @@ def main(folder):
         {"titulo": "Por qué hago esto", "gancho": "[la frase de tu historia que más te representa]", "guion": "A cámara, 30–45 s: de dónde vienes, el momento que te cambió, por qué ayudas a quien ayudas. Solo lo que quieras contar.", "fecha": "2026-12-19"},
         {"titulo": "Lo que no se ve de mi trabajo", "gancho": "Lo que no se ve de ser [tu profesión].", "guion": "Clips: revisando check-ins (datos tapados), preparando planes, respondiendo mensajes. Texto final: \"cada persona, revisada a mano\".", "fecha": "2026-12-27"},
     ]
+    if E and not X.get("personal"):
+        pers = [
+            {"titulo": "A day with me", "gancho": "This is a normal day of mine, no filters.", "guion": "Clips of your real day (waking up, training, client work, food, wind-down). Text: [what you do at each moment]. End: \"this is what's behind it\".", "fecha": "2026-12-12"},
+            {"titulo": "Why I do this", "gancho": "[the line from your story that represents you most]", "guion": "To camera, 30–45 s: where you come from, the moment that changed you, why you help who you help. Only what you want to tell.", "fecha": "2026-12-19"},
+            {"titulo": "What nobody sees about my work", "gancho": "What nobody sees about being [your profession].", "guion": "Clips: reviewing check-ins (data covered), preparing plans, answering messages. Final text: \"every person, reviewed by hand\".", "fecha": "2026-12-27"},
+        ]
     for k, pp in enumerate(pers, 1):
-        add(f"{pp['fecha']}-personal-{k}", {"date": pp["fecha"], "type": "personal", "angle": "Marca personal", "sub": "", "title": pp["titulo"], "hook": pp.get("gancho", ""),
-                                           "script": f"OPCIONAL · MARCA PERSONAL (para conectar; no cuenta en el volumen).\n\nGANCHO: \"{pp.get('gancho', '')}\"\n\n{pp.get('guion', '')}",
-                                           "cta": pp.get("cta", ""), "notes": "Opcional. Si vas justo, se queda fuera.", "status": "idea", "funnel": "tofu", "followAd": False, "trial": False, "result": "", "slot": 7, "optional": True})
+        add(f"{pp['fecha']}-personal-{k}", {"date": pp["fecha"], "type": "personal", "angle": "Personal brand" if E else "Marca personal", "sub": "", "title": pp["titulo"], "hook": pp.get("gancho", ""),
+                                           "script": (f"OPTIONAL · PERSONAL BRAND (to connect; doesn't count towards volume).\n\nHOOK: \"{pp.get('gancho', '')}\"\n\n{pp.get('guion', '')}" if E else f"OPCIONAL · MARCA PERSONAL (para conectar; no cuenta en el volumen).\n\nGANCHO: \"{pp.get('gancho', '')}\"\n\n{pp.get('guion', '')}"),
+                                           "cta": pp.get("cta", ""), "notes": "Optional. If you're short on time, it stays out." if E else "Opcional. Si vas justo, se queda fuera.", "status": "idea", "funnel": "tofu", "followAd": False, "trial": False, "result": "", "slot": 7, "optional": True})
 
     # Grabación por lotes
     HOLS = ("2026-12-24", "2026-12-25", "2026-12-31")
@@ -583,15 +654,16 @@ def main(folder):
             for v in sorted(feed_by_day(d), key=lambda v: v.get("slot", 0)):
                 if v["type"] == "reserva":
                     continue
-                lines.append(f"- {d.day} · {v['sub'] + ' ' if v['sub'] else ''}{TYPES[v['type']]['name']}: {v['title']}{' (opcional)' if v.get('optional') else ''}")
+                lines.append(f"- {d.day} · {v['sub'] + ' ' if v['sub'] else ''}{TYPES[v['type']]['name']}: {v['title']}{((' (optional)' if E else ' (opcional)')) if v.get('optional') else ''}")
         if k == 0 and ds(g) <= "2026-12-16" <= ds(nxt):
             pass
         clase_here = any(g <= date.fromisoformat(cdate) < nxt for _ in [0])
         nota = grab_cfg.get("notas", {}).get(str(g.weekday()), "")
         rng = f"{cover[0].day}–{cover[-1].day}" if len(cover) > 1 else str(cover[0].day)
         notes = "\n".join(filter(None, [nota, (f"Piezas del {rng} de diciembre:" if not en else f"Pieces for Dec {rng}:") , *lines,
-                                         "+ La clase tipo Loom (bloque aparte)." if clase_here else "",
-                                         "Los carruseles no se graban: se montan en Canva con su guion.", "Apunta en el Registro de volumen cuánto tardas en grabar y en editar."]))
+                                         (("+ The Loom-style class (separate block)." if E else "+ La clase tipo Loom (bloque aparte).") if clase_here else ""),
+                                         *(["Carousels aren't filmed: build them in Canva from their script.", "Log in the Volume log how long recording and editing took."] if E else
+                                           ["Los carruseles no se graban: se montan en Canva con su guion.", "Apunta en el Registro de volumen cuánto tardas en grabar y en editar."])]))
         add(f"{ds(g)}-grabacion", {"date": ds(g), "type": "grabacion", "angle": "", "title": (f"Grabación por lotes · {rng} dic" if not en else f"Batch recording · Dec {rng}"),
                                   "notes": notes, "status": "idea"})
 
@@ -743,6 +815,13 @@ def main(folder):
         allm = " ".join(m if isinstance(m, str) else m["txt"] for v in s["variantes"] for m in v["msgs"])
         if len(re.findall(r"\boye\b", allm)) > 1:
             errs.append(f"{s['t']}: 'oye' repetido")
+    if E:  # en inglés, "hey" como mucho una vez por hilo
+        for s in conv["situaciones"]:
+            allm = " ".join(m if isinstance(m, str) else m["txt"] for v in s["variantes"] for m in v["msgs"])
+            for v in s["variantes"]:
+                vm_ = " ".join(m if isinstance(m, str) else m["txt"] for m in v["msgs"])
+                if len(re.findall(r"\bhey\b", vm_)) > 1:
+                    errs.append(f"{s['t']} / {v.get('label', '')}: 'hey' repetido")
     if errs:
         print("ESTILO DE CONVERSACIONES:\n  " + "\n  ".join(errs))
         sys.exit(1)
@@ -750,6 +829,19 @@ def main(folder):
         dn = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"] if not en else ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
         sem = []
         for k in range(7):
+            if E:
+                parts = (["**Batch recording** (3 blocks in a row)"] if k in grab_cfg["dias"] else []) + ["Conversations ×2 (morning and evening)" if k != 6 else "Conversations: 1 round + replies"]
+                if k not in grab_cfg["dias"] and k < 5:
+                    parts.append("editing with Claude" if k % 2 else "academy")
+                if k == 5:
+                    parts.append("week review: Volume log")
+                if (ytp or yt_cfg["semanal"]) and k == yday:
+                    parts.append("**YouTube** of the week")
+                if k == 6:
+                    parts.append("plan the week: scripts and shot list")
+                parts.append("CRM at the end of the day")
+                sem.append([dn[k], " · ".join(parts)])
+                continue
             parts = []
             if k in grab_cfg["dias"]:
                 parts.append("**Grabación por lotes** (3 bloques seguidos)")
@@ -793,7 +885,7 @@ def main(folder):
         "h1": X.get("h1", "Tu diciembre, organizado" if not en else "Your December, organized"), "lede": lede,
         "FIRST": ds(FIRST), "LAST": ds(LAST), "storageKey": "org-" + cid,
         "TYPES": TYPES, "totalsTypes": [k for k, _ in sorted(((k, sum(1 for v in items.values() if v["type"] == k)) for k in TYPES if k not in ("grabacion", "reserva", "clase", "personal")), key=lambda x: -x[1])][:4],
-        "ANGLES": sorted({p["tableAngle"] for p in pieces if p["tableAngle"]}) + ["Método", "Marca personal"],
+        "ANGLES": sorted({p["tableAngle"] for p in pieces if p["tableAngle"]}) + (["Method", "Personal brand"] if E else ["Método", "Marca personal"]),
         "LEVELS": LEVELS, "WEEKS": WEEKS, "holidays": hol_cfg, "links": links,
         "storyXP": 5, "storyBonus": 10, "dayXP": {"block": 10, "check": 5, "bonus": 20, "consulta": 25},
         "registro": {"title": "Registro de volumen" if not en else "Volume log", "h": "Cada semana medimos cuánto volumen aguantas." if not en else "Every week we measure how much volume you can sustain.",
@@ -801,6 +893,13 @@ def main(folder):
         "stories": S_cfg, "storyFormats": fmt_colors, "conv": conv, "midia": midia, "footer": footer,
         "ui": G.UI_EN if en else {},
     }
+    if E:
+        CFG["ui"] = {**G.UI_EN, **G.UI_EN_EXTRA}
+    if solo:  # solo Conversaciones y Mi día: niveles con lo que se puede sumar ahí y sin piezas ni historias en la db
+        CFG["soloTabs"] = solo
+        day_max = len(DAYS) * (3 * CFG["dayXP"]["block"] + len(midia.get("checks", [])) * CFG["dayXP"]["check"] + CFG["dayXP"]["bonus"])
+        CFG["LEVELS"] = LEVELS = [[int(round(day_max * f / 10.0)) * 10, n] for f, n in zip(fr, names)]
+        items, stories = {}, {}
 
     # Escribir
     tpl = open(os.path.join(HERE, "plantilla.html"), encoding="utf-8").read()
@@ -810,6 +909,8 @@ def main(folder):
     if tcss:
         out = re.sub(r"/\*THEME-START\*/.*?/\*THEME-END\*/", lambda m: "/*THEME-START*/\n" + tcss + "\n/*THEME-END*/", out, flags=re.S)
     out = re.sub(r"^<title>.*?</title>", f"<title>{H.escape(CFG['title'])}</title>", out)
+    if solo:
+        out = solo_patch(out)
     dest = os.path.join(folder, "calendario")
     os.makedirs(dest, exist_ok=True)
     open(os.path.join(dest, "index.html"), "w", encoding="utf-8").write(out)

@@ -65,7 +65,7 @@ Las piezas marcadas "(apta anuncio)" son voces en off o yapping para promocionar
 
 Entre 6 y 10 historias al día, habla a cámara en al menos 2 y subtítulos siempre. Tu cliente mira el móvil a horas raras: la primera tanda, temprano, cuando salen los del turno de noche.
 
-**Primera hora (2–3) · Tú.** Que vean que haces lo que predicas, también en diciembre.
+**Primera hora de la mañana (2–3) · Tú.** Que vean que haces lo que predicas, también en diciembre.
 - Tu desayuno y tu tupper del día: "Hoy [entreno / cena / turno]. Así lo llevo".
 - Tu entreno con la libreta: "Fuerza hoy, mañana fondo. La fuerza no lo es todo".
 - Encuesta para los que salen de noche: "¿Acabas de salir del turno? Sí / Entro ahora".
