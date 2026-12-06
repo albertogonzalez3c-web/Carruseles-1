@@ -764,7 +764,7 @@ def main(folder):
     # Niveles: el máximo realista del mes reparte 8 escalones
     feed_xp = sum(TYPES[v["type"]]["xp"] for v in items.values() if not v.get("optional"))
     max_xp = feed_xp + len(DAYS) * (3 * 5 + 10) + len(DAYS) * (3 * 10 + 5 * 5 + 20)
-    names = ["Calentando", "Algo es algo", "No está mal", "Vamos bien", "Wow, estás haciendo algo", "Esto ya es otra cosa", "Máquina de contenido", "Eres un pro" if mx else "Eres un puto pro"]
+    names = ["Calentando", "Algo es algo", "No está mal", "Vamos bien", "Wow, estás haciendo algo", "Esto ya es otra cosa", "Máquina de contenido", "Eres un pro"]
     if en:
         names = ["Warming up", "Something's something", "Not bad", "Getting there", "Wow, you're doing it", "This is another level", "Content machine", "Total pro"]
     fr = [0, .04, .10, .18, .28, .40, .55, .72]
