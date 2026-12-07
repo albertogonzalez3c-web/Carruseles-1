@@ -776,7 +776,14 @@ def main(folder):
     for sid, vs in X.get("variantesExtra", {}).items():
         s = next((s for s in conv["situaciones"] if s["id"] == sid), None)
         if s:
-            s["variantes"] = vs + s["variantes"] if X.get("variantesPrimero", True) else s["variantes"] + vs
+            if X.get("variantesSolo"):  # solo las del nicho, sin las genéricas
+                s["variantes"] = vs
+            else:
+                s["variantes"] = vs + s["variantes"] if X.get("variantesPrimero", True) else s["variantes"] + vs
+    for sid, ov in X.get("situacionesOverride", {}).items():  # cambia 'cuando', 'sigue', 'nota'… de una situación
+        s = next((s for s in conv["situaciones"] if s["id"] == sid), None)
+        if s:
+            s.update(ov)
     deep_merge(conv, X.get("conv", {}))
     deep_merge(midia, X.get("midia", {}))
     voz = {"tema": "nutrición y entrenamiento" if not en else "nutrition and training", "quien": "[a quién ayudas]", "ayudo": "[lo que consigues]",

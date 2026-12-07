@@ -391,7 +391,7 @@ Tu sistema: 3 historias al día como mínimo (lo que estás haciendo, lo que ens
 **Pie de post:** Martes en el centro.
 
 ### 20 · Semana 2 · YOUTUBE — "Reacciono al combate de [atleta]: lo que trabajamos y lo que no salió"
-**Ángulo:** Reacción larga (12–20 min). Tu prueba más fuerte; recompartir en @fight.programming.
+**Ángulo:** Reacción larga (12–20 min). Tu prueba más fuerte; va en @fight.programming.
 **Mensaje central:** Lo que se ve en un combate es lo que se trabajó antes.
 **Ganchos (primeros 30 s):**
 1. "Este es el momento clave del combate de [atleta]. Y lo trabajamos [CARLOS: semanas] semanas."
