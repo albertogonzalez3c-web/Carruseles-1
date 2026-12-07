@@ -21,6 +21,7 @@ ORDEN = [
     ("partes/6-guion-cierre.html", "6 · Guion de cierre", "La llamada de venta, objeciones y seguimiento"),
     ("partes/crm.html", "7 · CRM", "Leads, clientes y escalera de precios (guarda datos)"),
     ("partes/7-reportes.html", "8 · Reporte", "Reporte diario y semanal para Alberto (guarda datos)"),
+    ("partes/8-academia.html", "9 · Tu academia", "Qué módulo ver primero y por qué"),
 ]
 
 SKEL = ('<!doctype html><html lang="es"><head><meta charset="utf-8">'
@@ -48,7 +49,7 @@ def main(folder, nombre, externos=None):
         body = open(path, encoding="utf-8").read()
         # imágenes relativas: copiar junto a la parte
         base = os.path.dirname(path)
-        for ref in set(re.findall(r'(?:src|poster|href)="((?!https?:|data:|#|mailto:|tel:)[^"]+\.(?:jpg|jpeg|png|webp|mp4))"', body)):
+        for ref in set(re.findall(r'(?:src|poster|href)="((?!https?:|data:|#|mailto:|tel:)[^"]+\.(?:jpg|jpeg|png|webp|mp4|pdf))"', body)):
             f = os.path.normpath(os.path.join(base, ref))
             if os.path.exists(f):
                 dst = os.path.join(out, "p", ref)
