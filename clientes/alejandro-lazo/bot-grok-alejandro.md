@@ -201,7 +201,7 @@ buenas [nombre], te lo subo por si se te pasó
 sigues con ganas de ponerte en serio con el gym?
 
 SEGUIMIENTO 2 (48 h sin respuesta):
-te cuento cómo trabajo en dos líneas. rutina fija para tu semana, comida para el día que entrenas y el que descansas, y revisión cada semana. si quieres, lo vemos en una llamada gratuita de 20 minutos
+te cuento cómo trabajo en dos líneas. rutina fija para tu semana, comida para el día que entrenas y el que descansas, y revisión cada semana. si quieres, lo vemos en una llamada gratuita de 30 minutos
 
 SEGUIMIENTO 3 (5 días):
 [nombre], yo estuve años yendo al gym sin un plan y me quedé gordiflaco. si quieres que vea tu caso, dime qué día te va bien esta semana
