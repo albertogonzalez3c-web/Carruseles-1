@@ -1,0 +1,231 @@
+<title>Alejandro Guion Cierre</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root {
+  --paper: #f6f4f0;
+  --white: #ffffff;
+  --ink: #141210;
+  --soft: #5d5853;
+  --line: #ddd8d1;
+  --chip: #efe9e1;
+  --accent: #f28a2e;
+  --accent-text: #9e4a05;
+  --accent-dark: #f6a456;
+  --hl: #fde4cc;
+  --f-head: "Oswald", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16.5px/1.55 var(--f-body); -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: clamp(30px, 5vw, 56px) 80px; display: grid; gap: 34px; }
+h1, h2, h3 { margin: 0; font-family: var(--f-head); text-transform: uppercase; letter-spacing: .01em; text-wrap: balance; }
+h1 { font-weight: 700; font-size: clamp(34px, 5.4vw, 58px); line-height: 1.02; }
+h2 { font-weight: 700; font-size: clamp(24px, 3.2vw, 34px); line-height: 1.08; }
+h3 { font-weight: 600; font-size: 19px; line-height: 1.2; }
+h1 em, h2 em { font-style: normal; color: var(--ink); background: linear-gradient(transparent 60%, var(--accent) 60%); padding: 0 2px; }
+p { margin: 0; }
+.label { font: 500 11.5px/1.2 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent-text); }
+.soft { color: var(--soft); }
+.head { display: grid; gap: 12px; max-width: 820px; }
+.sec { display: grid; gap: 14px; }
+.sec > header { display: grid; gap: 8px; max-width: 820px; }
+.g2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.g3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.g4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.card { background: var(--white); border-radius: 6px; padding: 18px 20px; display: grid; gap: 10px; align-content: start; min-width: 0; box-shadow: inset 0 0 0 1px var(--line); }
+.card.chip { background: var(--chip); box-shadow: none; }
+.card.dark { background: var(--ink); color: var(--white); box-shadow: none; }
+.card.dark h2, .card.dark h3 { color: var(--white); }
+.card.dark .label { color: var(--accent-dark); }
+.card.dark .soft, .card.dark ul.l, .card.dark ol.l { color: #d2ccc5; }
+.card.dark ul.l b, .card.dark ol.l b { color: var(--white); }
+.card.accent { background: var(--accent); color: var(--ink); box-shadow: none; }
+.card.accent .label { color: #4a2304; }
+.card.accent ul.l, .card.accent ol.l { color: #2e1603; }
+.card.accent ul.l b, .card.accent ol.l b { color: var(--ink); }
+ul.l, ol.l { margin: 0; padding-left: 18px; display: grid; gap: 6px; color: var(--soft); font-size: 15.5px; }
+ul.l b, ol.l b { color: var(--ink); }
+.say { background: var(--chip); border-left: 3px solid var(--accent); border-radius: 4px; padding: 12px 14px; font-weight: 600; font-size: 15.5px; overflow-wrap: anywhere; }
+.card.dark .say { background: #2a2622; color: var(--white); }
+.card.accent .say { background: rgba(0,0,0,.08); border-left-color: var(--ink); color: var(--ink); }
+.badge { display: inline-block; width: fit-content; font: 500 11px/1.2 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; padding: 6px 9px; border-radius: 3px; background: var(--chip); color: var(--accent-text); }
+.card.dark .badge { background: #2c2824; color: var(--accent-dark); }
+.card.accent .badge { background: rgba(0,0,0,.12); color: var(--ink); }
+.tblwrap { overflow-x: auto; }
+.tbl { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 560px; }
+.tbl th { text-align: left; font: 500 11px/1.2 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--soft); padding: 0 12px 8px 0; }
+.tbl td { padding: 11px 12px 11px 0; border-top: 1px solid var(--line); vertical-align: top; color: var(--soft); font-variant-numeric: tabular-nums; }
+.tbl td:first-child { color: var(--ink); font-weight: 700; white-space: nowrap; }
+.tbl tr.now td { background: var(--hl); }
+.tbl td b { color: var(--ink); }
+.cp { all: unset; cursor: pointer; font: 500 11px/1 var(--f-mono); letter-spacing: .04em; text-transform: uppercase; padding: 8px 10px; border-radius: 4px; background: var(--white); box-shadow: inset 0 0 0 1px var(--line); width: fit-content; }
+.cp:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.card.chip .cp, .say + .cp { background: var(--white); }
+.msgs { display: grid; gap: 6px; }
+.msgs p { background: var(--chip); border-radius: 14px 14px 14px 4px; padding: 9px 12px; font-size: 15px; width: fit-content; max-width: 100%; overflow-wrap: anywhere; }
+.msgs p.them { background: var(--white); box-shadow: inset 0 0 0 1px var(--line); margin-left: auto; border-radius: 14px 14px 4px 14px; color: var(--soft); }
+.nm { display: grid; gap: 16px; background: #fff; border-radius: 18px; padding: clamp(18px, 3vw, 28px); box-shadow: inset 0 0 0 2px var(--ink), inset 0 6px 0 var(--accent); min-width: 0; }
+.nm-lab { font: 600 11.5px/1.2 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent-text); display: block; margin-bottom: 6px; }
+.nm-big { font-size: clamp(19px, 2.4vw, 25px); line-height: 1.3; font-weight: 800; margin: 0; }
+.nm-meth h3 { margin: 0 0 4px; font-size: 18px; line-height: 1.25; }
+.nm-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 8px; }
+.nm-card { background: rgba(0,0,0,.035); border-radius: 12px; padding: 12px 14px; display: grid; gap: 4px; align-content: start; min-width: 0; }
+.nm-card .nm-n { font: 700 12px/1 var(--f-mono); color: var(--accent-text); }
+.nm-card b { font-size: 15.5px; line-height: 1.25; }
+.nm-card span, .nm-card p { font-size: 14px; line-height: 1.45; margin: 0; opacity: .88; }
+.nm-card p em { font-style: normal; font-weight: 700; opacity: 1; }
+.nm-proof { margin: 0; font-size: 15.5px; font-weight: 700; border-left: 4px solid var(--accent); padding: 4px 0 4px 12px; }
+.nm-line { margin: 0; font-size: 14.5px; line-height: 1.45; border-left: 4px solid var(--accent); padding: 2px 0 2px 10px; }
+.calm { background: var(--hl); border-radius: 10px; padding: 14px 16px; font-size: 15px; }
+code, .code { font: 500 13px/1.45 var(--f-mono); background: var(--chip); padding: 2px 6px; border-radius: 4px; overflow-wrap: anywhere; }
+pre.txt { margin: 0; white-space: pre-wrap; font: 500 13px/1.5 var(--f-mono); background: var(--chip); padding: 14px; border-radius: 6px; overflow-wrap: anywhere; }
+@media (max-width: 900px) { .g3, .g4, .nm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .g2, .g3, .g4, .nm-grid { grid-template-columns: 1fr; } }
+@media print { .cp, .noprint { display: none !important; } body { background: #fff; } }
+</style>
+
+<div class="wrap" style="max-width:860px">
+<header class="head">
+<span class="label">Alejandro Lazo · Parte 6 · Guion de la llamada</span>
+<h1>La llamada gratuita: <em>escuchas, ayudas y, si tiene sentido, propones</em>.</h1>
+<p class="nm-line"><b>Tu nicho:</b> Hombres hispanos de 20 a 40 años que viven en Estados Unidos, entrenan sin un plan y se han dejado: perder grasa mientras ganan músculo con una recomposición corporal y una rutina que progresa cada semana. Lo primero que dejan de hacer contigo: improvisar sus rutinas y no saber si de verdad progresan.</p>
+<p class="soft">Basado en el Guion de Cierre Escuela Aglez, adaptado a ti: llamada de 30–40 minutos por videollamada o WhatsApp, en hora de Texas. El orden no se toca; el tono es el tuyo. Hablas un tercio del tiempo como mucho. Las frases en recuadro son casi literales. La promesa de la llamada se cumple siempre: <b>sale sabiendo qué hacer</b>, compre o no.</p>
+<button type="button" class="cp noprint" onclick="window.print()">Imprimir o guardar en PDF</button>
+</header>
+
+<div class="card tblwrap">
+<table class="tbl">
+<thead><tr><th>Fase</th><th>Objetivo</th><th>Tiempo</th></tr></thead>
+<tbody>
+<tr><td>1 · Conexión y marco</td><td>Que se relaje y sepa cómo va la llamada</td><td>3–5 min</td></tr>
+<tr><td>2 · Descubrimiento</td><td>Dónde está, qué ha probado, qué le frena y qué quiere</td><td>15 min</td></tr>
+<tr><td>2.5 · Resumen y lo que tiene que hacer</td><td>Que se sienta entendido y salga con algo útil</td><td>5 min</td></tr>
+<tr><td>3 · Propuesta y precio</td><td>Solo si tiene sentido</td><td>5 min</td></tr>
+<tr><td>4 · Dudas y cierre</td><td>Aclarar, aislar, solucionar y cobrar</td><td>5–10 min</td></tr>
+</tbody>
+</table>
+</div>
+
+<section class="card chip">
+<h3>Antes de la llamada (5 minutos)</h3>
+<ul class="l">
+<li>Su ficha del CRM: ciudad, a qué se dedica, horario, cómo entrena, qué come y una <b>frase literal suya</b>.</li>
+<li>Sus fotos: ¿pasado de grasa, gordiflaco, o delgado con barriga? Casi siempre toca recomposición; si no, se lo dices.</li>
+<li>Tu imagen de Cambios a mano (y la de John si tienes su permiso).</li>
+<li>Tu escalón de precios en el CRM y cómo cobras (Zelle, enlace de pago) [confirmar].</li>
+<li>Comprueba la zona horaria del lead. Cámara a la altura de los ojos, buena luz, móvil en silencio. Puntual.</li>
+</ul>
+</section>
+
+<section class="card">
+<span class="label">Fase 1 · Conexión y marco</span>
+<p class="say">"¿Qué pasa, [nombre]? ¿Desde dónde me hablas? ¿Cuánto llevas en [ciudad]?"</p>
+<p class="soft" style="font-size:14px">Si es de fuera, un minuto de "yo también vine de fuera": conecta más que cualquier argumento.</p>
+<p class="say">"Te cuento cómo va esto. Te hago unas preguntas para entender cómo entrenas, cómo comes y qué quieres conseguir. Al final te digo qué haría yo en tu caso, y eso te lo llevas sí o sí. Si veo que tiene sentido que trabajemos juntos, te cuento cómo; y si no, te lo digo igual. ¿Te parece?"</p>
+<button type="button" class="cp" data-cp="Te cuento cómo va esto. Te hago unas preguntas para entender cómo entrenas, cómo comes y qué quieres conseguir. Al final te digo qué haría yo en tu caso, y eso te lo llevas sí o sí. Si veo que tiene sentido que trabajemos juntos, te cuento cómo; y si no, te lo digo igual. ¿Te parece?">Copiar</button>
+</section>
+
+<section class="card">
+<span class="label">Fase 2 · Descubrimiento</span>
+<h3>2.1 Dónde está</h3>
+<ul class="l">
+<li>"¿A qué te dedicas y cómo es tu semana? ¿Turnos, horario fijo?"</li>
+<li>"¿Cuánto llevas entrenando y qué haces un día normal en el gym?"</li>
+<li>"¿Tienes una rutina fija o vas cambiando? ¿De dónde la sacas?"</li>
+<li>"¿Apuntas lo que levantas?"</li>
+<li>"¿Qué es lo que más te molesta cuando te miras al espejo?"</li>
+</ul>
+<h3>2.2 Qué ha probado</h3>
+<ul class="l">
+<li>"¿Has hecho algún volumen o alguna definición? ¿Cómo acabó?"</li>
+<li>"¿Has seguido alguna dieta? ¿De dónde salió: internet, ChatGPT, un entrenador?"</li>
+<li>"¿Cómo comes entre semana con el trabajo? ¿Y los fines de semana?"</li>
+</ul>
+<p class="soft" style="font-size:14px">Si se queda en la superficie, tu historia en menos de 30 segundos:</p>
+<p class="say">"Te lo pregunto porque yo hice todo eso. Me vine de España con 18, estuve años improvisando, pagué un entrenador, llegué a 190 libras pasado de grasa y luego me quedé gordiflaco. Lo que me cambió fue una rutina fija, apuntar todo y comer para rendir. Por eso quiero entender bien lo tuyo."</p>
+<h3>2.3 Qué le frena</h3>
+<ul class="l">
+<li>"Si empezaras hoy con un entrenador, no hace falta que sea yo, ¿qué miedo o qué duda te vendría?"</li>
+<li>"¿Qué crees que te haría dejarlo a mitad? ¿El trabajo, la comida, las ganas?"</li>
+</ul>
+<h3>2.4 Qué quiere</h3>
+<ul class="l">
+<li>"¿Qué tendría que pasar en 3 meses para que digas: ha merecido la pena?"</li>
+<li>"Y cuando lo consigas, ¿qué cambia para ti?"</li>
+<li>"Del 1 al 10, ¿cómo de importante es empezar ya?"</li>
+</ul>
+<p class="soft" style="font-size:14px">Si pregunta cuánto va a perder o ganar: no prometes cifras. Prometes que cada semana sabrá si progresa, con cargas, media de peso, cintura y fotos.</p>
+</section>
+
+<section class="card">
+<span class="label">Fase 2.5 · Resumen y lo que tiene que hacer</span>
+<p class="say">"A ver si lo he pillado. Trabajas [horario], vas [días] al gym [cómo entrena], y lo que más te molesta es [frase literal]. Has probado [intento] y no te funcionó porque [motivo]. Lo que quieres es [deseo]. ¿Me dejo algo?"</p>
+<p class="soft" style="font-size:14px">Y cumples la promesa: 2–3 cosas que puede hacer desde mañana.</p>
+<ul class="l">
+<li><b>Rutina:</b> "Elige una rutina y no la cambies en 6 semanas. Mismos ejercicios."</li>
+<li><b>Registro:</b> "Apunta peso y repeticiones de cada serie. La semana que viene intenta una repetición más o un poco más de peso."</li>
+<li><b>Comida:</b> "Pésate 4–5 mañanas y saca la media. Si en 2 semanas no baja, quita un poco de comida en los días de descanso, no en los de entreno."</li>
+</ul>
+<p class="say">"Con esto ya puedes empezar. Si quieres, te cuento cómo lo haríamos juntos para que no tengas que adivinar nada."</p>
+<p class="soft" style="font-size:14px">Si no es para ti (no se compromete, quiere resultados en semanas, necesita antes un médico), se lo dices aquí, con respeto.</p>
+</section>
+
+<section class="card">
+<span class="label">Fase 3 · Propuesta y precio</span>
+<p class="say">"Trabajo con chicos hispanos que viven aquí y entrenan sin un plan. Son 3 meses de recomposición. Te hago una rutina fija para tu horario, y la comida para el día que entrenas y el que descansas, con lo que encuentras en cualquier súper. Apuntas cada serie, y cada semana revisamos media de peso, fotos, cintura y cargas. Me tienes por WhatsApp. Lo primero que vas a dejar de hacer es improvisar."</p>
+<button type="button" class="cp" data-cp="Trabajo con chicos hispanos que viven aquí y entrenan sin un plan. Son 3 meses de recomposición. Te hago una rutina fija para tu horario, y la comida para el día que entrenas y el que descansas, con lo que encuentras en cualquier súper. Apuntas cada serie, y cada semana revisamos media de peso, fotos, cintura y cargas. Me tienes por WhatsApp. Lo primero que vas a dejar de hacer es improvisar.">Copiar</button>
+<p class="say">"Antes me dijiste que te preocupaba [miedo]. Justo por eso [solución concreta: la rutina fija, el check semanal, las comidas para comer fuera]."</p>
+<p class="say">"Son [precio del escalón] dólares los 3 meses. Si te viene mejor, en dos pagos de [cuota]."</p>
+<p class="soft" style="font-size:14px"><b>Dilo una vez y calla.</b> No lo justifiques ni lo rebajes. Precios en <b>propuesta, confirmar</b>: escalón 0 = 300 $ o 2 × 160 $; 6 meses 540 $. Cada venta, sube un escalón en el CRM.</p>
+<p class="say">"¿Qué dudas te quedan?"</p>
+</section>
+
+<section class="card">
+<span class="label">Fase 4 · Dudas y cierre</span>
+<p class="soft">Nunca discutes. Cada duda: <b>aclarar</b> ("¿a qué te refieres?"), <b>aislar</b> ("quitando eso, ¿hay algo más?") y <b>solucionar</b>.</p>
+<h3>"Ya tengo una rutina de internet" / "Me hago la dieta con ChatGPT"</h3>
+<p class="say">"Lo entiendo, yo también. El problema no es la rutina: es que nadie mira si progresas ni la ajusta a tu semana. ChatGPT no sabe que mañana tienes turno doble."</p>
+<h3>"Quiero definir primero y luego ganar músculo"</h3>
+<p class="say">"Es lo que quería yo. Definí solo y me quedé gordiflaco. Con una recomposición haces las dos cosas a la vez: mismo peso en mi caso, otro cuerpo."</p>
+<h3>"Eres muy joven" / "No tienes muchos clientes"</h3>
+<p class="say">"Es verdad que estoy empezando y no lo escondo. Lo que tengo es todo lo que me equivoqué por el camino y tiempo para ti, que es lo que no tiene un entrenador con cien clientes."</p>
+<h3>"Es mucho dinero"</h3>
+<p class="say">"Lo entiendo. Quitando el dinero, ¿te convence cómo lo haríamos? Son unos 100 dólares al mes, y se puede pagar en dos veces. Si ahora no puede ser, te quedas con lo que hemos visto hoy."</p>
+<h3>"Ahora con el trabajo no tengo tiempo"</h3>
+<p class="say">"Por eso la rutina la hacemos para tu semana real. ¿Cuántos días puedes ir seguro, aunque sean 3? Con 3 bien hechos se progresa."</p>
+<h3>"Lo tengo que hablar con mi pareja"</h3>
+<p class="say">"Normal. ¿Qué crees que te va a preguntar? Si quieres, te mando un resumen por WhatsApp y lo hablamos el [día]."</p>
+<h3>"Me lo pienso"</h3>
+<p class="say">"Claro. ¿Qué es lo que te tienes que pensar exactamente? Si es [duda], lo vemos ahora."</p>
+<p class="soft" style="font-size:14px">Si dice que sí: "Genial. Te paso cómo hacer el pago y en [X días] tienes tu rutina y tu comida." Al CRM: Cliente, plan e importe.</p>
+</section>
+
+<section class="card chip">
+<span class="label">Después de la llamada</span>
+<ul class="l">
+<li><b>Mismo día:</b> resumen por WhatsApp con lo que tiene que hacer (lo de la fase 2.5).</li>
+<li><b>Día 2:</b> "qué tal, has empezado a apuntar las series? si quieres, empezamos el lunes."</li>
+<li><b>Día 5:</b> último mensaje con fecha para decidir. Si no, que siga viendo tus Estados.</li>
+</ul>
+</section>
+</div>
+
+<script>
+(function () {
+  function done(b, ok) { var o = b.textContent; b.textContent = ok ? "Copiado" : "Selecciona y copia"; setTimeout(function () { b.textContent = o; }, 1500); }
+  function sel(node) { var r = document.createRange(); r.selectNodeContents(node); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest(".cp"); if (!b) return;
+    var t = b.getAttribute("data-cp"), node = null;
+    if (!t) { var id = b.getAttribute("data-cp-id"); node = id ? document.getElementById(id) : b.previousElementSibling; t = node ? node.innerText : ""; }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function () { done(b, true); }, function () { if (node) sel(node); done(b, false); });
+    else { if (node) sel(node); done(b, false); }
+  });
+})();
+</script>

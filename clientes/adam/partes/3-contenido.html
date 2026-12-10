@@ -1,0 +1,177 @@
+<title>Adam Contenido</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root {
+  --paper: #f6f4f0;
+  --white: #ffffff;
+  --ink: #141210;
+  --soft: #5d5853;
+  --line: #ddd8d1;
+  --chip: #efe9e1;
+  --accent: #f0c419;
+  --accent-text: #7a5a00;
+  --accent-dark: #f3cf4a;
+  --hl: #fbf0c4;
+  --f-head: "Oswald", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16.5px/1.55 var(--f-body); -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: clamp(30px, 5vw, 56px) 80px; display: grid; gap: 34px; }
+h1, h2, h3 { margin: 0; font-family: var(--f-head); text-transform: uppercase; letter-spacing: .01em; text-wrap: balance; }
+h1 { font-weight: 700; font-size: clamp(34px, 5.4vw, 58px); line-height: 1.02; }
+h2 { font-weight: 700; font-size: clamp(24px, 3.2vw, 34px); line-height: 1.08; }
+h3 { font-weight: 600; font-size: 19px; line-height: 1.2; }
+h1 em, h2 em { font-style: normal; color: var(--ink); background: linear-gradient(transparent 60%, var(--accent) 60%); padding: 0 2px; }
+p { margin: 0; }
+.label { font: 500 11.5px/1.2 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent-text); }
+.soft { color: var(--soft); }
+.head { display: grid; gap: 12px; max-width: 820px; }
+.sec { display: grid; gap: 14px; }
+.sec > header { display: grid; gap: 8px; max-width: 820px; }
+.g2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.g3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.g4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.card { background: var(--white); border-radius: 6px; padding: 18px 20px; display: grid; gap: 10px; align-content: start; min-width: 0; box-shadow: inset 0 0 0 1px var(--line); }
+.card.chip { background: var(--chip); box-shadow: none; }
+.card.dark { background: var(--ink); color: var(--white); box-shadow: none; }
+.card.dark h2, .card.dark h3 { color: var(--white); }
+.card.dark .label { color: var(--accent-dark); }
+.card.dark .soft, .card.dark ul.l, .card.dark ol.l { color: #d2ccc5; }
+.card.dark ul.l b, .card.dark ol.l b { color: var(--white); }
+.card.accent { background: var(--accent); color: var(--ink); box-shadow: none; }
+.card.accent .label { color: #3d2410; }
+.card.accent ul.l, .card.accent ol.l { color: #2a1a08; }
+.card.accent ul.l b, .card.accent ol.l b { color: var(--ink); }
+ul.l, ol.l { margin: 0; padding-left: 18px; display: grid; gap: 6px; color: var(--soft); font-size: 15.5px; }
+ul.l b, ol.l b { color: var(--ink); }
+.say { background: var(--chip); border-left: 3px solid var(--accent); border-radius: 4px; padding: 12px 14px; font-weight: 600; font-size: 15.5px; overflow-wrap: anywhere; }
+.card.dark .say { background: #2a2622; color: var(--white); }
+.card.accent .say { background: rgba(0,0,0,.08); border-left-color: var(--ink); color: var(--ink); }
+.badge { display: inline-block; width: fit-content; font: 500 11px/1.2 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; padding: 6px 9px; border-radius: 3px; background: var(--chip); color: var(--accent-text); }
+.card.dark .badge { background: #2c2824; color: var(--accent-dark); }
+.card.accent .badge { background: rgba(0,0,0,.12); color: var(--ink); }
+.tblwrap { overflow-x: auto; }
+.tbl { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 560px; }
+.tbl th { text-align: left; font: 500 11px/1.2 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--soft); padding: 0 12px 8px 0; }
+.tbl td { padding: 11px 12px 11px 0; border-top: 1px solid var(--line); vertical-align: top; color: var(--soft); font-variant-numeric: tabular-nums; }
+.tbl td:first-child { color: var(--ink); font-weight: 700; white-space: nowrap; }
+.tbl tr.now td { background: var(--hl); }
+.tbl td b { color: var(--ink); }
+.cp { all: unset; cursor: pointer; font: 500 11px/1 var(--f-mono); letter-spacing: .04em; text-transform: uppercase; padding: 8px 10px; border-radius: 4px; background: var(--white); box-shadow: inset 0 0 0 1px var(--line); width: fit-content; }
+.cp:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.card.chip .cp, .say + .cp { background: var(--white); }
+.msgs { display: grid; gap: 6px; }
+.msgs p { background: var(--chip); border-radius: 14px 14px 14px 4px; padding: 9px 12px; font-size: 15px; width: fit-content; max-width: 100%; overflow-wrap: anywhere; }
+.msgs p.them { background: var(--white); box-shadow: inset 0 0 0 1px var(--line); margin-left: auto; border-radius: 14px 14px 4px 14px; color: var(--soft); }
+.nm { display: grid; gap: 16px; background: #fff; border-radius: 18px; padding: clamp(18px, 3vw, 28px); box-shadow: inset 0 0 0 2px var(--ink), inset 0 6px 0 var(--accent); min-width: 0; }
+.nm-lab { font: 600 11.5px/1.2 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent-text); display: block; margin-bottom: 6px; }
+.nm-big { font-size: clamp(19px, 2.4vw, 25px); line-height: 1.3; font-weight: 800; margin: 0; }
+.nm-meth h3 { margin: 0 0 4px; font-size: 18px; line-height: 1.25; }
+.nm-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 8px; }
+.nm-card { background: rgba(0,0,0,.035); border-radius: 12px; padding: 12px 14px; display: grid; gap: 4px; align-content: start; min-width: 0; }
+.nm-card .nm-n { font: 700 12px/1 var(--f-mono); color: var(--accent-text); }
+.nm-card b { font-size: 15.5px; line-height: 1.25; }
+.nm-card span, .nm-card p { font-size: 14px; line-height: 1.45; margin: 0; opacity: .88; }
+.nm-card p em { font-style: normal; font-weight: 700; opacity: 1; }
+.nm-proof { margin: 0; font-size: 15.5px; font-weight: 700; border-left: 4px solid var(--accent); padding: 4px 0 4px 12px; }
+.nm-line { margin: 0; font-size: 14.5px; line-height: 1.45; border-left: 4px solid var(--accent); padding: 2px 0 2px 10px; }
+.calm { background: var(--hl); border-radius: 10px; padding: 14px 16px; font-size: 15px; }
+code, .code { font: 500 13px/1.45 var(--f-mono); background: var(--chip); padding: 2px 6px; border-radius: 4px; overflow-wrap: anywhere; }
+pre.txt { margin: 0; white-space: pre-wrap; font: 500 13px/1.5 var(--f-mono); background: var(--chip); padding: 14px; border-radius: 6px; overflow-wrap: anywhere; }
+@media (max-width: 900px) { .g3, .g4, .nm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .g2, .g3, .g4, .nm-grid { grid-template-columns: 1fr; } }
+@media print { .cp, .noprint { display: none !important; } body { background: #fff; } }
+
+
+.shot { width: 100%; max-width: 420px; border-radius: 14px; box-shadow: inset 0 0 0 1px var(--line); display: block; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips span { background: var(--chip); border-radius: 999px; padding: 6px 10px; font-size: 13.5px; font-weight: 600; }
+.cycle { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.cycle div { background: var(--white); box-shadow: inset 0 0 0 1px var(--line); border-radius: 8px; padding: 8px; display: grid; gap: 3px; font-size: 12.5px; min-width: 0; }
+.cycle div b { font: 700 13px/1.1 var(--f-head); text-transform: uppercase; }
+.cycle div.rest { background: var(--chip); box-shadow: none; }
+.cycle div.hol { background: var(--hl); box-shadow: none; }
+.cycle small { color: var(--soft); overflow-wrap: anywhere; }
+@media (max-width: 760px) { .cycle { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>
+
+<div class="wrap">
+  <header class="head">
+    <span class="label">Adam · @coachadam__ · Parte 3 · Contenido</span>
+    <h1>Tu entreno es el motor: <em>cada sesión, un vídeo; cada vídeo, tres cortes</em>.</h1>
+    <p class="soft" style="font-size:18px">Tu propuesta Pull–Push–Leg y el plan de Alberto son lo mismo visto desde dos lados. Tú no vas al gimnasio a grabar: entrenas, grabas y explicas. Los títulos salen de los 15 temas del plan según lo que te toca ese día.</p>
+  </header>
+<section class="nm" aria-label="Nicho y forma de trabajar"><div><span class="nm-lab">Tu nicho en una frase</span><p class="nm-big">Gente que entrena y quiere entender lo que hace: entrenar según su cuerpo, con la técnica corregida y sabiendo por qué hace cada ejercicio.</p><p class="soft" style="font-size:13px;margin-top:6px">[confirmar perfil exacto: edad, si es más hombre o mujer y nivel]</p></div>
+<div class="nm-meth"><span class="nm-lab">Tu posicionamiento · autoridad biomecánica</span><h3>Entrenar según tu cuerpo: técnica, palancas y errores</h3>
+<div class="nm-grid"><div class="nm-card"><span class="nm-n">Pilar 1</span><b>Rutina según tu cuerpo</b><span>Patrones de movimiento y ejercicios elegidos por tus palancas, tu movilidad y tu material. No copiada.</span></div>
+<div class="nm-card"><span class="nm-n">Pilar 2</span><b>Técnica corregida por vídeo</b><span>Cada semana, ejercicio a ejercicio: qué haces, por qué pasa, qué pierde el músculo y la corrección.</span></div>
+<div class="nm-card"><span class="nm-n">Pilar 3</span><b>Entender el porqué</b><span>Dónde está la tensión, qué recorrido te sirve y cómo progresar sin depender de nadie.</span></div></div></div>
+<p class="nm-proof">Sí, eres un friki de la biomecánica. Ese es el posicionamiento: explicar el porqué de cada ejercicio mejor que nadie.</p></section>
+<section class="sec"><header><span class="label">El sistema en 4 líneas</span><h2>Así funciona, simple</h2></header>
+<div class="g4">
+  <div class="card"><span class="badge">Pull · Push · Leg</span><h3>Entrenas y grabas</h3><p class="soft">Cámara fija hablando + segunda toma del ejercicio. Explicas solo los que aportan: por qué, qué buscas, cómo lo ejecutas y errores.</p></div>
+  <div class="card"><span class="badge">YouTube</span><h3>Un vídeo por sesión</h3><p class="soft">12–20 minutos. Edición mínima: cortar silencios y nombre del ejercicio. Sin intro ni música.</p></div>
+  <div class="card"><span class="badge">3 cortes</span><h3>Reels, Shorts y TikTok</h3><p class="soft">Un error = un corte. El mejor va al feed de Instagram; los otros dos, a Shorts y TikTok (1 al día).</p></div>
+  <div class="card"><span class="badge">Descanso</span><h3>Editar y voz en off</h3><p class="soft">Organizar, programar y, 3 días del mes, grabar en casa los temas de rutina y biomecánica.</p></div>
+</div>
+<p class="calm"><b>3 vídeos cada 4 días</b> (Pull, Push y Leg), más 3 de voz en off en descanso. En diciembre (11–31): <b>17 vídeos</b> y <b>51 cortes</b>. Para Instagram necesitas 39: el resto son Shorts y TikTok.</p>
+</section>
+
+<section class="sec"><header><span class="label">Qué tema toca cada día</span><h2>Los 15 temas de Alberto, repartidos por tu ciclo</h2><p class="soft">Push → pecho, hombro, tríceps. Pull → espalda, bíceps, peso muerto. Leg → cuádriceps, sentadilla y prensa, femoral y glúteo. En un ciclo haces el vídeo A ("cómo lo entreno") y en el siguiente el B ("los errores") del mismo músculo. Rutina y biomecánica (temas 13, 14 y 15), en descanso.</p></header>
+<div class="cycle"><div class=""><small>Vie 11</small><b>Pull</b><small>Espalda A</small></div><div class=""><small>Sáb 12</small><b>Push</b><small>Pecho A</small></div><div class=""><small>Dom 13</small><b>Leg</b><small>Cuádriceps A</small></div><div class="rest"><small>Lun 14</small><b>Descanso</b><small>13 · Rutina (voz en off)</small></div><div class=""><small>Mar 15</small><b>Pull</b><small>Espalda B</small></div><div class=""><small>Mié 16</small><b>Push</b><small>Pecho B</small></div><div class=""><small>Jue 17</small><b>Leg</b><small>Sentadilla y prensa B</small></div><div class="rest"><small>Vie 18</small><b>Descanso</b><small>14 · Biomecánica (voz en off)</small></div><div class=""><small>Sáb 19</small><b>Pull</b><small>Bíceps A</small></div><div class=""><small>Dom 20</small><b>Push</b><small>Hombro A</small></div><div class=""><small>Lun 21</small><b>Leg</b><small>Femoral y glúteo A</small></div><div class="rest"><small>Mar 22</small><b>Descanso</b><small>15 · Palancas (voz en off)</small></div><div class=""><small>Mié 23</small><b>Pull</b><small>Brazos B</small></div><div class="hol"><small>Jue 24</small><b>Nochebuena</b><small>Sin vídeo</small></div><div class="hol"><small>Vie 25</small><b>Navidad</b><small>Sin vídeo</small></div><div class=""><small>Sáb 26</small><b>Push</b><small>Hombro B</small></div><div class=""><small>Dom 27</small><b>Leg</b><small>Femoral y glúteo B</small></div><div class="rest"><small>Lun 28</small><b>Descanso</b><small>Editar y preparar enero</small></div><div class=""><small>Mar 29</small><b>Pull</b><small>Peso muerto B</small></div><div class=""><small>Mié 30</small><b>Push</b><small>Tríceps A</small></div><div class="hol"><small>Jue 31</small><b>Nochevieja</b><small>Sin vídeo · pierna al 1–2 ene</small></div></div>
+<p class="soft" style="font-size:13.5px">Asume que el 11 te toca Pull [confirmar]. Si vas en otro punto, se corre todo un día. El 24 y el 25 son descanso por Navidad y el 31 también; si tu gimnasio abre y quieres entrenar, graba igual y se sube después [confirmar horarios de Blackout].</p>
+</section>
+
+<section class="sec"><header><span class="label">Cada vídeo, siempre igual</span><h2>Vídeo A y vídeo B</h2></header>
+<div class="g2">
+  <div class="card"><span class="badge">Vídeo A · Cómo lo entreno</span><ol class="l"><li>Qué hace el músculo y qué patrones necesita.</li><li>Tu sesión: qué ejercicio cubre cada patrón y por qué.</li><li>Qué cambia según las palancas de cada uno.</li><li>Resumen de 30 segundos.</li></ol><p class="say">Así entreno PECHO | Los movimientos que necesitas y cómo estructurarlo</p></div>
+  <div class="card"><span class="badge">Vídeo B · Los errores</span><ol class="l"><li>El error enseñado en vídeo y por qué lo hace la gente.</li><li>Qué le pasa al músculo cuando lo hace.</li><li>La corrección, enseñada en tu serie.</li><li>Cómo saber si lo estás haciendo tú.</li></ol><p class="say">Sentadilla y prensa: los errores que te están frenando | Así entreno PIERNA</p></div>
+</div>
+<p class="calm"><b>Guion:</b> 4 puntos en una nota del móvil. No se lee. Lo tienes escrito para los 17 vídeos en tu organizador de diciembre y en el PDF de contenido.</p>
+</section>
+
+<section class="sec"><header><span class="label">Instagram · 2 piezas al día</span><h2>Casi todo sale de YouTube</h2></header>
+<div class="g3">
+  <div class="card"><span class="badge">Corte (yapping)</span><p class="soft">Tú hablando, una idea, sin introducción. El corte más fuerte del vídeo del día anterior.</p></div>
+  <div class="card"><span class="badge">Corrijo tu técnica · mar y vie</span><p class="soft">Green screen con el vídeo de un seguidor (con permiso). "Comenta el ejercicio que quieras que corrija y el próximo eres tú."</p></div>
+  <div class="card dark"><span class="badge">Reacción</span><p class="soft">Lo que mejor te ha funcionado. Un vídeo viral de técnica, citando al autor, y tu análisis biomecánico.</p></div>
+  <div class="card"><span class="badge">Mito</span><p class="soft">Lo que cree la gente contra lo que pasa de verdad. Es tu terreno y se comparte.</p></div>
+  <div class="card"><span class="badge">Revisión de cliente</span><p class="soft">Te grabas revisando el vídeo de un cliente y corrigiendo en voz alta. Cero producción.</p></div>
+  <div class="card"><span class="badge">Caso (green screen) · 1 por semana</span><p class="soft">Antes y después de físico o de técnica detrás, tú delante. Con permiso por escrito.</p></div>
+</div>
+<div class="card accent"><span class="label">Domingo · CTA duro</span><p>Una pieza de venta directa: qué haces, para quién, qué pasa cuando entras y cómo se entra ("escríbeme RUTINA"). Y la secuencia de 5 historias con el mismo mensaje. El resto de la semana no vendes de frente.</p></div>
+<div class="card"><span class="label">El reparto de diciembre</span><div class="tblwrap"><table class="tbl"><thead><tr><th>Formato</th><th>Piezas</th><th>Días</th></tr></thead><tbody>
+<tr><td>Cortes de YouTube</td><td>18</td><td>Casi todos los días</td></tr><tr><td>Corrijo tu técnica</td><td>6</td><td>11, 15, 18, 22, 26 (pasa del 25) y 29</td></tr><tr><td>Reacciones</td><td>4</td><td>11, 16, 22 y 30</td></tr><tr><td>Mitos</td><td>3</td><td>12, 19 y 25</td></tr><tr><td>Casos (green screen)</td><td>3</td><td>14, 21 y 28</td></tr><tr><td>Revisión de cliente</td><td>2</td><td>17 y 27</td></tr><tr><td>Venta directa (CTA duro)</td><td>3</td><td>Domingos 13, 20 y 27</td></tr><tr><td><b>Total</b></td><td><b>39</b></td><td>2 al día; 1 el 24, el 25 y el 31</td></tr></tbody></table></div></div>
+</section>
+
+<section class="sec"><header><span class="label">Historias · todos los días</span><h2>5–8 en 4 bloques, con el mono de trabajo</h2></header>
+<div class="g4">
+  <div class="card"><span class="badge">Mañana</span><p class="soft">Tu entreno: un trozo de la sesión con una frase de técnica encima.</p></div>
+  <div class="card"><span class="badge">Mediodía</span><p class="soft">Trabajo con clientes: revisando un vídeo, montando una rutina.</p></div>
+  <div class="card"><span class="badge">Tarde</span><p class="soft">La reflexión del contenido del día y la recomparte.</p></div>
+  <div class="card dark"><span class="badge">Noche · la petición</span><p class="soft">Encuesta "qué grupo muscular se te resiste", caja de preguntas o "mándame tu vídeo".</p></div>
+</div>
+<p class="calm">Todo va también a <b>estados de WhatsApp</b>. <b>Directos</b>, sin calendario fijo: cuando te encaje, corrigiendo vídeos, anunciados unas horas antes y siempre grabados (salen 3–4 piezas).</p>
+</section>
+
+<section class="sec"><header><span class="label">Checklist diario · 7 casillas</span><h2>Lo que se marca cada día</h2></header>
+<div class="card"><ol class="l"><li><b>YouTube:</b> vídeo subido los días que toca.</li><li><b>Instagram:</b> 2 piezas; al menos una sale del vídeo.</li><li><b>Shorts:</b> 1 al día de la carpeta de cortes.</li><li><b>Historias:</b> 5–8 en bloques, una pide algo.</li><li><b>WhatsApp:</b> lo mismo en estados.</li><li><b>Vídeos recibidos:</b> contestados el mismo día y apuntados en el CRM.</li><li><b>Anotar:</b> lo publicado, los vídeos recibidos y las conversaciones, en el reporte.</li></ol></div>
+</section>
+
+</div>
+<script>
+document.querySelectorAll(".cp").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var t = b.previousElementSibling; if (!t) return;
+    var txt = t.innerText.trim(), done = function () { b.textContent = "Copiado"; setTimeout(function () { b.textContent = "Copiar"; }, 1500); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, function () {}); else done();
+  });
+});
+</script>

@@ -1,0 +1,235 @@
+<title>Alejandro Embudo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root {
+  --paper: #f6f4f0;
+  --white: #ffffff;
+  --ink: #141210;
+  --soft: #5d5853;
+  --line: #ddd8d1;
+  --chip: #efe9e1;
+  --accent: #f28a2e;
+  --accent-text: #9e4a05;
+  --accent-dark: #f6a456;
+  --hl: #fde4cc;
+  --f-head: "Oswald", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16.5px/1.55 var(--f-body); -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: clamp(30px, 5vw, 56px) 80px; display: grid; gap: 34px; }
+h1, h2, h3 { margin: 0; font-family: var(--f-head); text-transform: uppercase; letter-spacing: .01em; text-wrap: balance; }
+h1 { font-weight: 700; font-size: clamp(34px, 5.4vw, 58px); line-height: 1.02; }
+h2 { font-weight: 700; font-size: clamp(24px, 3.2vw, 34px); line-height: 1.08; }
+h3 { font-weight: 600; font-size: 19px; line-height: 1.2; }
+h1 em, h2 em { font-style: normal; color: var(--ink); background: linear-gradient(transparent 60%, var(--accent) 60%); padding: 0 2px; }
+p { margin: 0; }
+.label { font: 500 11.5px/1.2 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent-text); }
+.soft { color: var(--soft); }
+.head { display: grid; gap: 12px; max-width: 820px; }
+.sec { display: grid; gap: 14px; }
+.sec > header { display: grid; gap: 8px; max-width: 820px; }
+.g2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.g3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.g4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.card { background: var(--white); border-radius: 6px; padding: 18px 20px; display: grid; gap: 10px; align-content: start; min-width: 0; box-shadow: inset 0 0 0 1px var(--line); }
+.card.chip { background: var(--chip); box-shadow: none; }
+.card.dark { background: var(--ink); color: var(--white); box-shadow: none; }
+.card.dark h2, .card.dark h3 { color: var(--white); }
+.card.dark .label { color: var(--accent-dark); }
+.card.dark .soft, .card.dark ul.l, .card.dark ol.l { color: #d2ccc5; }
+.card.dark ul.l b, .card.dark ol.l b { color: var(--white); }
+.card.accent { background: var(--accent); color: var(--ink); box-shadow: none; }
+.card.accent .label { color: #4a2304; }
+.card.accent ul.l, .card.accent ol.l { color: #2e1603; }
+.card.accent ul.l b, .card.accent ol.l b { color: var(--ink); }
+ul.l, ol.l { margin: 0; padding-left: 18px; display: grid; gap: 6px; color: var(--soft); font-size: 15.5px; }
+ul.l b, ol.l b { color: var(--ink); }
+.say { background: var(--chip); border-left: 3px solid var(--accent); border-radius: 4px; padding: 12px 14px; font-weight: 600; font-size: 15.5px; overflow-wrap: anywhere; }
+.card.dark .say { background: #2a2622; color: var(--white); }
+.card.accent .say { background: rgba(0,0,0,.08); border-left-color: var(--ink); color: var(--ink); }
+.badge { display: inline-block; width: fit-content; font: 500 11px/1.2 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; padding: 6px 9px; border-radius: 3px; background: var(--chip); color: var(--accent-text); }
+.card.dark .badge { background: #2c2824; color: var(--accent-dark); }
+.card.accent .badge { background: rgba(0,0,0,.12); color: var(--ink); }
+.tblwrap { overflow-x: auto; }
+.tbl { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 560px; }
+.tbl th { text-align: left; font: 500 11px/1.2 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--soft); padding: 0 12px 8px 0; }
+.tbl td { padding: 11px 12px 11px 0; border-top: 1px solid var(--line); vertical-align: top; color: var(--soft); font-variant-numeric: tabular-nums; }
+.tbl td:first-child { color: var(--ink); font-weight: 700; white-space: nowrap; }
+.tbl tr.now td { background: var(--hl); }
+.tbl td b { color: var(--ink); }
+.cp { all: unset; cursor: pointer; font: 500 11px/1 var(--f-mono); letter-spacing: .04em; text-transform: uppercase; padding: 8px 10px; border-radius: 4px; background: var(--white); box-shadow: inset 0 0 0 1px var(--line); width: fit-content; }
+.cp:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.card.chip .cp, .say + .cp { background: var(--white); }
+.msgs { display: grid; gap: 6px; }
+.msgs p { background: var(--chip); border-radius: 14px 14px 14px 4px; padding: 9px 12px; font-size: 15px; width: fit-content; max-width: 100%; overflow-wrap: anywhere; }
+.msgs p.them { background: var(--white); box-shadow: inset 0 0 0 1px var(--line); margin-left: auto; border-radius: 14px 14px 4px 14px; color: var(--soft); }
+.nm { display: grid; gap: 16px; background: #fff; border-radius: 18px; padding: clamp(18px, 3vw, 28px); box-shadow: inset 0 0 0 2px var(--ink), inset 0 6px 0 var(--accent); min-width: 0; }
+.nm-lab { font: 600 11.5px/1.2 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent-text); display: block; margin-bottom: 6px; }
+.nm-big { font-size: clamp(19px, 2.4vw, 25px); line-height: 1.3; font-weight: 800; margin: 0; }
+.nm-meth h3 { margin: 0 0 4px; font-size: 18px; line-height: 1.25; }
+.nm-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 8px; }
+.nm-card { background: rgba(0,0,0,.035); border-radius: 12px; padding: 12px 14px; display: grid; gap: 4px; align-content: start; min-width: 0; }
+.nm-card .nm-n { font: 700 12px/1 var(--f-mono); color: var(--accent-text); }
+.nm-card b { font-size: 15.5px; line-height: 1.25; }
+.nm-card span, .nm-card p { font-size: 14px; line-height: 1.45; margin: 0; opacity: .88; }
+.nm-card p em { font-style: normal; font-weight: 700; opacity: 1; }
+.nm-proof { margin: 0; font-size: 15.5px; font-weight: 700; border-left: 4px solid var(--accent); padding: 4px 0 4px 12px; }
+.nm-line { margin: 0; font-size: 14.5px; line-height: 1.45; border-left: 4px solid var(--accent); padding: 2px 0 2px 10px; }
+.calm { background: var(--hl); border-radius: 10px; padding: 14px 16px; font-size: 15px; }
+code, .code { font: 500 13px/1.45 var(--f-mono); background: var(--chip); padding: 2px 6px; border-radius: 4px; overflow-wrap: anywhere; }
+pre.txt { margin: 0; white-space: pre-wrap; font: 500 13px/1.5 var(--f-mono); background: var(--chip); padding: 14px; border-radius: 6px; overflow-wrap: anywhere; }
+@media (max-width: 900px) { .g3, .g4, .nm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .g2, .g3, .g4, .nm-grid { grid-template-columns: 1fr; } }
+@media print { .cp, .noprint { display: none !important; } body { background: #fff; } }
+</style>
+
+<div class="wrap">
+<header class="head">
+<span class="label">Alejandro Lazo · Parte 4 · Embudo</span>
+<h1>8.373 seguidores y casi ninguna conversación. <em>Ahí está tu dinero.</em></h1>
+<p class="soft" style="font-size:18px">Tus reels traen gente. La venta sale de hablar con ella: <b>conversaciones todos los días, en 2 rondas</b>, WhatsApp, una consulta gratuita y el cierre. Diciembre, 50 al día para coger ritmo. Enero, 100 al día (2 rondas de 50). Todo enfocado a hombres hispanos que viven en EE. UU.</p>
+<p class="nm-line"><b>Tu nicho en una frase:</b> Hombres hispanos de 20 a 40 años que viven en Estados Unidos, entrenan sin un plan y se han dejado: perder grasa mientras ganan músculo con una recomposición corporal y una rutina que progresa cada semana.</p>
+</header>
+
+<section class="sec" aria-labelledby="h-meta">
+<header><span class="label">Cuántas</span><h2 id="h-meta">2 rondas al día. 50 en diciembre, 100 desde enero.</h2></header>
+<div class="g3">
+<div class="card"><span class="label">Ronda 1 · mañana (hora de Texas)</span><p class="soft">Primero, respuestas y seguimientos de los días 2, 7 y 14 desde el CRM. Después, nuevos seguidores del día anterior y quien escribió DEFINIR.</p></div>
+<div class="card"><span class="label">Ronda 2 · tarde-noche</span><p class="soft">La que más responde: la gente sale de trabajar. Votos de encuestas, respuestas a historias, guardados, comentarios y en frío.</p></div>
+<div class="card chip"><span class="label">Ojo con la hora</span><p class="soft">Tus seguidores de España van 7 horas por delante. Si escribes a las 9 de la noche de Austin, en España son las 4 de la madrugada. A los de EE. UU., por la tarde; a los de España, por la mañana tuya.</p></div>
+</div>
+</section>
+
+<section class="sec" aria-labelledby="h-orden">
+<header><span class="label">A quién escribes primero</span><h2 id="h-orden">Los más calientes primero. Y primero los de EE. UU.</h2></header>
+<div class="card"><ol class="l">
+<li><b>Quien te escribe DEFINIR</b> o te pregunta algo: siempre el mismo día.</li>
+<li><b>Nuevos seguidores</b>: el mismo día o al siguiente. Mira su perfil: si vive en EE. UU. (ciudad, bandera, inglés en la bio), va arriba.</li>
+<li><b>Votos en encuestas y respuestas a historias.</b></li>
+<li><b>Guardados y likes en tus reels</b> (el guardado vale más que el like).</li>
+<li><b>Comentarios</b>: respondes en el post y luego por privado.</li>
+<li><b>En frío</b>: hispanos de EE. UU. que siguen gimnasios o creadores de fitness en español de allí (Austin, Houston, Dallas, Miami, Los Ángeles…).</li>
+</ol></div>
+</section>
+
+<section class="sec" aria-labelledby="h-estilo">
+<header><span class="label">Cómo escribes</span><h2 id="h-estilo">Como le hablarías a un tío del gym que te cae bien.</h2></header>
+<div class="card chip"><ul class="l">
+<li><b>Todo en minúsculas. Sin ¿ ni ¡. Sin emoticonos.</b></li>
+<li><b>Frases cortas</b>, un mensaje, una idea. Termina con una pregunta fácil.</li>
+<li><b>"oye" como mucho una vez</b> en toda la conversación.</li>
+<li><b>Tu español de España, tal cual.</b> Al de México o Colombia le gusta hablar con un español que vive allí; no imites acentos. Si te escribe en inglés o spanglish, contestas igual de natural.</li>
+<li><b>Nada de vender</b> en los primeros mensajes: ni precios, ni plazas, ni enlaces.</li>
+<li>El segundo o tercer mensaje, si puedes, <b>en audio de 20–30 segundos</b>: tu voz vende más que tu texto.</li>
+<li>Lo que va entre [corchetes] lo cambias tú. Nunca inventes un caso ni una cifra.</li>
+</ul></div>
+</section>
+
+<section class="sec" aria-labelledby="h-path">
+<header><span class="label">El recorrido</span><h2 id="h-path">De "me sigue" a consulta gratuita, en 6 pasos.</h2><p class="soft">3–4 intercambios, paso a WhatsApp y una consulta con día y hora. Toca "Copiar" en cada bloque. Tienes variantes de cada situación en tu organizador, pestaña Conversaciones.</p></header>
+<div class="g2">
+<div class="card">
+<span class="label">1 · Nuevo seguidor</span>
+<div class="msgs"><p>hola [nombre], vi que me seguiste, me alegra mucho</p><p>misión cumplida jaja. quiero aportar con el contenido, así que si hay algo de recomposición o del gym que te interese, dímelo</p><p>por cierto, me escribes desde dónde? yo estoy en austin</p></div>
+<button type="button" class="cp" data-cp="hola [nombre], vi que me seguiste, me alegra mucho
+misión cumplida jaja. quiero aportar con el contenido, así que si hay algo de recomposición o del gym que te interese, dímelo
+por cierto, me escribes desde dónde? yo estoy en austin">Copiar</button>
+</div>
+<div class="card">
+<span class="label">2 · El segundo mensaje (cuando conteste)</span>
+<div class="msgs"><p class="them">desde houston. me salió tu video de los errores</p><p>houston, qué bien, aquí al lado. te escribo porque ayudo a un grupo pequeño de chicos hispanos de aquí a perder grasa mientras ganan músculo</p><p>tú ahora mismo estás entrenando? qué te gustaría cambiar</p></div>
+<button type="button" class="cp" data-cp="te escribo porque ayudo a un grupo pequeño de chicos hispanos de aquí a perder grasa mientras ganan músculo
+tú ahora mismo estás entrenando? qué te gustaría cambiar">Copiar</button>
+<p class="soft" style="font-size:14px">Si vive en España: "te escribo porque ayudo a chicos que entrenan y no ven cambios a perder grasa mientras ganan músculo". No le cierras la puerta.</p>
+</div>
+<div class="card">
+<span class="label">3 · Entender su caso (2–3 intercambios)</span>
+<div class="msgs"><p class="them">voy 5 días pero sigo con barriga y los brazos igual</p><p>te entiendo, a mí me pasó. llegué a 190 libras y luego me quedé gordiflaco</p><p>y cómo entrenas ahora, tienes una rutina fija o vas cambiando según el día?</p><p class="them">voy cambiando, lo que veo en tiktok</p><p>vale. y de comida, cómo lo llevas con el trabajo? comes siempre lo mismo o lo que pillas?</p></div>
+<button type="button" class="cp" data-cp="te entiendo, a mí me pasó. llegué a 190 libras y luego me quedé gordiflaco
+y cómo entrenas ahora, tienes una rutina fija o vas cambiando según el día?">Copiar</button>
+<p class="soft" style="font-size:14px">Repregunta: "y cuánto llevas así?", "a qué te dedicas, tienes turnos?". Apunta sus frases literales en el CRM.</p>
+</div>
+<div class="card">
+<span class="label">4 · Proponer la consulta</span>
+<div class="msgs"><p>vale, eso tiene solución. lo que me cuentas es justo lo que me pasaba a mí</p><p>te puedo explicar cómo trabajo. lo hago con pocas personas para dedicarles el tiempo que hace falta</p><p>antes me gustaría ver bien tu caso. hacemos una llamada de 20 minutos, totalmente gratuita. sales sabiendo qué hacer, y si tiene sentido y ves que necesitas guía y no solo información, te hago una propuesta</p></div>
+<button type="button" class="cp" data-cp="vale, eso tiene solución. lo que me cuentas es justo lo que me pasaba a mí
+te puedo explicar cómo trabajo. lo hago con pocas personas para dedicarles el tiempo que hace falta
+antes me gustaría ver bien tu caso. hacemos una llamada de 20 minutos, totalmente gratuita. sales sabiendo qué hacer, y si tiene sentido y ves que necesitas guía y no solo información, te hago una propuesta">Copiar</button>
+</div>
+<div class="card">
+<span class="label">5 · Pasar a WhatsApp</span>
+<div class="msgs"><p>genial. para no perderte entre tantos mensajes de aquí, me pasas tu número y te escribo por whatsapp?</p><p class="them">[número]</p><p>hola [nombre], soy alejandro, el de instagram. te va bien el [día] a las [hora] o mejor el [día] a las [hora]? hora de texas</p></div>
+<button type="button" class="cp" data-cp="genial. para no perderte entre tantos mensajes de aquí, me pasas tu número y te escribo por whatsapp?">Copiar</button>
+<p class="soft" style="font-size:14px">Siempre dos opciones, como mucho a 2–3 días. Di la zona horaria: Austin va 2 horas por delante de Los Ángeles y 1 por detrás de Miami.</p>
+</div>
+<div class="card">
+<span class="label">6 · Antes de la consulta</span>
+<div class="msgs"><p>perfecto, apuntado. el día antes te escribo para recordártelo</p><p>si puedes, mándame antes una foto de frente y otra de lado, y qué rutina estás haciendo. así aprovechamos más la llamada</p></div>
+<button type="button" class="cp" data-cp="perfecto, apuntado. el día antes te escribo para recordártelo
+si puedes, mándame antes una foto de frente y otra de lado, y qué rutina estás haciendo. así aprovechamos más la llamada">Copiar</button>
+<p class="soft" style="font-size:14px">Al CRM: nombre, @, ciudad, a qué se dedica, su objetivo con sus palabras, número y fecha de la consulta.</p>
+</div>
+</div>
+</section>
+
+<section class="sec" aria-labelledby="h-otros">
+<header><span class="label">Otras entradas</span><h2 id="h-otros">Cuando no es un seguidor nuevo.</h2></header>
+<div class="g3">
+<div class="card"><span class="label">Escribió DEFINIR</span><p class="say">hola [nombre], gracias por escribirme. para ver si te puedo ayudar cuéntame tres cosas. desde dónde me escribes, cuánto llevas entrenando y qué te gustaría cambiar</p><button type="button" class="cp" data-cp="hola [nombre], gracias por escribirme. para ver si te puedo ayudar cuéntame tres cosas. desde dónde me escribes, cuánto llevas entrenando y qué te gustaría cambiar">Copiar</button></div>
+<div class="card"><span class="label">Votó en la encuesta</span><p class="say">hola [nombre], vi que votaste [respuesta]. a mí me pasaba igual hasta hace un año. y cómo lo llevas ahora en el gym?</p><button type="button" class="cp" data-cp="hola [nombre], vi que votaste [respuesta]. a mí me pasaba igual hasta hace un año. y cómo lo llevas ahora en el gym?">Copiar</button></div>
+<div class="card"><span class="label">Guardó un reel</span><p class="say">buenas [nombre], gracias por guardar el de [tema]. lo guardaste para probarlo o para pasárselo a alguien?</p><button type="button" class="cp" data-cp="buenas [nombre], gracias por guardar el de [tema]. lo guardaste para probarlo o para pasárselo a alguien?">Copiar</button></div>
+<div class="card"><span class="label">Comentó</span><p class="say">hola [nombre], te contesté en el post pero te escribo por aquí. lo que dijiste de [tema] me pasaba a mí. tú ahora cómo lo tienes?</p><button type="button" class="cp" data-cp="hola [nombre], te contesté en el post pero te escribo por aquí. lo que dijiste de [tema] me pasaba a mí. tú ahora cómo lo tienes?">Copiar</button></div>
+<div class="card"><span class="label">En frío · hispano en EE. UU.</span><p class="say">hola [nombre], vi tu comentario en [cuenta] y vi que también estás por [ciudad]. yo soy español y vivo en austin, entreno a chicos de aquí. tú entrenas ahora mismo?</p><button type="button" class="cp" data-cp="hola [nombre], vi tu comentario en [cuenta] y vi que también estás por [ciudad]. yo soy español y vivo en austin, entreno a chicos de aquí. tú entrenas ahora mismo?">Copiar</button></div>
+<div class="card"><span class="label">Vino por un anuncio "sígueme"</span><p class="say">hola [nombre], gracias por seguirme. te salió el vídeo de [tema], verdad? qué te hizo gracia, te viste reflejado?</p><button type="button" class="cp" data-cp="hola [nombre], gracias por seguirme. te salió el vídeo de [tema], verdad? qué te hizo gracia, te viste reflejado?">Copiar</button></div>
+</div>
+</section>
+
+<section class="sec" aria-labelledby="h-seg">
+<header><span class="label">Si no responde</span><h2 id="h-seg">Días 2, 7 y 14. Y lo dejas tranquilo.</h2></header>
+<div class="g3">
+<div class="card"><span class="label">Día 2</span><p class="say">buenas [nombre], te lo subo por aquí por si se te pasó. sigues con ganas de ponerte en serio con el gym o lo dejamos para más adelante?</p><button type="button" class="cp" data-cp="buenas [nombre], te lo subo por aquí por si se te pasó. sigues con ganas de ponerte en serio con el gym o lo dejamos para más adelante?">Copiar</button></div>
+<div class="card"><span class="label">Día 7</span><p class="say">[nombre], me acordé de ti. yo estuve años yendo al gym sin una rutina fija y me quedé gordiflaco. si quieres, en una llamada gratuita te digo qué haría en tu caso</p><button type="button" class="cp" data-cp="[nombre], me acordé de ti. yo estuve años yendo al gym sin una rutina fija y me quedé gordiflaco. si quieres, en una llamada gratuita te digo qué haría en tu caso">Copiar</button></div>
+<div class="card"><span class="label">Día 14</span><p class="say">buenas [nombre]. como no he sabido de ti, entiendo que ahora no es tu momento, sin problema. cuando quieras ponerte en serio, aquí estoy</p><button type="button" class="cp" data-cp="buenas [nombre]. como no he sabido de ti, entiendo que ahora no es tu momento, sin problema. cuando quieras ponerte en serio, aquí estoy">Copiar</button></div>
+</div>
+</section>
+
+<section class="sec" aria-labelledby="h-wa">
+<header><span class="label">WhatsApp</span><h2 id="h-wa">Tu número de EE. UU. es tu segunda cuenta.</h2></header>
+<div class="g3">
+<div class="card"><span class="label">WhatsApp Business</span><p class="soft">Con tu número de trabajo [confirmar]. Etiquetas: Lead, Consulta agendada, Cliente, Enero. Respuesta automática fuera de horario: "te contesto mañana por la mañana, hora de texas".</p></div>
+<div class="card"><span class="label">Estados</span><p class="soft">1–3 al día reciclando historias. Ahí están tus amigos, conocidos y leads que ya te dieron el número: son los más fáciles de cerrar en enero.</p></div>
+<div class="card"><span class="label">Bots</span><p class="soft">El bot de Grok de Instagram manda la bienvenida y los seguimientos con tus textos exactos y te avisa cuando alguien responde. El de WhatsApp escribe a los leads del formulario de los anuncios. Instrucciones en "Bot de Grok".</p></div>
+</div>
+</section>
+
+<section class="sec" aria-labelledby="h-rutina">
+<header><span class="label">Tu día</span><h2 id="h-rutina">Bloques de 25 + 10 + 25. Entre 3 y 6 al día.</h2><p class="soft">Tu horario real no lo tenemos [confirmar si trabajas en otra cosa]. Lo fijo: 2 rondas de conversaciones y 1 bloque de contenido. Lo demás, como te encaje.</p></header>
+<div class="g3">
+<div class="card"><span class="label">Bloque 1 · Mañana</span><p class="soft">Conversaciones ronda 1 + seguimientos del CRM. Publicar la pieza del día e historias de la mañana.</p></div>
+<div class="card"><span class="label">Bloque 2 · Tarde</span><p class="soft">Contenido: grabar (2 días por semana), editar con Claude Code o montar carruseles.</p></div>
+<div class="card"><span class="label">Bloque 3 · Noche</span><p class="soft">Conversaciones ronda 2 e historias de la noche. Al cerrar, 10 minutos de CRM y el reporte para Alberto.</p></div>
+</div>
+<div class="card chip"><span class="label">Anuncios y enero</span><p class="soft">Los anuncios "sígueme" y el formulario los monta Alberto (textos y preguntas en la parte 5 · Anuncios). La campaña para tu círculo y tus conversaciones antiguas está en la parte 5 · Campaña de enero.</p></div>
+</section>
+</div>
+
+<script>
+(function () {
+  function done(b, ok) { var o = b.textContent; b.textContent = ok ? "Copiado" : "Selecciona y copia"; setTimeout(function () { b.textContent = o; }, 1500); }
+  function sel(node) { var r = document.createRange(); r.selectNodeContents(node); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest(".cp"); if (!b) return;
+    var t = b.getAttribute("data-cp"), node = null;
+    if (!t) { var id = b.getAttribute("data-cp-id"); node = id ? document.getElementById(id) : b.previousElementSibling; t = node ? node.innerText : ""; }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function () { done(b, true); }, function () { if (node) sel(node); done(b, false); });
+    else { if (node) sel(node); done(b, false); }
+  });
+})();
+</script>

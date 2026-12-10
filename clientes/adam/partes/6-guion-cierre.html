@@ -1,0 +1,164 @@
+<title>Adam Guion Consulta</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root {
+  --paper: #f6f4f0;
+  --white: #ffffff;
+  --ink: #141210;
+  --soft: #5d5853;
+  --line: #ddd8d1;
+  --chip: #efe9e1;
+  --accent: #f0c419;
+  --accent-text: #7a5a00;
+  --accent-dark: #f3cf4a;
+  --hl: #fbf0c4;
+  --f-head: "Oswald", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16.5px/1.55 var(--f-body); -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: clamp(30px, 5vw, 56px) 80px; display: grid; gap: 34px; }
+h1, h2, h3 { margin: 0; font-family: var(--f-head); text-transform: uppercase; letter-spacing: .01em; text-wrap: balance; }
+h1 { font-weight: 700; font-size: clamp(34px, 5.4vw, 58px); line-height: 1.02; }
+h2 { font-weight: 700; font-size: clamp(24px, 3.2vw, 34px); line-height: 1.08; }
+h3 { font-weight: 600; font-size: 19px; line-height: 1.2; }
+h1 em, h2 em { font-style: normal; color: var(--ink); background: linear-gradient(transparent 60%, var(--accent) 60%); padding: 0 2px; }
+p { margin: 0; }
+.label { font: 500 11.5px/1.2 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent-text); }
+.soft { color: var(--soft); }
+.head { display: grid; gap: 12px; max-width: 820px; }
+.sec { display: grid; gap: 14px; }
+.sec > header { display: grid; gap: 8px; max-width: 820px; }
+.g2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.g3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.g4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.card { background: var(--white); border-radius: 6px; padding: 18px 20px; display: grid; gap: 10px; align-content: start; min-width: 0; box-shadow: inset 0 0 0 1px var(--line); }
+.card.chip { background: var(--chip); box-shadow: none; }
+.card.dark { background: var(--ink); color: var(--white); box-shadow: none; }
+.card.dark h2, .card.dark h3 { color: var(--white); }
+.card.dark .label { color: var(--accent-dark); }
+.card.dark .soft, .card.dark ul.l, .card.dark ol.l { color: #d2ccc5; }
+.card.dark ul.l b, .card.dark ol.l b { color: var(--white); }
+.card.accent { background: var(--accent); color: var(--ink); box-shadow: none; }
+.card.accent .label { color: #3d2410; }
+.card.accent ul.l, .card.accent ol.l { color: #2a1a08; }
+.card.accent ul.l b, .card.accent ol.l b { color: var(--ink); }
+ul.l, ol.l { margin: 0; padding-left: 18px; display: grid; gap: 6px; color: var(--soft); font-size: 15.5px; }
+ul.l b, ol.l b { color: var(--ink); }
+.say { background: var(--chip); border-left: 3px solid var(--accent); border-radius: 4px; padding: 12px 14px; font-weight: 600; font-size: 15.5px; overflow-wrap: anywhere; }
+.card.dark .say { background: #2a2622; color: var(--white); }
+.card.accent .say { background: rgba(0,0,0,.08); border-left-color: var(--ink); color: var(--ink); }
+.badge { display: inline-block; width: fit-content; font: 500 11px/1.2 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; padding: 6px 9px; border-radius: 3px; background: var(--chip); color: var(--accent-text); }
+.card.dark .badge { background: #2c2824; color: var(--accent-dark); }
+.card.accent .badge { background: rgba(0,0,0,.12); color: var(--ink); }
+.tblwrap { overflow-x: auto; }
+.tbl { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 560px; }
+.tbl th { text-align: left; font: 500 11px/1.2 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--soft); padding: 0 12px 8px 0; }
+.tbl td { padding: 11px 12px 11px 0; border-top: 1px solid var(--line); vertical-align: top; color: var(--soft); font-variant-numeric: tabular-nums; }
+.tbl td:first-child { color: var(--ink); font-weight: 700; white-space: nowrap; }
+.tbl tr.now td { background: var(--hl); }
+.tbl td b { color: var(--ink); }
+.cp { all: unset; cursor: pointer; font: 500 11px/1 var(--f-mono); letter-spacing: .04em; text-transform: uppercase; padding: 8px 10px; border-radius: 4px; background: var(--white); box-shadow: inset 0 0 0 1px var(--line); width: fit-content; }
+.cp:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.card.chip .cp, .say + .cp { background: var(--white); }
+.msgs { display: grid; gap: 6px; }
+.msgs p { background: var(--chip); border-radius: 14px 14px 14px 4px; padding: 9px 12px; font-size: 15px; width: fit-content; max-width: 100%; overflow-wrap: anywhere; }
+.msgs p.them { background: var(--white); box-shadow: inset 0 0 0 1px var(--line); margin-left: auto; border-radius: 14px 14px 4px 14px; color: var(--soft); }
+.nm { display: grid; gap: 16px; background: #fff; border-radius: 18px; padding: clamp(18px, 3vw, 28px); box-shadow: inset 0 0 0 2px var(--ink), inset 0 6px 0 var(--accent); min-width: 0; }
+.nm-lab { font: 600 11.5px/1.2 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent-text); display: block; margin-bottom: 6px; }
+.nm-big { font-size: clamp(19px, 2.4vw, 25px); line-height: 1.3; font-weight: 800; margin: 0; }
+.nm-meth h3 { margin: 0 0 4px; font-size: 18px; line-height: 1.25; }
+.nm-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 8px; }
+.nm-card { background: rgba(0,0,0,.035); border-radius: 12px; padding: 12px 14px; display: grid; gap: 4px; align-content: start; min-width: 0; }
+.nm-card .nm-n { font: 700 12px/1 var(--f-mono); color: var(--accent-text); }
+.nm-card b { font-size: 15.5px; line-height: 1.25; }
+.nm-card span, .nm-card p { font-size: 14px; line-height: 1.45; margin: 0; opacity: .88; }
+.nm-card p em { font-style: normal; font-weight: 700; opacity: 1; }
+.nm-proof { margin: 0; font-size: 15.5px; font-weight: 700; border-left: 4px solid var(--accent); padding: 4px 0 4px 12px; }
+.nm-line { margin: 0; font-size: 14.5px; line-height: 1.45; border-left: 4px solid var(--accent); padding: 2px 0 2px 10px; }
+.calm { background: var(--hl); border-radius: 10px; padding: 14px 16px; font-size: 15px; }
+code, .code { font: 500 13px/1.45 var(--f-mono); background: var(--chip); padding: 2px 6px; border-radius: 4px; overflow-wrap: anywhere; }
+pre.txt { margin: 0; white-space: pre-wrap; font: 500 13px/1.5 var(--f-mono); background: var(--chip); padding: 14px; border-radius: 6px; overflow-wrap: anywhere; }
+@media (max-width: 900px) { .g3, .g4, .nm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .g2, .g3, .g4, .nm-grid { grid-template-columns: 1fr; } }
+@media print { .cp, .noprint { display: none !important; } body { background: #fff; } }
+
+
+.shot { width: 100%; max-width: 420px; border-radius: 14px; box-shadow: inset 0 0 0 1px var(--line); display: block; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips span { background: var(--chip); border-radius: 999px; padding: 6px 10px; font-size: 13.5px; font-weight: 600; }
+.cycle { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.cycle div { background: var(--white); box-shadow: inset 0 0 0 1px var(--line); border-radius: 8px; padding: 8px; display: grid; gap: 3px; font-size: 12.5px; min-width: 0; }
+.cycle div b { font: 700 13px/1.1 var(--f-head); text-transform: uppercase; }
+.cycle div.rest { background: var(--chip); box-shadow: none; }
+.cycle div.hol { background: var(--hl); box-shadow: none; }
+.cycle small { color: var(--soft); overflow-wrap: anywhere; }
+@media (max-width: 760px) { .cycle { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>
+
+<div class="wrap">
+  <header class="head">
+    <span class="label">Adam · @coachadam__ · Parte 6 · Guion de la consulta</span>
+    <h1>La consulta gratuita: <em>escuchas, miras cómo se mueve y, si tiene sentido, propones</em>.</h1>
+    <p class="soft" style="font-size:18px">Basado en el Guion de Cierre Escuela Aglez, adaptado a ti: 30–40 minutos por videollamada o llamada de WhatsApp. Orden fijo: adaptas el tono, nunca el orden. Hablas tú un tercio del tiempo como mucho. La promesa se cumple siempre: sale con lo que tiene que hacer, compre o no.</p>
+  </header>
+<section class="nm" aria-label="Nicho y forma de trabajar"><div><span class="nm-lab">Tu nicho en una frase</span><p class="nm-big">Gente que entrena y quiere entender lo que hace: entrenar según su cuerpo, con la técnica corregida y sabiendo por qué hace cada ejercicio.</p><p class="soft" style="font-size:13px;margin-top:6px">[confirmar perfil exacto: edad, si es más hombre o mujer y nivel]</p></div>
+<div class="nm-meth"><span class="nm-lab">Tu posicionamiento · autoridad biomecánica</span><h3>Entrenar según tu cuerpo: técnica, palancas y errores</h3>
+<div class="nm-grid"><div class="nm-card"><span class="nm-n">Pilar 1</span><b>Rutina según tu cuerpo</b><span>Patrones de movimiento y ejercicios elegidos por tus palancas, tu movilidad y tu material. No copiada.</span></div>
+<div class="nm-card"><span class="nm-n">Pilar 2</span><b>Técnica corregida por vídeo</b><span>Cada semana, ejercicio a ejercicio: qué haces, por qué pasa, qué pierde el músculo y la corrección.</span></div>
+<div class="nm-card"><span class="nm-n">Pilar 3</span><b>Entender el porqué</b><span>Dónde está la tensión, qué recorrido te sirve y cómo progresar sin depender de nadie.</span></div></div></div>
+<p class="nm-proof">Sí, eres un friki de la biomecánica. Ese es el posicionamiento: explicar el porqué de cada ejercicio mejor que nadie.</p></section>
+<section class="sec"><div class="card"><div class="tblwrap"><table class="tbl"><thead><tr><th>Fase</th><th>Objetivo</th><th>Tiempo</th></tr></thead><tbody>
+<tr><td>1 · Conexión y marco</td><td>Que se relaje y entienda cómo va la consulta</td><td>3–5 min</td></tr>
+<tr><td>2 · Descubrimiento</td><td>Cómo entrena, qué ha probado, qué le frena y qué quiere</td><td>15 min</td></tr>
+<tr><td>2.5 · Resumen y lo que tiene que hacer</td><td>Que se sienta entendido y salga con algo útil</td><td>5 min</td></tr>
+<tr><td>3 · Propuesta y precio</td><td>Solo si tiene sentido</td><td>5 min</td></tr>
+<tr><td>4 · Dudas y cierre</td><td>Aclarar, aislar, solucionar y cobrar</td><td>5–10 min</td></tr></tbody></table></div></div></section>
+
+<section class="sec"><header><span class="label">Antes (5 minutos)</span><h2>Llega con su caso mirado</h2></header>
+<div class="card"><ul class="l"><li>Su ficha del CRM: qué grupo muscular se le resiste, qué rutina sigue y una frase literal suya.</li><li><b>El vídeo que te mandó</b>, ya mirado, con 1–2 cosas claras que le vas a decir.</li><li>Tu escalón de precios en la pestaña Clientes del CRM y cómo cobras [confirmar].</li><li>Cámara a la altura de los ojos, buena luz, móvil en silencio. Puntual.</li></ul></div></section>
+
+<section class="sec"><header><span class="label">Fase 1</span><h2>Conexión y marco</h2></header>
+<div class="card"><p class="say">qué tal [nombre], desde dónde me hablas? vienes de entrenar?</p><button type="button" class="cp">Copiar</button><p class="say">te cuento cómo va esto. te voy a hacer unas preguntas sobre cómo entrenas y qué quieres conseguir, y miramos tu vídeo. al final te digo qué haría yo en tu caso, y eso te lo llevas sí o sí. si veo que tiene sentido que trabajemos juntos, te cuento cómo, y si no, te lo digo igual. te parece?</p><button type="button" class="cp">Copiar</button><p class="soft">Espera el sí. No expliques tu método todavía.</p></div></section>
+
+<section class="sec"><header><span class="label">Fase 2 · Descubrimiento</span><h2>Su entreno, con lupa</h2></header>
+<div class="g2">
+  <div class="card"><span class="label">2.1 Dónde está</span><ul class="l"><li>"cuánto llevas entrenando y cómo es una semana normal tuya?"</li><li>"qué rutina sigues? de dónde la sacaste?"</li><li>"qué grupo muscular es el que más se te resiste? desde cuándo?"</li><li>"en [ejercicio] dónde lo notas, en el músculo que toca o en otro sitio?"</li></ul></div>
+  <div class="card"><span class="label">2.2 Qué ha probado</span><ul class="l"><li>"has cambiado de rutina? qué pasó?"</li><li>"has tenido entrenador antes? alguien te ha mirado la técnica?"</li><li>"te has grabado alguna vez entrenando?"</li></ul></div>
+  <div class="card"><span class="label">2.3 Qué le frena</span><ul class="l"><li>"si empezaras hoy con un entrenador, no hace falta que sea yo, qué duda te vendría?"</li><li>"qué te podría hacer dejarlo a mitad?"</li></ul></div>
+  <div class="card"><span class="label">2.4 Qué quiere</span><ul class="l"><li>"qué tendría que pasar en 3 meses para que digas: esto ha merecido la pena?"</li><li>"del 1 al 10, cómo de importante es para ti empezar ya?"</li></ul><p class="soft" style="font-size:14px">Si pregunta cuánto músculo va a ganar: no prometes cifras. Prometes que va a entender lo que hace y que su técnica se revisa cada semana.</p></div>
+</div></section>
+
+<section class="sec"><header><span class="label">Fase 2.5</span><h2>Resumen y lo que tiene que hacer</h2></header>
+<div class="card"><p class="say">a ver si lo he pillado. llevas [tiempo] entrenando con [rutina], lo que más se te resiste es [grupo] y lo notas en [sitio]. has probado [intento] y no ha cambiado. lo que quieres es [deseo]. me dejo algo?</p><button type="button" class="cp">Copiar</button><p>Y cumples la promesa: <b>2–3 cosas concretas desde mañana</b>, sacadas de su vídeo y su rutina.</p><ul class="l"><li><b>Técnica:</b> "en el [ejercicio], [ajuste]. grábate de lado y compara."</li><li><b>Ejercicio:</b> "cambia [ejercicio] por [otro] que encaja mejor con tus palancas, por [motivo]."</li><li><b>Progresión:</b> "apunta peso, repeticiones y cuántas te quedaban en cada serie."</li></ul><p class="say">con esto ya puedes empezar. si quieres, te cuento cómo lo haríamos juntos para que no tengas que adivinar nada</p><button type="button" class="cp">Copiar</button></div></section>
+
+<section class="sec"><header><span class="label">Fase 3</span><h2>Propuesta y precio</h2></header>
+<div class="card"><p class="say">trabajo con gente que entrena y quiere entender lo que hace. son 3 meses. primero veo cómo te mueves, te monto la rutina según tu cuerpo y cada semana me mandas vídeo de tus ejercicios y te los corrijo. vas a saber por qué haces cada cosa. y me tienes por whatsapp</p><button type="button" class="cp">Copiar</button><p class="say">antes me dijiste que te preocupaba [miedo]. justo por eso [solución concreta: la corrección semanal, la rutina según sus palancas]</p><button type="button" class="cp">Copiar</button><p class="say">son [precio del escalón] los 3 meses. si te viene mejor, en dos pagos de [cuota]</p><button type="button" class="cp">Copiar</button><p class="soft">Dilo una vez y calla. Precios en propuesta, confirmar: escalón 0 = 240 € o 2 × 125 €; 6 meses 430 €. Cada venta, sube un escalón en el CRM.</p></div></section>
+
+<section class="sec"><header><span class="label">Fase 4</span><h2>Dudas: aclarar, aislar, solucionar</h2></header>
+<div class="g2">
+  <div class="card"><span class="label">"Ya me hago yo la rutina"</span><p class="say">"si sabes montarla, mejor. lo que suele faltar es que alguien vea cómo ejecutas. hoy en tu vídeo hemos visto [cosa]. eso es lo que miramos cada semana"</p></div>
+  <div class="card"><span class="label">"Prefiero ver tus vídeos de YouTube"</span><p class="say">"para eso los subo. los vídeos explican la regla general; lo que no pueden es ver tus palancas ni tu técnica"</p></div>
+  <div class="card"><span class="label">"Es mucho dinero"</span><p class="say">"lo entiendo. quitando el dinero, te convence cómo lo haríamos? se puede pagar en dos veces. y si ahora no puede ser, te quedas con lo de hoy, sin problema"</p></div>
+  <div class="card"><span class="label">"Me lo pienso"</span><p class="say">"claro. qué es lo que te tienes que pensar exactamente? si es [duda], lo vemos ahora"</p></div>
+</div>
+<div class="card accent"><span class="label">Si dice que sí</span><p>"genial. te paso cómo hacer el pago y en [X días] tienes tu rutina. mientras, mándame vídeo de lado de [ejercicios principales]." Al CRM: Cliente, plan e importe.</p></div>
+<div class="card"><span class="label">Después de la consulta</span><ul class="l"><li><b>Mismo día:</b> resumen por WhatsApp con las 2–3 cosas de la fase 2.5.</li><li><b>Día 2:</b> "qué tal, has podido probar lo del [ejercicio]? si quieres, empezamos el [día]."</li><li><b>Día 5:</b> último mensaje con fecha para decidir. Si no, que siga viendo tus estados.</li></ul></div>
+</section>
+
+</div>
+<script>
+document.querySelectorAll(".cp").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var t = b.previousElementSibling; if (!t) return;
+    var txt = t.innerText.trim(), done = function () { b.textContent = "Copiado"; setTimeout(function () { b.textContent = "Copiar"; }, 1500); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, function () {}); else done();
+  });
+});
+</script>
