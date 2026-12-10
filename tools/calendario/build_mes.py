@@ -33,6 +33,9 @@ cfg-extra.json (todas las claves son opcionales):
   soloTabs ["conversaciones","midia"]   solo esas pestañas (sin Contenido ni Historias), niveles con XP de Mi día y sin items/stories en la db
   nombre · fila (inicio del nombre en datos.json)   para carpetas cuyo nombre no coincide con su fila (p. ej. landing-*)
   clase {paraQuien, cierre, cta, nota}  (con enCompleto)
+  desde "AAAA-MM-DD"   el mes empieza ese día en vez del 7 (cliente que entra a mitad de mes)
+  fechaEnCabecera true  cada pieza va al día de su cabecera ("### 01 · Vie 11 · Semana 2 · …"), YouTube incluido
+  grabacion {fechas: ["AAAA-MM-DD", …], titulo}   días de grabación exactos y nombre de la tarjeta (p. ej. sesiones de un ciclo que no va por días de la semana)
 """
 import copy, glob, html as H, json, os, re, sys, unicodedata
 from datetime import date, timedelta
@@ -400,10 +403,14 @@ def solo_patch(out):
 
 # ------------------------------------------------------------------ principal
 def main(folder):
+    global FIRST, DAYS
     folder = folder.rstrip("/")
     cid = os.path.basename(folder)
     extra_path = os.path.join(folder, "calendario", "cfg-extra.json")
     X = json.load(open(extra_path, encoding="utf-8")) if os.path.exists(extra_path) else {}
+    if X.get("desde"):  # flag: el mes empieza más tarde (sin él, FIRST sigue en el 7)
+        FIRST = date.fromisoformat(X["desde"])
+        DAYS = [FIRST + timedelta(n) for n in range((LAST - FIRST).days + 1)]
     solo = X.get("soloTabs")  # flag: solo Conversaciones / Mi día (no se leen ni se cargan piezas)
     md_path = os.path.join(folder, "contenido-diciembre.md")
     if not os.path.exists(md_path):
@@ -478,6 +485,15 @@ def main(folder):
         cap[date.fromisoformat(k)] = v
     pins = dict(DEFAULT_PINS)
     pins.update(X.get("pines", {}))
+    head_date = {}
+    if X.get("fechaEnCabecera"):  # flag: el día de la cabecera manda
+        pins = {}
+        for p in pieces:
+            dm = re.search(r"\b(\d{1,2})\b", p["dayHint"] or "")
+            if dm:
+                dt = date(FIRST.year, 12, int(dm.group(1)))
+                head_date[p["num"]] = dt
+                pins["^" + re.escape(p["title"]) + "$"] = ds(dt)
     feed = [p for p in pieces if p["type"] != "youtube"]
     ytp = [p for p in pieces if p["type"] == "youtube"]
     placed, warns = distribute(feed, cap, pins, lambda x: x["type"])
@@ -529,7 +545,7 @@ def main(folder):
         return cand[0] if cand else days[min(1, len(days) - 1)]
     if ytp:
         for k, p in enumerate(ytp):
-            d = yt_date(min(k, 3))
+            d = head_date.get(p["num"]) or yt_date(min(k, 3))
             script, hooks = compose_script(p, "YouTube", en)
             cta = unq(p["fields"].get("cta", "").split("\n")[0])
             sub = str(p["num"]).zfill(num_w)
@@ -636,6 +652,8 @@ def main(folder):
     # Grabación por lotes
     HOLS = ("2026-12-24", "2026-12-25", "2026-12-31")
     base = sorted(d for d in DAYS if d.weekday() in grab_cfg["dias"])
+    if grab_cfg.get("fechas"):  # flag: días exactos
+        base = sorted(date.fromisoformat(x) for x in grab_cfg["fechas"])
     gdays = []
     for d in base:  # un día de grabación que cae en festivo pasa al día anterior, salvo que ya se grabe la víspera
         if ds(d) in HOLS:
@@ -664,7 +682,7 @@ def main(folder):
                                          (("+ The Loom-style class (separate block)." if E else "+ La clase tipo Loom (bloque aparte).") if clase_here else ""),
                                          *(["Carousels aren't filmed: build them in Canva from their script.", "Log in the Volume log how long recording and editing took."] if E else
                                            ["Los carruseles no se graban: se montan en Canva con su guion.", "Apunta en el Registro de volumen cuánto tardas en grabar y en editar."])]))
-        add(f"{ds(g)}-grabacion", {"date": ds(g), "type": "grabacion", "angle": "", "title": (f"Grabación por lotes · {rng} dic" if not en else f"Batch recording · Dec {rng}"),
+        add(f"{ds(g)}-grabacion", {"date": ds(g), "type": "grabacion", "angle": "", "title": (f"{grab_cfg.get('titulo', 'Grabación por lotes')} · {rng} dic" if not en else f"Batch recording · Dec {rng}"),
                                   "notes": notes, "status": "idea"})
 
     # Historias
@@ -759,7 +777,8 @@ def main(folder):
         Lg = ("Grabación", "Secuencia", "Días señalados") if not en else ("Recording", "Sequence", "Holidays")
         note = " · ".join(filter(None, [mix, (f"{Lg[0]}: " + ", ".join(gd)) if gd else "", (f"{Lg[1]} {palabra}: " + ", ".join(sq)) if sq else "", (f"{Lg[2]}: " + ", ".join(hl)) if hl else ""]))
         focus = (wk_heads.get(i + 2) or "").strip('"“” ')
-        WEEKS.append({"start": ds(s), "name": (f"Semana {i + 2} · {s.day}–{e.day} dic" if not en else f"Week {i + 2} · Dec {s.day}–{e.day}"), "focus": focus, "note": note, "lead": i == 0})
+        s0 = max(s, FIRST) if X.get("desde") else s  # flag: la primera semana se nombra desde el día de arranque
+        WEEKS.append({"start": ds(s), "name": (f"Semana {i + 2} · {s0.day}–{e.day} dic" if not en else f"Week {i + 2} · Dec {s0.day}–{e.day}"), "focus": focus, "note": note, "lead": i == 0})
 
     # Niveles: el máximo realista del mes reparte 8 escalones
     feed_xp = sum(TYPES[v["type"]]["xp"] for v in items.values() if not v.get("optional"))
