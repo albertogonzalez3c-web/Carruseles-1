@@ -3,7 +3,7 @@
 Lo que pidió Alberto: "Piezas de contenido explicativas con gráfica y a su nicho" sobre testosterona, leptina, cortisol e insulina, y para la semana que viene 10 piezas más con sus ángulos ganadores.
 
 **Cómo usar este archivo**
-- **Parte A (4 piezas con gráfica).** Cada una vale para dos formatos: **green screen** (tú delante de la gráfica, leyendo el guion) y **carrusel** (texto diapositiva a diapositiva; la gráfica va en una de ellas). Las gráficas están en `graficas/` (1080x1350, tus colores). El PDF no las lleva dentro: abre los PNG desde la carpeta.
+- **Parte A (4 piezas con gráfica).** Cada una vale para dos formatos: **green screen** (tú delante de la gráfica, leyendo el guion) y **carrusel** (texto diapositiva a diapositiva; la gráfica va en una de ellas). Las gráficas están en `graficas/` (1080x1350, tus colores). En el PDF van dentro de cada pieza; los PNG para subir están en la carpeta.
 - **Parte B (10 piezas, 21–27 dic).** Se suman a las de la semana 4 de `contenido-diciembre.md`. Si no llegas a todo, graba primero las de voz en off, green screen y carrusel (las más rápidas) y deja las de semana 4 que necesitan datos que aún no tienes (por ejemplo, la 30, "Reviso el día de un seguidor").
 - **24 y 25 de diciembre: no se vende.** Solo "sígueme" o una pregunta. PLAN vuelve el 26.
 - Cada pieza trae 3 ganchos para reels de prueba. El que gane, al perfil.
