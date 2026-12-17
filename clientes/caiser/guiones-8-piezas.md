@@ -1,11 +1,11 @@
-# Caiser (@iamcaiser) · 8 guiones: verte más ancho
+# Caiser (@iamcaiser) · 8 guiones: un físico más masculino
 
-Las 8 giran sobre tu promesa: **ganar músculo y verte más ancho, entrenando bien y comiendo variado**. Tu físico es la prueba; el tono, tranquilo y cercano, de chaval que ha pasado por lo mismo. Palabra clave: **BASE**.
+Las 8 giran sobre tu promesa: **ganar músculo y verte más masculino, entrenando bien y comiendo variado**. Tu historia lo dice todo: con 20 años parecías un crío de 16; hoy te ves como un hombre. Tu físico es la prueba; el tono, tranquilo y cercano, de chaval que ha pasado por lo mismo. Palabra clave: **BASE**.
 
 | Nº | Formato | Título | Para qué |
 |---|---|---|---|
-| 1 | Físico con mensaje | No es el pecho lo que te hace ver ancho | Tu promesa, con tu cuerpo |
-| 2 | Carrusel conexión y valor | Me acomplejaba mi cintura. Esto es lo que sí puedes cambiar | Inseguridad real del chico delgado |
+| 1 | Físico con mensaje | De parecer un crío de 16 a verme como un hombre | Tu promesa, con tu cuerpo |
+| 2 | Carrusel conexión y valor | Lo que hace que un físico se vea masculino (y no es el pecho) | Tu promesa, explicada |
 | 3 | Corrección de técnica | Elevaciones laterales: el error que veo en todo el gym | Técnica · hombros |
 | 4 | Voz en off | Me comparaba con mis primos | Conexión |
 | 5 | Lo que como en un día | Si estás delgado y no te entra la comida, haz esto | El problema número uno del delgado |
@@ -13,58 +13,58 @@ Las 8 giran sobre tu promesa: **ganar músculo y verte más ancho, entrenando bi
 | 7 | Físico con mensaje | Si estás muy delgado, esto es lo primero que haría | Venta suave · apta anuncio |
 | 8 | Tendencia | POV: llevas un año contando los meses en el gym | Alcance |
 
-**Graba primero la 1, la 2 y la 7.** Son las que mejor explican lo que ofreces. La 8 traerá vistas pero pocas conversaciones: no la promociones.
+**Graba primero la 1, la 2 y la 7.** La 1 es tu pieza para fijar: tu historia de "crío de 16" a hombre resume todo lo que vendes. Son las que mejor explican lo que ofreces. La 8 traerá vistas pero pocas conversaciones: no la promociones.
 
 **[confirmar] antes de grabar:** en la 5, que los trucos para comer más los usas o los has usado tú. En la 6, tu reparto real de la semana. Nada de tu historia personal sensible entra en estas piezas.
 
 ---
 
-### 01 · FÍSICO CON MENSAJE — "No es el pecho lo que te hace ver ancho"
-**Ángulo:** Tu promesa, "verte más ancho", explicada con tu propio cuerpo.
-**Mensaje central:** La anchura la dan los hombros y la espalda, no el pecho.
+### 01 · FÍSICO CON MENSAJE — "De parecer un crío de 16 a verme como un hombre"
+**Ángulo:** Tu promesa con tu propia historia. Con 20 años y 60 kilos te echaban 16; hoy tu físico es el de un hombre. Eso es lo que quiere el chico delgado: no ser "el niño" del grupo.
+**Mensaje central:** Un físico masculino no va de pesar más. Va de tener músculo donde toca.
 **Ganchos:**
-1. "Si quieres verte más ancho, deja de obsesionarte con el pecho."
-2. "Yo entrenaba pecho tres veces por semana y me veía igual de estrecho."
-3. "Lo que de verdad te hace ver ancho no es lo que crees."
+1. "Con 20 años me echaban 16. Hoy nadie me pregunta la edad."
+2. "Si estás delgado y te ves como un crío, esto es para ti."
+3. "No quería estar grande. Quería verme como un hombre."
 **Guion:**
-1. (Sin camiseta, de frente y de espaldas, posing tranquilo. Texto encima, una línea por plano.)
-2. Durante años entrené pecho casi todos los días porque quería verme grande.
-3. Y seguía viéndome estrecho.
-4. Lo que te hace ver ancho de frente es la parte de fuera del hombro.
-5. Y de espaldas, el dorsal: la espalda que se abre.
-6. Cuando empecé a darles prioridad, mi cuerpo cambió de forma.
-7. El pecho sigue importando. Pero si quieres anchura, empieza por aquí.
-**Cierre / CTA:** "Si quieres verte más ancho, escríbeme BASE y te digo por dónde empezaría."
-**Pie de post:** El pecho no te hace ancho. Los hombros (la parte de fuera) y la espalda, sí. Yo tardé años en entenderlo. Escríbeme BASE.
+1. (Primero una foto tuya de los 60 kilos. Luego tú hoy, posing tranquilo, de frente y de espaldas. Texto encima, una línea por plano.)
+2. Con 20 años pesaba 60 kilos y me echaban 16.
+3. Era "el niño" del grupo. Y no me gustaba cómo me veía ni cómo me veían.
+4. No quería estar enorme. Quería verme como un hombre.
+5. Lo que me lo dio no fue comer a lo loco ni subir de peso sin más. Fue ganar músculo donde toca: hombros, espalda, brazos y piernas.
+6. Y la seguridad vino con el físico. Cómo me miro, cómo camino, cómo me presento.
+7. Si estás donde yo estaba, se puede. Pero hay que hacerlo bien.
+**Cierre / CTA:** "Si quieres dejar de verte como un crío, escríbeme BASE y te digo por dónde empezaría."
+**Pie de post:** Con 20 años y 60 kilos me echaban 16. No quería estar enorme, quería verme como un hombre. Músculo donde toca y entrenar bien. Y la seguridad viene con él. Escríbeme BASE.
 
 ---
 
-### 02 · CARRUSEL CONEXIÓN Y VALOR — "Me acomplejaba mi cintura. Esto es lo que sí puedes cambiar"
-**Ángulo:** Tu inseguridad de los primeros años y la de casi todos los chicos delgados.
-**Mensaje central:** Tu estructura ósea no cambia. Tu proporción, sí.
+### 02 · CARRUSEL CONEXIÓN Y VALOR — "Lo que hace que un físico se vea masculino (y no es el pecho)"
+**Ángulo:** Tu promesa explicada para que se entienda en 8 diapositivas. Incluye tu inseguridad con la cintura, que es la de muchísimos chicos delgados.
+**Mensaje central:** Lo masculino de un físico es la proporción: hombros y espalda, brazos, piernas y la grasa en su sitio.
 **Ganchos (portada):**
-1. "Pensaba que no tenía genética para un físico estético."
-2. "Me acomplejaba tener la cintura ancha. Hasta que entendí esto."
-3. "No puedes cambiar tus huesos. Pero sí esto."
+1. "Lo que hace que un físico se vea masculino. Y no es el pecho."
+2. "Pensaba que para verme más hombre tenía que entrenar pecho todos los días."
+3. "Por qué hay chicos fuertes que siguen pareciendo críos."
 **Diapositivas:**
-1. Portada: "Me acomplejaba mi cintura. Esto es lo que sí puedes cambiar." (Foto tuya de ahora, de frente.)
-2. "Cuando empecé, me comparaba con todos. Veía chicos con la cintura más fina y pensaba que yo no tenía genética."
-3. "La verdad: la anchura de tus caderas y tu cintura ósea no la vas a cambiar."
-4. "Lo que sí cambias es la proporción: hombros y espalda más anchos hacen que la cintura se vea más fina."
-5. "Y la grasa: con menos grasa en la cintura, la forma en V se nota más."
-6. "Lo que hice yo: prioridad a hombros y espalda, y no pasarme de grasa en volumen."
+1. Portada: "Lo que hace que un físico se vea masculino (y no es el pecho)." (Foto tuya de ahora, de frente.)
+2. "Yo entrenaba pecho casi todos los días porque quería verme más hombre. Seguía pareciendo un crío."
+3. "1 · Hombros. La parte de fuera del hombro es lo que más cambia tu silueta de frente."
+4. "2 · Espalda. Un dorsal que se abre te da la forma en V."
+5. "3 · Brazos y piernas. Un físico de pecho y brazos con piernas de palillo no se ve masculino: se ve a medias."
+6. "4 · La grasa en su sitio. Me acomplejaba mi cintura. Tus huesos no cambian, pero con hombros, espalda y menos grasa en la cintura, la proporción sí."
 7. Antes y después tuyo (60 kg y hoy).
-8. "Si te pasa lo mismo, escríbeme BASE y te digo cómo lo trabajaría contigo."
-**Pie de post:** No puedes cambiar tus huesos. Puedes cambiar tu proporción: más hombro, más espalda y menos grasa en la cintura. A mí me cambió la forma entera. Escríbeme BASE.
+8. "Si quieres trabajar tu físico así, escríbeme BASE y te digo cómo empezaría contigo."
+**Pie de post:** Un físico masculino no va de pecho. Va de hombros, espalda, brazos, piernas y la grasa en su sitio. Yo tardé años en entenderlo. Escríbeme BASE.
 
 ---
 
 ### 03 · CORRECCIÓN DE TÉCNICA — "Elevaciones laterales: el error que veo en todo el gym"
-**Ángulo:** Tu formato de técnica aplicado al ejercicio que más anchura da.
+**Ángulo:** Tu formato de técnica aplicado al ejercicio que más forma masculina le da al cuerpo: el hombro.
 **Mensaje central:** Menos peso, recorrido controlado y tronco quieto. Así crece el hombro.
 **Ganchos:**
 1. "Si haces elevaciones laterales así, tus hombros no van a crecer."
-2. "El 90 % del gym hace mal este ejercicio. Y es el que más anchura da."
+2. "El 90 % del gym hace mal este ejercicio. Y es el que más masculino te hace ver."
 3. "Bajé el peso a la mitad en este ejercicio y mis hombros crecieron."
 **Guion:**
 1. (Primero tú haciéndolo mal, con texto "ASÍ NO". Luego bien, con texto "ASÍ SÍ".)
@@ -74,7 +74,7 @@ Las 8 giran sobre tu promesa: **ganar músculo y verte más ancho, entrenando bi
 5. Piensa en llevar los brazos hacia fuera, no hacia arriba.
 6. Yo bajé el peso a la mitad cuando lo empecé a hacer bien. Y fue cuando mis hombros empezaron a crecer.
 **Cierre / CTA:** "Si quieres que revise tu técnica, escríbeme BASE."
-**Pie de post:** Elevaciones laterales: menos peso, tronco quieto, brazos hacia fuera y bajada lenta. Es el ejercicio que más anchura te da si lo haces bien. Escríbeme BASE.
+**Pie de post:** Elevaciones laterales: menos peso, tronco quieto, brazos hacia fuera y bajada lenta. Es el ejercicio que más masculinidad le da a tu físico si lo haces bien. Escríbeme BASE.
 
 ---
 
@@ -141,7 +141,7 @@ Las 8 giran sobre tu promesa: **ganar músculo y verte más ancho, entrenando bi
 ---
 
 ### 07 · FÍSICO CON MENSAJE — "Si estás muy delgado, esto es lo primero que haría" (apta anuncio)
-**Ángulo:** Venta suave. El chico de 60 kilos que quiere empezar bien.
+**Ángulo:** Venta suave. El chico de 60 kilos que quiere empezar bien y dejar de verse como un crío.
 **Mensaje central:** Tres pasos para empezar sin perder años como los perdí yo.
 **Ganchos:**
 1. "Si pesas 60 kilos y quieres ganar músculo, empieza por aquí."
@@ -153,7 +153,7 @@ Las 8 giran sobre tu promesa: **ganar músculo y verte más ancho, entrenando bi
 3. Uno: come suficiente y variado. Sin comida suficiente no hay músculo, por mucho que entrenes.
 4. Dos: una rutina que progrese, con las piernas incluidas. No la que te dan en un papel y nunca cambia.
 5. Tres: paciencia. Cuenta en años, no en meses.
-6. Yo pasé de 60 kilos a esto haciéndolo mal muchos años. Haciéndolo bien, se llega antes.
+6. Yo pasé de 60 kilos y cara de crío a esto, haciéndolo mal muchos años. Haciéndolo bien, se llega antes.
 **Cierre / CTA:** "Escríbeme BASE y te digo cómo empezaría contigo."
 **Pie de post:** Si estás muy delgado: come suficiente y variado, una rutina que progrese (piernas incluidas) y paciencia. Yo tardé años por hacerlo mal. Escríbeme BASE y te digo cómo empezaría contigo.
 
