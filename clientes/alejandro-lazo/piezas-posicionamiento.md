@@ -21,19 +21,21 @@ Las 3 piezas del 1 % de Millán, traducidas a ti:
 | Nº | Formato | Título | Pieza del posicionamiento |
 |---|---|---|---|
 | 1 | Yapping | Si eres hispano, vives en EE. UU. y te has dejado, este perfil es para ti | Las tres: quién, problema, método |
-| 2 | Carrusel valor | ¿Volumen, definición o recomposición? Haz este test | Mecanismo · la decisión |
+| 2 | Green screen | ¿Volumen, definición o recomposición? Respóndeme a 3 preguntas | Mecanismo · la decisión |
 | 3 | Green screen | Bajé la proteína, subí los carbohidratos y estando en déficit rendí mejor que nunca | Mecanismo · comer para rendir |
-| 4 | Carrusel caso | John: 9 kilos menos en 3 meses sin dejar de subir cargas | Prueba · caso |
-| 5 | Voz en off (b-roll Austin) | El coach que vive donde vives tú | Autoridad · por qué tú |
-| 6 | Tendencia (pantalla dividida) | Lo que hace el chico que se ha dejado vs lo que hago yo | Mecanismo · por contraste |
+| 4 | Green screen | John: 9 kilos menos en 3 meses sin dejar de subir cargas | Prueba · caso |
+| 5 | Yapping | El coach que vive donde vives tú | Autoridad · por qué tú |
+| 6 | Green screen | Lo que hacía yo con 21 años vs lo que hago ahora | Mecanismo · por contraste |
 | 7 | Yapping | Por qué no trabajo con todo el mundo | Autoridad · filtro premium |
-| 8 | Carrusel valor | Recomposición Con Cabeza: mi método en 3 fases | Método · la pieza para fijar |
+| 8 | Yapping | Recomposición Con Cabeza: mi método en 3 fases | Método · la pieza para fijar |
+
+Solo dos formatos: **yapping** (a cámara, una toma, edición mínima) y **green screen** (tú delante de una foto). Se pueden grabar las 8 en una tarde.
 
 **[confirmar] antes de grabar:**
 - El nombre "Recomposición Con Cabeza" o "Método Con Cabeza".
 - Permiso por escrito de John para su foto (pieza 4). Sin permiso, la pieza 4 se hace con tu propio cambio.
-- Si haces la compra en H-E-B, Costco u otro súper (pieza 5): pon el tuyo.
-- Si de verdad usas libreta o app para apuntar series (piezas 6 y 8): enseña la tuya.
+- En qué súper compras (pieza 5).
+- Fotos tuyas de la época de 87 kg o de gordiflaco (pieza 6).
 
 ---
 
@@ -59,23 +61,26 @@ Las 3 piezas del 1 % de Millán, traducidas a ti:
 
 ---
 
-### 02 · CARRUSEL VALOR — "¿Volumen, definición o recomposición? Haz este test"
-**Ángulo:** La pregunta que tu cliente se hace todos los meses y responde mal. Aquí se decide con 3 preguntas. Es la pieza de mecanismo que más conversaciones debería traer.
+### 02 · GREEN SCREEN — "¿Volumen, definición o recomposición? Respóndeme a 3 preguntas"
+**Ángulo:** La pregunta que tu cliente se hace todos los meses y responde mal. Es la pieza de mecanismo que más conversaciones debería traer.
+**Fondo:** tu antes y después de la destacada "Cambios". Encima, cada pregunta como texto según la dices.
 **Mensaje central:** No todo es volumen o definición. Si tienes grasa de más y poco músculo, te toca recomposición.
-**Ganchos (portada):**
+**Ganchos:**
 1. "¿Volumen o definición? Si no lo tienes claro, te toca la tercera opción."
-2. "Llevas años alternando volumen y definición. Haz este test antes del próximo."
-3. "El test que me habría ahorrado 3 años de gym."
-**Diapositivas:**
-1. Portada: "¿Volumen, definición o recomposición? Haz este test." (Foto tuya de ahora.)
-2. "Casi todos los chicos que me escriben están en el mismo bucle: volumen → se ven pasados → definen a pan y agua → se ven blandos → volumen otra vez."
-3. "Pregunta 1: ¿Te ves los abdominales aunque sea con buena luz? Si la respuesta es no, volumen todavía no."
-4. "Pregunta 2: ¿Tus brazos y tu pecho están como quieres? Si la respuesta es no, una definición dura tampoco: perderías lo poco que tienes."
-5. "Pregunta 3: ¿Llevas más de 6 meses entrenando y apuntas lo que levantas? Si sí, puedes perder grasa y ganar músculo a la vez."
-6. "Dos 'no' y un 'sí': te toca recomposición. Déficit suave, carbohidratos alrededor del entreno y una rutina fija que progresa."
-7. "Yo lo hice así. Mismo peso en la báscula a los 6 meses. Más músculo, menos grasa." (Tu antes/después de la destacada "Cambios".)
-8. "¿No sabes cuál es tu caso? Escríbeme DEFINIR y te lo digo yo."
-**Pie de post:** Volumen, definición o recomposición. Si no te ves los abdominales y tampoco estás contento con tus brazos, ni lo uno ni lo otro: recomposición. Guárdalo para cuando te entren las dudas. ¿No sabes cuál te toca? Escríbeme DEFINIR.
+2. "Llevas años alternando volumen y definición. Respóndeme a esto antes del próximo."
+3. "Las 3 preguntas que me habrían ahorrado 3 años de gym."
+**Guion:**
+1. (Green screen con tu antes y después de fondo.)
+2. Casi todos los chicos que me escriben están en el mismo bucle: volumen, se ven pasados, definen a pan y agua, se ven blandos, y otra vez volumen.
+3. Antes de empezar el próximo, respóndeme a tres preguntas.
+4. Una: ¿te ves los abdominales, aunque sea con buena luz? Si no, volumen todavía no. Solo vas a sumar grasa.
+5. Dos: ¿tus brazos y tu pecho están como quieres? Si no, una definición dura tampoco. Perderías lo poco que tienes.
+6. Tres: ¿llevas más de seis meses entrenando y apuntas lo que levantas? Si sí, puedes perder grasa y ganar músculo a la vez.
+7. Dos noes y un sí: te toca recomposición. Déficit suave, carbohidratos alrededor del entreno y una rutina fija que progresa.
+8. Es lo que hice yo. A los seis meses, mismo peso en la báscula. Más músculo y menos grasa.
+**Cierre / CTA:** "Si no sabes cuál es tu caso, escríbeme DEFINIR y te lo digo yo."
+**Texto en pantalla:** "1. ¿Abdominales? · 2. ¿Brazos y pecho? · 3. ¿Apuntas lo que levantas?"
+**Pie de post:** Volumen, definición o recomposición. Si no te ves los abdominales y tampoco estás contento con tus brazos, ni lo uno ni lo otro: recomposición. ¿No sabes cuál te toca? Escríbeme DEFINIR.
 
 ---
 
@@ -101,66 +106,71 @@ Las 3 piezas del 1 % de Millán, traducidas a ti:
 
 ---
 
-### 04 · CARRUSEL CASO — "John: 9 kilos menos en 3 meses sin dejar de subir cargas"
-**Ángulo:** Prueba con un cliente de aquí (EE. UU., libras). Es el pilar 2 de Millán: protocolo + caso. **Solo con permiso por escrito de John [confirmar]**. Sin permiso, se hace igual con tu propio cambio.
+### 04 · GREEN SCREEN — "John: 9 kilos menos en 3 meses sin dejar de subir cargas"
+**Ángulo:** Prueba con un cliente de aquí (EE. UU., libras). Es el pilar 2 de Millán: protocolo + caso. **Solo con permiso por escrito de John [confirmar]**. Sin permiso, se graba igual con tu propio cambio de fondo.
+**Fondo:** el antes y después de John, tal cual la destacada "Cambios".
 **Mensaje central:** Recomposición en la vida real: bajar grasa mientras las cargas suben.
-**Ganchos (portada):**
-1. "John: −15 lbs (9 kg) en 3 meses. Y sus cargas no bajaron."
+**Ganchos:**
+1. "John bajó 15 libras en 3 meses. Y sus cargas no bajaron."
 2. "Lo que hizo John en 3 meses que no había hecho en años de gym."
-3. "No le quité comida a John. Le di una rutina que no cambiaba."
-**Diapositivas:**
-1. Portada: antes y después de John. "−15 lbs (9 kg) en 3 meses." (Tal cual la destacada "Cambios".)
-2. "Cuando empezó: [confirmar con John: cuánto llevaba entrenando, cómo entrenaba, qué comía]."
-3. "Lo primero que cambiamos: una rutina fija. Mismos ejercicios cada semana, apuntando peso y repeticiones."
-4. "Lo segundo: comer un poco menos de lo que gastaba, con los carbohidratos alrededor del entreno."
-5. "Lo tercero: el check de cada semana. Media de peso, fotos con la misma luz, cintura y cargas."
-6. "Resultado: 9 kilos menos en 3 meses, priorizando la progresión en el gym." [confirmar si subió cargas y cuánto]
-7. "No hizo nada raro. Hizo lo mismo cada semana, un poco mejor."
-8. "¿Quieres el mismo plan adaptado a tu horario? Escríbeme DEFINIR."
+3. "No le quité la comida a John. Le di una rutina que no cambiaba."
+**Guion:**
+1. (Green screen con el antes y después de John.)
+2. Este es John. 15 libras menos, unos 9 kilos, en tres meses.
+3. Cuando empezó: [confirmar con John: cuánto llevaba entrenando, cómo entrenaba y qué comía].
+4. Lo primero que cambiamos fue la rutina: la misma cada semana, apuntando peso y repeticiones para superarlas.
+5. Lo segundo, la comida: un poco menos de lo que gastaba, con los carbohidratos alrededor del entreno para rendir.
+6. Lo tercero, el check de cada semana: media de peso, fotos con la misma luz, cintura y cargas.
+7. Bajó grasa priorizando la progresión en el gym. [confirmar si subió cargas y cuánto]
+8. No hizo nada raro. Hizo lo mismo cada semana, un poco mejor.
+**Cierre / CTA:** "Si quieres el mismo plan adaptado a tu horario, escríbeme DEFINIR."
+**Texto en pantalla:** "−15 lbs (9 kg) · 3 meses · cargas arriba"
 **Pie de post:** John bajó 15 libras en 3 meses sin dejar de progresar en el gym. Rutina fija, comer un poco menos con los carbohidratos donde tocan y un check cada semana. Nada raro, todo con cabeza. Escríbeme DEFINIR.
 
 ---
 
-### 05 · VOZ EN OFF (b-roll de tu día en Austin) — "El coach que vive donde vives tú"
+### 05 · YAPPING — "El coach que vive donde vives tú"
 **Ángulo:** Tu diferencia frente a los coaches de España: vives aquí, comes aquí, trabajas aquí. Es marca personal y es posicionamiento a la vez.
+**Dónde grabar:** a cámara, mejor fuera (tu calle en Austin, el parking del gym). Que se vea que estás aquí.
 **Mensaje central:** Un plan hecho desde España no sabe cómo es tu vida aquí. Yo sí, porque es la mía.
-**Imágenes:** tu mañana, el gym en Austin, la compra [confirmar súper], una ración enorme de restaurante, tu cocina, tú apuntando series.
 **Ganchos:**
 1. "Un coach de España no sabe lo que es una ración en un restaurante de Texas."
 2. "Tu plan dice 200 gramos de arroz. Tu báscula marca libras."
 3. "Me vine a Austin con 18 años. Esto es lo que aprendí de entrenar aquí."
-**Guion (voz en off):**
-1. Me vine de España con 18 años. Llevo cinco viviendo en Estados Unidos.
-2. Y hay cosas que un plan hecho en España no tiene en cuenta.
-3. Las raciones de aquí, que con un plato te comes la mitad de las calorías del día.
-4. Los horarios: entras a trabajar a las 8 y sales a las 5, comes delante del ordenador y cenas a las 6.
-5. Las libras, las tazas, el súper de aquí y lo que de verdad encuentras en él.
-6. Y lo que no se ve: que empezaste de cero lejos de tu familia y lo primero que dejaste de cuidar fuiste tú.
-7. Yo vivo exactamente eso. Entreno aquí, como aquí y trabajo con chicos que viven aquí.
-8. Por eso mis planes no son una plantilla. Están hechos para tu vida en este país.
+**Guion:**
+1. (A cámara, en la calle o en el parking del gym. Una toma. Subtítulos.)
+2. Me vine de España con 18 años. Llevo cinco viviendo en Estados Unidos.
+3. Y hay cosas que un plan hecho en España no tiene en cuenta.
+4. Las raciones de aquí, que con un plato te comes la mitad de las calorías del día.
+5. Los horarios: entras a trabajar a las 8, sales a las 5, comes delante del ordenador y cenas a las 6.
+6. Las libras, las tazas y lo que de verdad encuentras en el súper de aquí [confirmar el tuyo].
+7. Y lo que no se ve: que empezaste de cero lejos de tu familia y lo primero que dejaste de cuidar fuiste tú.
+8. Yo vivo exactamente eso. Entreno aquí, como aquí y trabajo con chicos que viven aquí. Por eso mis planes no son una plantilla.
 **Cierre / CTA:** "Si vives en Estados Unidos y quieres un plan que encaje con tu vida de aquí, escríbeme DEFINIR."
 **Texto en pantalla:** "Español en Austin · coach de hispanos en EE. UU."
 **Pie de post:** Vivo en Austin desde hace cinco años. Conozco las raciones, los horarios y el súper de aquí porque son los míos. Por eso mis planes no son una plantilla de España. Escríbeme DEFINIR.
 
 ---
 
-### 06 · TENDENCIA (pantalla dividida) — "Lo que hace el chico que se ha dejado vs lo que hago yo"
-**Ángulo:** Tu método explicado por contraste. Rápido, visual y sin hablar a cámara. Izquierda, "él"; derecha, "yo". Música de tendencia.
+### 06 · GREEN SCREEN — "Lo que hacía yo con 21 años vs lo que hago ahora"
+**Ángulo:** Tu método explicado por contraste, contigo de prueba. Fondo: una foto tuya de la época de 87 kg (o de gordiflaco) a un lado y una de ahora al otro.
 **Mensaje central:** La diferencia no es el esfuerzo. Es cómo se decide cada cosa.
 **Ganchos:**
-1. "El chico que se ha dejado vs lo que hago yo."
-2. "Mismo gym, mismas horas. Distinto resultado. Esta es la diferencia."
-3. "Yo hacía lo de la izquierda. Ahora hago lo de la derecha."
-**Plano a plano (texto en pantalla sobre cada mitad):**
-1. "Llega al gym: 'a ver qué hago hoy'" · "Llego con la rutina de la semana pasada para superarla."
-2. "Cambia de rutina por un vídeo" · "La cambio cuando lo dicen mis números."
-3. "Drop set en todo para sentir bombeo" · "Apunto peso y repeticiones de cada serie."
-4. "Come lo mismo todos los días" · "No como igual el día de entreno que el de descanso."
-5. "Volumen a lo loco, luego definición a pan y agua" · "Primero recomposición, volumen cuando toca."
-6. "Se pesa un día y se agobia" · "Miro la media de la semana."
-7. Final: "Yo hacía lo de la izquierda 3 años. 6 meses haciendo lo de la derecha y otro cuerpo."
-**Cierre / CTA (texto final):** "¿En qué lado estás? Escríbeme DEFINIR."
-**Pie de post:** Mismo gym, mismas horas, distinto resultado. La diferencia no es el esfuerzo: es decidir con cabeza. ¿En qué lado estás tú? Escríbeme DEFINIR y te digo qué cambiaría primero.
+1. "Lo que hacía yo con 21 años vs lo que hago ahora. Mismo gym, otro cuerpo."
+2. "Yo entrenaba más que ahora. Y estaba peor. Te explico por qué."
+3. "Si haces lo de la izquierda, estás donde yo estaba."
+**Guion:**
+1. (Green screen con tus dos fotos. Señala cada lado según hablas.)
+2. Este era yo con 21 años. Este soy yo ahora. Y te juro que antes entrenaba más.
+3. Antes llegaba al gym pensando "a ver qué hago hoy". Ahora llego con la rutina de la semana pasada para superarla.
+4. Antes cambiaba de rutina por un vídeo. Ahora la cambio cuando lo dicen mis números.
+5. Antes hacía drop set en todo para sentir bombeo. Ahora apunto peso y repeticiones de cada serie.
+6. Antes comía lo mismo todos los días. Ahora no como igual el día que entreno y el que descanso.
+7. Antes, volumen a lo loco y luego definición a pan y agua. Ahora, primero recomposición y volumen cuando toca.
+8. Tres años haciendo lo de antes. Seis meses haciendo lo de ahora y otro cuerpo.
+**Cierre / CTA:** "Si te has visto en el de la izquierda, escríbeme DEFINIR y te digo qué cambiaría primero."
+**Texto en pantalla:** "Antes: improvisar · Ahora: con cabeza"
+**Pie de post:** Entrenaba más con 21 años que ahora, y estaba peor. La diferencia no es el esfuerzo: es decidir con cabeza. ¿En qué lado estás tú? Escríbeme DEFINIR.
 
 ---
 
@@ -187,20 +197,21 @@ Las 3 piezas del 1 % de Millán, traducidas a ti:
 
 ---
 
-### 08 · CARRUSEL VALOR — "Recomposición Con Cabeza: mi método en 3 fases"
-**Ángulo:** Tu "estructura y ciencia" de Millán: el método con nombre, explicado de forma que cualquiera lo entienda. Es la pieza para fijar junto a la 1.
+### 08 · YAPPING — "Recomposición Con Cabeza: mi método en 3 fases"
+**Ángulo:** Tu "estructura y ciencia" de Millán: el método con nombre, explicado en un minuto. Es la pieza para fijar junto a la 1.
 **Mensaje central:** Ordenar, recomponer, decidir. Sin saltos, sin ir a lo loco.
-**Ganchos (portada):**
-1. "Cómo paso a un chico de gordiflaco a recompuesto: mi método en 3 fases."
-2. "Recomposición Con Cabeza: así trabajo."
+**Ganchos:**
+1. "Así paso a un chico de gordiflaco a recompuesto, en 3 fases."
+2. "Te explico mi método en un minuto. Se llama Recomposición Con Cabeza."
 3. "Las 3 fases que hice yo y que hace cada chico que entreno."
-**Diapositivas:**
-1. Portada: "Recomposición Con Cabeza. Mi método en 3 fases." (Foto tuya.)
-2. "El problema: llevas años alternando volumen y definición sin plan. Resultado: ni grasa abajo ni músculo arriba."
-3. "Fase 1 · Ordenar (semanas 1–4). Rutina fija que cabe en tu horario, apuntas cada serie y comes distinto el día de entreno y el de descanso."
-4. "Fase 2 · Recomponer (meses 2–3). Déficit suave con los carbohidratos alrededor del entreno. La cintura baja mientras las cargas suben."
-5. "Fase 3 · Decidir (mes 4 en adelante). Con la grasa en su sitio decidimos: seguir afinando o un volumen limpio, despacio. Y aprendes a ajustarlo tú."
-6. "3 cosas que no se negocian: apuntar cada serie, el check de cada semana y no cambiar la rutina por un vídeo."
-7. "Yo lo hice así: 6 meses, mismo peso, otro cuerpo." (Antes/después.)
-8. "¿Quieres saber en qué fase estás tú? Escríbeme DEFINIR."
-**Pie de post:** Ordenar, recomponer, decidir. Es lo que hice yo y lo que hago con cada chico que entreno. Sin volúmenes a lo loco ni definiciones a pan y agua. Guárdalo y escríbeme DEFINIR si quieres saber en qué fase estás.
+**Guion:**
+1. (A cámara. Una toma. En pantalla, el nombre de cada fase cuando la dices.)
+2. Te explico cómo trabajo en un minuto. Lo llamo Recomposición Con Cabeza, y tiene tres fases.
+3. Fase uno, ordenar. Las primeras cuatro semanas. Una rutina fija que cabe en tu horario, apuntas cada serie y no comes igual el día que entrenas que el que descansas.
+4. Fase dos, recomponer. Meses dos y tres. Déficit suave con los carbohidratos alrededor del entreno. La cintura baja mientras las cargas suben.
+5. Fase tres, decidir. Con la grasa en su sitio, decidimos: seguir afinando o un volumen limpio, despacio. Y aprendes a ajustarlo tú.
+6. Y tres cosas que no se negocian: apuntar cada serie, mandar el check cada semana y no cambiar la rutina por un vídeo.
+7. Es lo que hice yo. Seis meses, mismo peso, otro cuerpo.
+**Cierre / CTA:** "Si quieres saber en qué fase estás tú, escríbeme DEFINIR."
+**Texto en pantalla:** "1 Ordenar · 2 Recomponer · 3 Decidir"
+**Pie de post:** Ordenar, recomponer, decidir. Es lo que hice yo y lo que hago con cada chico que entreno. Sin volúmenes a lo loco ni definiciones a pan y agua. Escríbeme DEFINIR si quieres saber en qué fase estás.
