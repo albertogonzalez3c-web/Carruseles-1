@@ -6,37 +6,41 @@ Las 8 refuerzan tu nicho: **hombres +30 que llevan años entrenando y ni se nota
 
 | Nº | Formato | Título | Para qué |
 |---|---|---|---|
-| 1 | Carrusel valor | El test de los 3 números | Tu gancho de bio, de frente |
+| 1 | Green screen | El test de los 3 números | Tu gancho de bio, de frente |
 | 2 | Voz en off (apta anuncio) | Definido todo el año no es estar en el mínimo | Tu promesa, creíble |
 | 3 | Green screen | Si pierdes fuerza cuando defines, estás comiendo poco | Comer más y estar definido |
-| 4 | Rol de entrenador | Los 8 minutos que a los 30 ya no te puedes saltar | Método Prioridades · bloque 1 |
-| 5 | Carrusel caso | −8 kg en 3 meses comiendo más que al empezar | Prueba |
-| 6 | Yapping | 3 señales de que entrenas mucho y progresas poco | Sin vivir en el gym |
+| 4 | A cámara con b-roll | Los 8 minutos que a los 30 ya no te puedes saltar | Método Prioridades · bloque 1 |
+| 5 | Green screen | −8 kg en 3 meses comiendo más que al empezar | Prueba |
+| 6 | A cámara con b-roll | 3 señales de que entrenas mucho y progresas poco | Sin vivir en el gym |
 | 7 | Voz en off con b-roll (apta anuncio) | Así encaja el entreno en la vida de un tío de 35 | Sin vivir en el gym, visible |
-| 8 | Carrusel conexión | El día que me di cuenta de que llevaba años igual | Tu historia |
+| 8 | A cámara con b-roll | El día que me di cuenta de que llevaba años igual | Tu historia |
+
+Solo tres formatos: **voz en off**, **a cámara con b-roll** (hablas tú y cortas a planos que lo ilustran) y **green screen**.
 
 **Graba primero la 1, la 2 y la 7** y promociónalas a 5–10 €/día; a los 2 días, quédate con las que traigan seguidores por debajo de 1 €.
 
-**[confirmar] antes de grabar:** pieza 5, permiso por escrito del cliente y que de verdad come más ahora; pieza 7, los horarios de un cliente tipo tuyo; pieza 8, tu historia real (aún no la tenemos); pieza 4, tus ejercicios reales de calentamiento.
+**[confirmar] antes de grabar:** pieza 5, permiso por escrito del cliente y que de verdad come más ahora; pieza 7, los horarios de un cliente tipo tuyo; pieza 8, tu historia real (aún no la tenemos); pieza 4, tus ejercicios reales de calentamiento; pieza 1, tus números de hace un año y de hoy.
 
 ---
 
-### 01 · CARRUSEL VALOR — "El test de los 3 números"
-**Ángulo:** Tu bio dice "¿Años entrenando y ni se nota?". Este carrusel lo convierte en un test que cualquiera puede hacerse.
+### 01 · GREEN SCREEN — "El test de los 3 números"
+**Ángulo:** Tu bio dice "¿Años entrenando y ni se nota?". Esto lo convierte en un test que cualquiera puede hacerse.
+**Fondo:** tu libreta o tu app de registro, con tus números de hace un año y de ahora.
 **Mensaje central:** Si no sabes cuánto has subido en un año, no estás progresando: estás yendo.
-**Ganchos (portada):**
+**Ganchos:**
 1. "Llevas años entrenando. Dime estos 3 números y te digo si ha servido."
 2. "El test que deja en evidencia a los que van al gym desde siempre."
 3. "3 números. 1 año. Si no han cambiado, tenemos un problema."
-**Diapositivas:**
-1. Portada: "Llevas años entrenando. Dime estos 3 números." (Tu foto en el gym.)
-2. "Press banca: ¿cuánto movías hace un año para 6–8 repeticiones? ¿Y hoy?"
-3. "Sentadilla: lo mismo. ¿Cuánto hace un año? ¿Y hoy?"
-4. "Dominadas: ¿cuántas hacías? ¿Cuántas haces ahora?"
-5. "Si no lo sabes, ese es el problema: no registras, así que no progresas a propósito."
-6. "Si lo sabes y es lo mismo, entrenas, pero no avanzas. Se nota en el espejo."
-7. "Lo que hago yo con cada cliente: anoto cada serie y cada semana buscamos una repetición o un poco de peso más."
-8. "¿Lo ajustamos a ti? Escríbeme por WhatsApp, link en bio."
+**Guion:**
+1. (Green screen con tu registro de fondo. Señala cada número según lo dices.)
+2. Si llevas años entrenando, dime tres números.
+3. Press banca: ¿cuánto movías hace un año para 6 u 8 repeticiones? ¿Y hoy?
+4. Sentadilla: lo mismo. Dominadas: ¿cuántas hacías y cuántas haces?
+5. Si no lo sabes, ese es el problema. No registras, así que no progresas a propósito.
+6. Si lo sabes y es lo mismo, entrenas, pero no avanzas. Y eso se nota en el espejo.
+7. Mira los míos: [confirmar tus números]. Cada semana busco una repetición o un poco de peso más. Y lo mismo con cada cliente.
+**Cierre / CTA:** "¿Lo ajustamos a ti? Escríbeme por WhatsApp, link en bio."
+**Texto en pantalla:** "Press · Sentadilla · Dominadas · ¿hace un año vs hoy?"
 **Pie de post:** Press, sentadilla y dominadas. ¿Cuánto hace un año y cuánto hoy? Si no lo sabes o es lo mismo, por eso llevas años entrenando y no se nota. ¿Lo ajustamos a ti? WhatsApp en la bio.
 
 ---
@@ -83,64 +87,64 @@ Las 8 refuerzan tu nicho: **hombres +30 que llevan años entrenando y ni se nota
 
 ---
 
-### 04 · ROL DE ENTRENADOR — "Los 8 minutos que a los 30 ya no te puedes saltar"
-**Ángulo:** El primer bloque de tu Método Prioridades, grabado en el gym. Enseña tu método sin decir "método".
+### 04 · A CÁMARA CON B-ROLL — "Los 8 minutos que a los 30 ya no te puedes saltar"
+**Ángulo:** El primer bloque de tu Método Prioridades. Hablas a cámara en el gym y cortas a planos tuyos haciendo cada ejercicio.
 **Mensaje central:** Después de los 30, el calentamiento es lo que te deja entrenar años sin romperte.
 **Ganchos:**
 1. "Después de los 30, saltarte esto te cuesta las rodillas y los hombros."
 2. "Mis clientes no tocan una barra sin hacer estos 8 minutos."
-3. "Si llegas al gym y vas directo al press, mira esto."
-**Guion:**
-1. (En el gym, tú haciendo cada ejercicio. Texto con el nombre y el porqué.)
-2. Así empiezan todas las sesiones de mis clientes. Ocho minutos.
-3. [confirmar ejercicio 1]: para la cadera, que después de 9 horas sentado está bloqueada.
-4. [confirmar ejercicio 2]: para la espalda alta y los hombros.
-5. [confirmar ejercicio 3]: activación de glúteo antes de la pierna.
-6. Y dos series de aproximación del primer ejercicio, subiendo poco a poco.
-7. A los 20 te lo saltabas y no pasaba nada. A los 35, esto es lo que te deja entrenar 20 años más.
+3. "Si llegas al gym y vas directo al press, escucha."
+**Guion (A = a cámara · B = b-roll):**
+1. A: Así empiezan todas las sesiones de mis clientes. Ocho minutos. Y a partir de los 30 no se saltan.
+2. B (tú haciéndolo): [confirmar ejercicio 1], para la cadera, que después de 9 horas sentado está bloqueada.
+3. B: [confirmar ejercicio 2], para la espalda alta y los hombros.
+4. B: [confirmar ejercicio 3], activación de glúteo antes de la pierna.
+5. B: dos series de aproximación del primer ejercicio, subiendo poco a poco.
+6. A: A los 20 te lo saltabas y no pasaba nada. A los 35, esto es lo que te deja entrenar 20 años más.
 **Cierre / CTA:** "¿Lo ajustamos a ti? Escríbeme por WhatsApp, link en bio."
-**Texto en pantalla:** "Bloque 1 · 8 minutos · no se salta"
+**Texto en pantalla:** el nombre de cada ejercicio en los planos B.
 **Pie de post:** Así empiezan todas las sesiones de mis clientes: 8 minutos para cadera, espalda alta y glúteo, y series de aproximación. A los 35 esto es lo que te deja seguir entrenando. WhatsApp en la bio.
 
 ---
 
-### 05 · CARRUSEL CASO — "−8 kg en 3 meses comiendo más que al empezar"
+### 05 · GREEN SCREEN — "−8 kg en 3 meses comiendo más que al empezar"
 **Ángulo:** Prueba de tu promesa "comiendo más". **[confirmar: permiso por escrito y que de verdad come más ahora que al empezar]**
+**Fondo:** el antes y después del cliente (tu post "−8 kg en 3 meses").
 **Mensaje central:** Bajó grasa porque empezó a comer bien, no porque dejara de comer.
-**Ganchos (portada):**
+**Ganchos:**
 1. "Bajó 8 kilos comiendo más que cuando empezó."
 2. "Cuando empezó conmigo comía poco y no bajaba. Mira ahora."
 3. "−8 kg en 3 meses. Y no le quité comida."
-**Diapositivas:**
-1. Portada: antes y después del cliente. "−8 kg en 3 meses."
-2. "Cuando empezó: [confirmar edad, situación, cuántos años entrenando]."
-3. "Lo que comía: [confirmar], poco durante el día y a picar por la noche."
-4. "Lo que cambiamos: comidas completas con proteína en cada una, comida de verdad a mediodía y la cena organizada."
-5. "Resultado: comía más en el día y dejó de picar por la noche."
-6. "En el gym: [confirmar cargas], con su sesión por bloques 3–4 días."
-7. "−8 kg en 3 meses. Más fuerte que al empezar."
-8. "¿Lo ajustamos a ti? Escríbeme por WhatsApp, link en bio."
+**Guion:**
+1. (Green screen con su antes y después.)
+2. Este es [confirmar nombre o inicial]. 8 kilos menos en 3 meses.
+3. Cuando empezó: [confirmar edad, situación y años entrenando]. Comía poco durante el día y picaba por la noche.
+4. Lo que cambiamos: comidas completas, proteína en cada una, comida de verdad a mediodía y la cena organizada.
+5. Resultado: comía más durante el día y dejó de picar por la noche.
+6. En el gym, su sesión por bloques 3–4 días. [confirmar cómo subieron sus cargas]
+7. Menos 8 kilos y más fuerte que al empezar. Sin pasar hambre.
+**Cierre / CTA:** "¿Lo ajustamos a ti? Escríbeme por WhatsApp, link en bio."
+**Texto en pantalla:** "−8 kg · 3 meses · comiendo más"
 **Pie de post:** 8 kilos menos en 3 meses comiendo más que al empezar. Comidas completas, proteína en cada una y sin picar por la noche. Y más fuerte. ¿Lo ajustamos a ti? WhatsApp en la bio.
 
 ---
 
-### 06 · YAPPING — "3 señales de que entrenas mucho y progresas poco"
-**Ángulo:** El +30 que va 5–6 días y no cambia.
-**Mensaje central:** Más días no es más resultado. Tres días bien hechos le ganan a cinco a medias.
+### 06 · A CÁMARA CON B-ROLL — "3 señales de que entrenas mucho y progresas poco"
+**Ángulo:** El +30 que va 5–6 días y no cambia. Hablas a cámara y cortas a planos que ilustran cada señal.
+**Mensaje central:** Más días no es más resultado. Tres o cuatro días bien hechos le ganan a seis a medias.
 **Ganchos:**
 1. "Si te pasan estas 3 cosas, te sobran días de gym."
 2. "Vas 6 días a la semana y no cambias. Te digo por qué en 30 segundos."
-3. "No necesitas entrenar más. Necesitas entrenar mejor. 3 señales."
-**Guion:**
-1. (A cámara, en el gym. Una toma.)
-2. Si te pasan estas tres cosas, te sobran días de gym.
-3. Una: llevas meses con los mismos pesos. Vas mucho, pero no avanzas.
-4. Dos: buscas las agujetas para saber si has entrenado. Las agujetas no miden nada.
-5. Tres: duermes mal y llegas cansado al gym. Así no hay recuperación, y sin recuperación no hay músculo.
-6. La solución no es ir más. Es ir tres o cuatro días, con la sesión ordenada por prioridades y apuntando lo que haces.
-7. Menos gym, más resultado. Y más vida fuera.
+3. "No necesitas entrenar más. Necesitas entrenar mejor."
+**Guion (A = a cámara · B = b-roll):**
+1. A: Si te pasan estas tres cosas, te sobran días de gym.
+2. B (la misma barra con el mismo peso): Una: llevas meses con los mismos pesos.
+3. B (alguien estirándose con cara de dolor): Dos: buscas las agujetas para saber si has entrenado. Las agujetas no miden nada.
+4. B (despertador, bostezo): Tres: duermes mal y llegas cansado al gym. Sin recuperación no hay músculo.
+5. A: La solución no es ir más. Es ir tres o cuatro días, con la sesión ordenada por prioridades y apuntando lo que haces.
+6. A: Menos gym, más resultado. Y más vida fuera.
 **Cierre / CTA:** "¿Lo ajustamos a ti? Escríbeme por WhatsApp, link en bio."
-**Texto en pantalla:** "Mismos pesos · Agujetas · Cansancio"
+**Texto en pantalla:** "1 Mismos pesos · 2 Agujetas · 3 Cansancio"
 **Pie de post:** Mismos pesos desde hace meses, buscar agujetas y llegar cansado. Si te pasan las tres, te sobran días. Tres o cuatro sesiones bien ordenadas le ganan a seis a medias. WhatsApp en la bio.
 
 ---
@@ -167,20 +171,19 @@ Las 8 refuerzan tu nicho: **hombres +30 que llevan años entrenando y ni se nota
 
 ---
 
-### 08 · CARRUSEL CONEXIÓN — "El día que me di cuenta de que llevaba años igual"
-**Ángulo:** Tu historia, conectada con tu gancho de bio. **[confirmar toda la historia: es una plantilla para rellenar con lo que te pasó de verdad]**
+### 08 · A CÁMARA CON B-ROLL — "El día que me di cuenta de que llevaba años igual"
+**Ángulo:** Tu historia, conectada con tu gancho de bio. Hablas a cámara tranquilo y cortas a fotos tuyas antiguas. **[confirmar toda la historia: es una plantilla para rellenar con lo que te pasó de verdad]**
 **Mensaje central:** Yo también fui el que iba desde siempre y no se le notaba. Por eso entreno a hombres de más de 30.
-**Ganchos (portada):**
+**Ganchos:**
 1. "Llevaba años entrenando y una foto me dijo que no había servido de nada."
 2. "Yo también fui el que va al gym desde siempre y no se le nota."
 3. "El día que dejé de entrenar a ciegas."
-**Diapositivas:**
-1. Portada: foto tuya antigua. "El día que me di cuenta de que llevaba años igual."
-2. "[confirmar] Llevaba X años entrenando. Iba casi todos los días."
-3. "[confirmar] Un día vi una foto mía y me vi igual que años antes."
-4. "[confirmar] Lo que hacía mal: no apuntaba nada, cambiaba de rutina cada mes, comía poco entre semana y mucho el finde."
-5. "[confirmar] Lo que cambié: una sesión ordenada por prioridades, registro de cada serie y comer bien todos los días."
-6. Foto tuya de hoy.
-7. "Por eso entreno a hombres de más de 30: porque yo fui ese tío."
-8. "¿Lo ajustamos a ti? Escríbeme por WhatsApp, link en bio."
+**Guion (A = a cámara · B = b-roll):**
+1. A: Llevaba [confirmar] años entrenando. Iba casi todos los días.
+2. B (foto antigua): Y un día vi una foto mía y me vi igual que años antes. [confirmar]
+3. A: No apuntaba nada, cambiaba de rutina cada mes, comía poco entre semana y mucho el finde. [confirmar]
+4. B (tú hoy entrenando): Cambié tres cosas: una sesión ordenada por prioridades, registrar cada serie y comer bien todos los días. [confirmar]
+5. A: Por eso entreno a hombres de más de 30. Porque yo fui ese tío.
+**Cierre / CTA:** "¿Lo ajustamos a ti? Escríbeme por WhatsApp, link en bio."
+**Texto en pantalla:** "Años entrenando. Y ni se notaba."
 **Pie de post:** Yo también fui el que va al gym desde siempre y no se le nota. Por eso hoy entreno a hombres +30 que están donde yo estaba. WhatsApp en la bio.
