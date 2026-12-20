@@ -177,6 +177,8 @@ Cierre del vídeo: «Si te pasa algo parecido con la comida, pide ayuda a un pro
 
 ## Green screen técnico (con palabra clave)
 
+Gráficas listas y guía de montaje: green-screen-montaje.md y la carpeta green-screen/ (PNG transparentes por bloque).
+
 Formato del ejemplo 3 que mandó Alberto: **green screen sobre gráficos, su cara en una esquina de abajo, cajas con etiqueta, ~55 s**. Un tema técnico partido en bloques, su propio caso como prueba y la palabra clave al final. Fondo oscuro, sudadera o camiseta, micrófono, subtítulos. Cajas: negras con letra blanca condensada o blancas con letra negra, como sus historias.
 
 Regla: todo es educativo. Nada de prometer resultados ni plazos.
@@ -200,12 +202,12 @@ Regla: todo es educativo. Nada de prometer resultados ni plazos.
 | 6–18 s | Cajas: ESTÍMULO + RECURSOS | Las dos cajas una al lado de la otra | «Para crecer necesitas dos cosas: un estímulo que vaya a más, eso es la sobrecarga, y recursos para construir: comida y descanso. Yo tenía uno y me faltaba el otro.» |
 | 18–30 s | Gráfica | Línea plana y, después de «+ CALORÍAS», una línea que sube | «Cuando empecé a comer lo que necesitaba, avancé en meses más que en esos 2 años.» |
 | 30–45 s | Línea de tiempo | «BLOQUE FUERZA → BLOQUE HIPERTROFIA → …» | «Y otra cosa: no puedes estar todo el año igual. Hay temporadas de fuerza, con básicos pesados, y temporadas de hipertrofia, con más volumen. Las calorías van según la temporada. Pero en todas buscas lo mismo: progresar.» |
-| 45–52 s | Título: FÍSICO DE RÉCORD | Sus fotos 117 → 149 kg | «Fuerza y físico van de la mano. No hay otra.» |
+| 45–52 s | Título: FÍSICO DE RÉCORD | Antes y después +100 kg (fotos de la landing) | «Fuerza y físico van de la mano. No hay otra.» |
 | 52–56 s | COMENTA «PROGRAMACIÓN» | Su cara a pantalla completa | «Comenta PROGRAMACIÓN y te explico cómo organizo el año.» |
 
 ### Variante 3 · «Físico de récord: cómo organizar tu año» · Palabra clave: MÉTODO
 
-Detrás: una línea de tiempo de 12 meses con bloques FUERZA (gris) → HIPERTROFIA (blanco) → FUERZA…, y debajo una barra de calorías (mantenimiento / superávit / déficit). Al final, sus fotos del volumen.
+Detrás: una línea de tiempo de 12 meses con bloques FUERZA (gris) → HIPERTROFIA (blanco) → FUERZA…, y debajo una barra de calorías (mantenimiento / superávit / déficit). Al final, su antes y después +100 kg (fotos de la landing).
 
 | Tiempo | En pantalla | Qué dice |
 |---|---|---|
@@ -213,7 +215,7 @@ Detrás: una línea de tiempo de 12 meses con bloques FUERZA (gris) → HIPERTRO
 | 6–20 s | 1 · FASE DE FUERZA · básicos · 3–6 reps · calorías de mantenimiento | «Fase de fuerza: básicos, pocas repeticiones, descanso largo. Comiendo en mantenimiento o un poco más.» |
 | 20–34 s | 2 · FASE DE HIPERTROFIA · más volumen · 8–12 reps · superávit | «Fase de hipertrofia: más series, más repeticiones y más comida. Aquí es donde se construye.» |
 | 34–44 s | 3 · LAS CALORÍAS DECIDEN · déficit = mantener fuerza | «Las calorías mandan. Si estás en déficit, no busques marcas, busca mantenerlas.» |
-| 44–52 s | EN TODAS: SOBRECARGA | «Y en todas las fases, lo mismo: un poco más que la última vez. Así pasé de 117 a 149 kg en año y medio.» |
+| 44–52 s | EN TODAS: SOBRECARGA · +100 KG (detrás: antes y después +100 kg) | «Y en todas las fases, lo mismo: un poco más que la última vez. Así he ganado más de 100 kilos.» |
 | 52–58 s | COMENTA «MÉTODO» | «Comenta MÉTODO y te enseño cómo trabajo.» |
 
 ### Variante EN · «3 ways to progressive overload» · Keyword: OVERLOAD (prueba de mercado)
