@@ -39,7 +39,7 @@ Precios siempre **propuesta, confirmar** (parte 5).
 
 - Se anuncia: «abro 5 plazas a este precio de lanzamiento». Es verdad, así que se dice.
 - Solo se dice cuántas quedan si es verdad.
-- Si viene más gente y encaja, se acepta. A los que lleguen con las 5 ya cogidas se les ofrecen los siguientes huecos a las mismas condiciones o al siguiente precio. Lo decide Alberto **[confirmar]**.
+- Si viene más gente y encaja, se acepta. A los que lleguen con las 5 ya cogidas se les ofrecen los siguientes huecos a las mismas condiciones.
 - **Nunca se dice «agotado» ni «cerrado» si se sigue aceptando.** Nada de «cierro a las 23:59» si no es verdad.
 
 **Plazas y mensuales:** los clientes del plan mensual cuentan como plaza **[confirmar]**. En la llamada se prioriza siempre el trimestre o el año.
@@ -58,7 +58,7 @@ Vídeo a cámara, mismo estilo que los yapping (o green screen con su cara en la
 «Voy a llevar gratis a uno de los que comenten este vídeo.»
 
 **Qué se lleva el elegido (5–25 s)**
-«Lo mismo que un cliente: te monto el entrenamiento y la comida por temporadas en la app, lo revisamos juntos cada semana y hablamos a diario por WhatsApp. Durante 3 meses **[confirmar duración]**. Sobrecarga progresiva, tu plan y yo encima. Es privado, entre tú y yo.»
+«Lo mismo que un cliente: te monto el entrenamiento y la comida por temporadas en la app, lo revisamos juntos cada semana y hablamos a diario por WhatsApp. Durante 1 mes. Sobrecarga progresiva, tu plan y yo encima. Es privado, entre tú y yo.»
 
 **Cómo entrar (25–38 s)**
 «Comenta RETO. Solo eso. Mi equipo te va a escribir con dos preguntas para conocer tu caso. Elijo a una persona, la que crea que más va a aprovecharlo. Tienes que ser mayor de edad.»
@@ -70,7 +70,7 @@ En pantalla: «LLEVO GRATIS A 1 · COMENTA RETO». En la descripción, las bases
 
 ### Short version · ENGLISH
 
-«I'm going to coach one person from the comments for free. Same as a client: your training and nutrition in the app, a check-in with me every week, and daily WhatsApp contact, for 3 months [confirmar duration]. It's private, just you and me. Comment FREE. My team will message you two quick questions, and I'll pick one person on Saturday, January 2nd. Over 18 only. If they're OK with it, I'll share who it is in my stories. Comment FREE.»
+«I'm going to coach one person from the comments for free. Same as a client: your training and nutrition in the app, a check-in with me every week, and daily WhatsApp contact, for 1 month. It's private, just you and me. Comment FREE. My team will message you two quick questions, and I'll pick one person on Saturday, January 2nd. Over 18 only. If they're OK with it, I'll share who it is in my stories. Comment FREE.»
 
 ### Flujo del setter para todos los que comentan RETO
 
@@ -107,7 +107,7 @@ Si hay cualquier señal de trastorno de la conducta alimentaria, menor de edad o
 - Se cumplen las normas de Instagram para promociones: se dice que Instagram no patrocina ni gestiona la promoción y no se pide etiquetar a gente de forma engañosa.
 - En España se recomienda tener unas bases sencillas para cualquier promoción. Texto para la descripción **[confirmar]**:
 
-> Bases: promoción de Elias Engquist. Participan mayores de 18 que comenten RETO en este vídeo hasta el sábado 2 de enero a las 18:00 (hora de España). Elias elige a 1 persona según su caso. Premio: 3 meses de coaching online, no canjeable por dinero. El elegido se anuncia en historias con su permiso. Instagram no patrocina ni gestiona esta promoción.
+> Bases: promoción de Elias Engquist. Participan mayores de 18 que comenten RETO en este vídeo hasta el sábado 2 de enero a las 18:00 (hora de España). Elias elige a 1 persona según su caso. Premio: 1 mes de coaching online, no canjeable por dinero. El elegido se anuncia en historias con su permiso. Instagram no patrocina ni gestiona esta promoción.
 
 ---
 
@@ -148,7 +148,7 @@ Mensajes cortos. Uno, esperar respuesta, el siguiente. Nunca un bloque de texto.
 ([X] solo si es el número real.)
 
 **Si las 5 plazas ya están cogidas** (y Alberto ha decidido seguir aceptando)
-> Las 5 plazas de lanzamiento ya están cogidas. Aun así, si encajas, Elias te puede hacer hueco [con las mismas condiciones / al siguiente precio, lo decide Alberto]. ¿Te paso hora para la llamada?
+> Las 5 plazas de lanzamiento ya están cogidas. Aun así, si encajas, Elias te puede hacer hueco con las mismas condiciones. ¿Te paso hora para la llamada?
 
 Nunca «agotado» ni «cerrado» si se sigue aceptando gente.
 
@@ -201,7 +201,7 @@ Same rules: short messages, one at a time, no prices in DMs.
 (Only use [X] if it's the real number.)
 
 **If the 5 spots are already taken** (and Alberto has decided to keep taking people)
-> The 5 launch spots are taken. If you're a good fit, Elias can still make room [same terms / next price, Alberto decides]. Want me to send you a time for the call?
+> The 5 launch spots are taken. If you're a good fit, Elias can still make room on the same terms. Want me to send you a time for the call?
 
 Never say «sold out» or «closed» while still taking people.
 
@@ -355,7 +355,7 @@ Si te aburres, un reto aparte: curl estricto o dominadas con lastre. Y entrenamo
 
 **Nota: explícala como una formalidad, para que esté tranquilo. Lo que importa es la conexión: mi objetivo son tus objetivos.**
 
-**[garantía: confirmar con Alberto]** Opción sugerida: si en los 3 meses hace su parte (entrena los días acordados, apunta sus sesiones y manda la revisión cada semana) y no ha subido sus marcas en los básicos, Elias le sigue llevando un mes más gratis.
+**Garantía (confirmada por Alberto):** si en los 3 meses hace su parte (entrena los días acordados, apunta sus sesiones y manda la revisión cada semana) y no ha subido sus marcas en los básicos, Elias le sigue llevando un mes más gratis.
 
 «Y para que estés tranquilo, hay una garantía: si haces tu parte (entrenas los días que acordamos, apuntas tus sesiones y me mandas la revisión cada semana) y en tres meses no has subido tus marcas en los básicos, te sigo llevando un mes más sin pagar nada. Pero te lo digo como una formalidad. Mi objetivo son tus objetivos. Si tú no avanzas, yo tampoco.»
 
@@ -454,7 +454,7 @@ Si aun así lo quiere pensar: «Perfecto. ¿Te escribo mañana a esta hora y me 
 
 **Si las 5 plazas ya están cogidas**
 
-Se dice la verdad: «Las 5 de lanzamiento ya están cogidas. Si encajas, te hago hueco [con las mismas condiciones / al siguiente precio].» Lo decide Alberto **[confirmar]**. Nunca «agotado» ni «cerrado» si se sigue aceptando.
+Se dice la verdad: «Las 5 de lanzamiento ya están cogidas. Si encajas, te hago hueco con las mismas condiciones.» Nunca «agotado» ni «cerrado» si se sigue aceptando.
 
 **Si no encaja**
 
@@ -604,7 +604,7 @@ If you get bored, a side challenge: strict curl or weighted pull-ups. And we tra
 
 **Note: present it as a formality, so they feel safe. What matters is the connection: my goal is your goals.**
 
-**[garantía: confirmar con Alberto]** Suggested option: if over the three months they do their part (train the agreed days, log their sessions and send the check-in every week) and their numbers on the big lifts haven't gone up, Elias coaches them one more month for free.
+**Guarantee (confirmed by Alberto):** if over the three months they do their part (train the agreed days, log their sessions and send the check-in every week) and their numbers on the big lifts haven't gone up, Elias coaches them one more month for free.
 
 «And so you can relax about it, there's a guarantee: if you do your part (train the days we agree, log your sessions and send me your check-in every week) and in three months your numbers on the big lifts haven't gone up, I'll coach you another month for free. But honestly, that's a formality. My goal is your goals. If you don't make progress, neither do I.»
 
@@ -703,7 +703,7 @@ If they still want to think: «No problem. Can I message you this time tomorrow 
 
 **If the 5 spots are already taken**
 
-Tell the truth: «The five launch spots are taken. If you're a fit, I can still make room [same terms / next price].» Alberto decides [confirmar]. Never say «sold out» or «closed» while still taking people.
+Tell the truth: «The five launch spots are taken. If you're a fit, I can still make room on the same terms.» Never say «sold out» or «closed» while still taking people.
 
 **If it's not a fit**
 

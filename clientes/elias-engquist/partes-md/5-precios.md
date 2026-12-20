@@ -53,7 +53,7 @@ Regla: se empieza siempre por arriba. Solo si hay una objeción real de precio s
 
 ### En el lanzamiento (5 + 5 plazas)
 
-Se anuncian 5 plazas en español y 5 en inglés: «abro 5 plazas a este precio de lanzamiento». Si viene más gente y encaja, se acepta. Lo que se le ofrece al que llega con las plazas ya cogidas (mismas condiciones o el siguiente precio) lo decide Alberto **[confirmar]**. Nunca se dice «agotado» si se sigue aceptando.
+Se anuncian 5 plazas en español y 5 en inglés: «abro 5 plazas a este precio de lanzamiento». Si viene más gente y encaja, se acepta. Al que llega con las plazas ya cogidas se le ofrecen las mismas condiciones. Nunca se dice «agotado» si se sigue aceptando.
 
 ¿Cuentan los mensuales como plaza? **[confirmar]**. Recomendación: **sí cuentan**, porque ocupan el tiempo de Elias igual, pero en la llamada se prioriza el trimestre y el mensual solo sale tras una objeción real.
 
@@ -87,4 +87,4 @@ Su único cliente hasta ahora paga 490 € **[confirmar: por cuánto tiempo y qu
 - «Precio de lanzamiento para los 10 primeros. Después sube.» Es verdad, así que se dice.
 - Si el precio es el problema: año en dos pagos → trimestre → trimestre en dos pagos → mensual (ver arriba). Los guiones están en la parte 6.
 - Fraccionar: sí (año en 2 pagos y trimestre en 2 pagos, confirmado).
-- Forma de pago: **[confirmar: transferencia, Stripe o PayPal]**.
+- Forma de pago: **Stripe** (enlace de pago por plan; los pagos fraccionados, como suscripción o 2 cobros).
