@@ -1,0 +1,1086 @@
+<title>Elias CRM</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: CRM de Elias con 4 vistas (Hoy, Embudo, Clientes, Proceso). Los leads entran por palabras clave en Instagram (ES y EN), reciben la clase en Loom, pasan por el setter y reservan una llamada en Calendly; viven en la base de datos compartida. Negro y blanco con acento rojo. */
+:root {
+  --paper: #f3f3f1;
+  --card: #ffffff;
+  --sand: #e9e9e6;
+  --line: #d4d4d0;
+  --ink: #0d0d0d;
+  --soft: #555555;
+  --red: #D62828;
+  --red-ink: #b51f1f;
+  --red-tint: #fbe4e2;
+  --chip: #ececea;
+  --green: #2f6b34;
+  --green-bg: #e2ecdf;
+  --head: #0d0d0d;
+  --on-head: #f5f5f5;
+  --on-head-soft: #b5b5b5;
+  --shadow: rgba(0, 0, 0, .15);
+  --f-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --f-head: "Oswald", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --f-brand: "Anton", "Oswald", "Arial Narrow", Arial, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0b0b0b; --card: #171717; --sand: #1f1f1f; --line: #2e2e2e; --ink: #efefef; --soft: #a9a9a9;
+    --red-ink: #ff6b63; --red-tint: #3a1414; --chip: #242424; --green: #8fd08f; --green-bg: #1c2e1c; --head: #000; --shadow: rgba(0, 0, 0, .5);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0b0b0b; --card: #171717; --sand: #1f1f1f; --line: #2e2e2e; --ink: #efefef; --soft: #a9a9a9;
+  --red-ink: #ff6b63; --red-tint: #3a1414; --chip: #242424; --green: #8fd08f; --green-bg: #1c2e1c; --head: #000; --shadow: rgba(0, 0, 0, .5);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 15.5px/1.5 var(--f-body); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--head); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+h2 { font: 700 24px/1.12 var(--f-head); text-transform: uppercase; letter-spacing: .005em; }
+h3 { font: 700 16px/1.3 var(--f-body); }
+p { margin: 0; }
+a { color: var(--red-ink); }
+.label { font: 500 11px/1.2 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--red-ink); }
+.soft { color: var(--soft); }
+button { font-family: inherit; }
+.btn { font: 700 14px/1 var(--f-body); background: var(--red); color: #fff; border: 0; border-radius: 999px; padding: 11px 16px; cursor: pointer; white-space: nowrap; text-decoration: none; display: inline-flex; align-items: center; }
+.btn.ghost { background: var(--card); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--line); }
+.btn.small { padding: 8px 12px; font-size: 13px; }
+.btn:disabled { opacity: .5; cursor: default; }
+.btn:focus-visible, .tab:focus-visible, .lf:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+input, select, textarea { font: 600 14.5px/1.3 var(--f-body); padding: 9px 10px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--card); color: var(--ink); width: 100%; min-width: 0; }
+textarea { resize: vertical; min-height: 64px; font-weight: 500; }
+input:focus, select:focus, textarea:focus { outline: 3px solid var(--red); outline-offset: 1px; }
+label.f { display: grid; gap: 4px; font-size: 12.5px; font-weight: 700; color: var(--soft); min-width: 0; }
+
+header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 6; background: var(--head); color: var(--on-head); }
+header.top .wrap { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; justify-content: space-between; padding-block: 12px; }
+.brand { display: grid; gap: 3px; }
+.brand .label { color: #ff8a84; }
+.brand b { font: 400 24px/1 var(--f-brand); text-transform: uppercase; letter-spacing: .02em; }
+.tabs, .langs { display: flex; gap: 6px; flex-wrap: wrap; }
+.tab, .lf { all: unset; cursor: pointer; padding: 9px 14px; border-radius: 999px; font-weight: 700; font-size: 14px; color: var(--on-head); box-shadow: inset 0 0 0 1.5px #ffffff33; }
+.tab[aria-selected="true"] { background: #fff; color: #0d0d0d; box-shadow: none; }
+.lf { padding: 7px 11px; font-size: 12.5px; }
+.lf[aria-pressed="true"] { background: var(--red); color: #fff; box-shadow: none; }
+.status { font: 500 12px/1.3 var(--f-mono); color: var(--on-head-soft); flex-basis: 100%; }
+.status.err { color: #ff8a84; }
+
+main { padding-block: 22px 60px; }
+[hidden] { display: none !important; }
+.card { background: var(--card); border-radius: 14px; padding: 16px 18px; display: grid; gap: 10px; align-content: start; min-width: 0; box-shadow: inset 0 0 0 1px var(--line); }
+.card.sand { background: var(--sand); }
+.card.dark { background: #0d0d0d; color: #f2f2f2; box-shadow: none; }
+.card.dark .label { color: #ff8a84; }
+.card.dark .soft { color: #bdbdbd; }
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.kpis { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin-bottom: 16px; }
+.kpi { background: var(--card); border-radius: 12px; padding: 12px 14px; display: grid; gap: 4px; box-shadow: inset 0 0 0 1px var(--line); min-width: 0; }
+.kpi b { font: 700 28px/1 var(--f-head); color: var(--ink); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.kpi span { font-size: 12.5px; color: var(--soft); font-weight: 600; }
+.kpi.hot b { color: var(--red-ink); }
+.tag { display: inline-block; font: 700 11px/1 var(--f-mono); letter-spacing: .06em; padding: 4px 6px; border-radius: 6px; background: var(--ink); color: var(--paper); vertical-align: 2px; }
+.tag.en { background: var(--red); color: #fff; }
+
+/* Alta */
+.add { margin-bottom: 16px; }
+.add form { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; align-items: end; }
+.add .full { grid-column: 1 / -1; }
+.add .two { grid-column: span 2; }
+.entrada { display: flex; gap: 6px; flex-wrap: wrap; }
+.entrada label { display: flex; gap: 8px; align-items: center; background: var(--chip); border-radius: 999px; padding: 8px 12px; font-weight: 700; font-size: 13.5px; cursor: pointer; }
+.entrada input { width: auto; margin: 0; accent-color: var(--red); }
+.clase-hint { font-size: 13px; font-weight: 700; color: var(--red-ink); }
+
+/* Lanzamiento */
+.launch { margin-bottom: 16px; }
+.launch .lrow { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.plaza { background: var(--chip); border-radius: 12px; padding: 12px 14px; display: grid; gap: 8px; }
+.plaza .pt { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.plaza b { font: 700 30px/1 var(--f-head); font-variant-numeric: tabular-nums; }
+.plaza .bar { display: flex; gap: 4px; }
+.plaza .bar i { flex: 1; height: 8px; border-radius: 99px; background: var(--line); }
+.plaza .bar i.on { background: var(--red); }
+
+/* Hoy */
+.tasks { display: grid; gap: 8px; }
+.task { display: grid; grid-template-columns: 10px minmax(0, 1fr) auto; gap: 12px; align-items: center; background: var(--card); border-radius: 12px; padding: 12px 14px; box-shadow: inset 0 0 0 1px var(--line); }
+.task .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--soft); }
+.task.urgent .dot { background: var(--red); }
+.task.cli .dot { background: var(--green); }
+.task b { display: block; font-size: 15px; }
+.task span.t { color: var(--soft); font-size: 13.5px; }
+.empty { color: var(--soft); text-align: center; padding: 26px; background: var(--card); border-radius: 12px; box-shadow: inset 0 0 0 1px var(--line); }
+
+/* Embudo */
+.board { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(240px, 1fr); gap: 10px; overflow-x: auto; padding-bottom: 8px; }
+.col { background: var(--sand); border-radius: 14px; padding: 10px; display: grid; gap: 8px; align-content: start; min-height: 120px; }
+.col-h { display: flex; justify-content: space-between; align-items: center; padding: 4px 6px; gap: 8px; }
+.col-h b { font-size: 14px; }
+.col-h span { font: 500 12px/1 var(--f-mono); color: var(--soft); }
+.col .empty { padding: 14px; font-size: 13px; }
+.lead { all: unset; box-sizing: border-box; cursor: pointer; background: var(--card); border-radius: 10px; padding: 10px 12px; display: grid; gap: 4px; box-shadow: inset 0 0 0 1px var(--line); }
+.lead:focus-visible { outline: 3px solid var(--red); }
+.lead b { font-size: 14.5px; }
+.lead .meta { font-size: 12.5px; color: var(--soft); }
+.lead .next { font-size: 12.5px; font-weight: 700; color: var(--ink); }
+.lead.warn .next { color: var(--red-ink); }
+
+/* Ficha */
+.drawer-bg { position: fixed; inset: 0; background: rgba(0, 0, 0, .45); z-index: 20; }
+.drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(580px, 100%); background: var(--paper); z-index: 21; overflow-y: auto; padding: calc(16px + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) calc(24px + env(safe-area-inset-bottom, 0px)) 16px; display: grid; gap: 12px; align-content: start; box-shadow: -10px 0 30px var(--shadow); }
+.drawer-head { display: flex; justify-content: space-between; gap: 10px; align-items: start; }
+.fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.fields .full { grid-column: 1 / -1; }
+.steps { display: flex; gap: 4px; flex-wrap: wrap; }
+.steps button { all: unset; cursor: pointer; font-size: 12.5px; font-weight: 700; padding: 7px 10px; border-radius: 999px; background: var(--card); color: var(--soft); box-shadow: inset 0 0 0 1px var(--line); }
+.steps button[aria-pressed="true"] { background: var(--ink); color: var(--paper); box-shadow: none; }
+.steps button:focus-visible { outline: 3px solid var(--red); }
+.check { display: grid; gap: 6px; }
+.check label { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 10px; align-items: start; font-size: 14px; cursor: pointer; background: var(--card); border-radius: 10px; padding: 9px 10px; }
+.check input { width: 18px; height: 18px; margin: 1px 0 0; accent-color: var(--red); }
+.check small { display: block; color: var(--soft); font-size: 12.5px; }
+.msg { background: var(--chip); border-radius: 12px; padding: 10px 12px; display: grid; gap: 8px; }
+.card.sand .msg { background: var(--card); }
+.msg p { font-size: 14px; overflow-wrap: anywhere; }
+.msg .row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.log { display: grid; gap: 4px; font-size: 13px; color: var(--soft); max-height: 160px; overflow-y: auto; }
+.line { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.line code { font: 700 14px/1.2 var(--f-mono); background: var(--card); padding: 8px 10px; border-radius: 8px; user-select: all; overflow-wrap: anywhere; box-shadow: inset 0 0 0 1px var(--line); }
+.alert { background: var(--red-tint); color: var(--red-ink); border-radius: 10px; padding: 9px 12px; font-size: 13.5px; font-weight: 700; }
+.ok { background: var(--green-bg); color: var(--green); border-radius: 10px; padding: 9px 12px; font-size: 13.5px; font-weight: 700; }
+
+/* Precios */
+.nivel { gap: 12px; }
+.nivel .nv-top { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between; }
+.nv-dots { display: flex; gap: 6px; }
+.nv-dots i { width: 34px; height: 8px; border-radius: 99px; background: var(--line); }
+.nv-dots i.on { background: var(--red); }
+.nv-prices { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
+.nv-prices div { background: var(--chip); border-radius: 12px; padding: 10px 12px; display: grid; gap: 3px; min-width: 0; }
+.nv-prices b { font: 700 20px/1.1 var(--f-head); font-variant-numeric: tabular-nums; }
+.nv-prices span { font-size: 12px; color: var(--soft); font-weight: 700; }
+.nv-prices .star { box-shadow: inset 0 0 0 2px var(--red); }
+.seg { display: flex; gap: 4px; flex-wrap: wrap; }
+.seg button { all: unset; cursor: pointer; font-size: 13px; font-weight: 700; padding: 8px 12px; border-radius: 999px; background: var(--chip); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.seg button:focus-visible { outline: 3px solid var(--red); }
+.linkish { all: unset; cursor: pointer; font-size: 12.5px; color: var(--soft); text-decoration: underline; }
+.linkish:focus-visible { outline: 3px solid var(--red); }
+
+/* Clientes */
+.crow { all: unset; box-sizing: border-box; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1.5fr) repeat(5, minmax(0, 1fr)); gap: 10px; align-items: center; background: var(--card); border-radius: 10px; padding: 11px 14px; font-size: 14px; width: 100%; box-shadow: inset 0 0 0 1px var(--line); }
+.crow:focus-visible { outline: 3px solid var(--red); }
+.crow.head { cursor: default; background: none; box-shadow: none; padding-block: 4px; font: 500 11px/1.2 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--soft); }
+.crow .num { font-variant-numeric: tabular-nums; }
+.crow .mo { display: none; }
+.crow small { display: block; color: var(--soft); font-size: 12.5px; }
+.pill { display: inline-block; width: fit-content; font-size: 12px; font-weight: 800; padding: 4px 9px; border-radius: 999px; background: var(--green-bg); color: var(--green); }
+.pill.baja { background: var(--chip); color: var(--soft); }
+.pill.warn { background: var(--red-tint); color: var(--red-ink); }
+.clist { display: grid; gap: 6px; }
+details.addc > summary { cursor: pointer; font-weight: 800; list-style: none; }
+details.addc > summary::-webkit-details-marker { display: none; }
+.addc form { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; align-items: end; margin-top: 12px; }
+.extra { display: flex; justify-content: space-between; gap: 10px; font-size: 13.5px; border-bottom: 1px solid var(--line); padding-block: 6px; }
+
+/* Proceso */
+.guide { display: grid; gap: 14px; }
+.flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.flow .card .n { width: 30px; height: 30px; border-radius: 50%; background: var(--red); color: #fff; display: grid; place-items: center; font-weight: 800; }
+ul.l, ol.l { margin: 0; padding-left: 20px; display: grid; gap: 5px; color: var(--soft); font-size: 14.5px; }
+ul.l b, ol.l b { color: var(--ink); }
+.card.dark ul.l, .card.dark ol.l, .card.dark ul.l b, .card.dark ol.l b { color: #e6e6e6; }
+li::marker { color: var(--red); }
+.say { background: var(--chip); border-radius: 10px; padding: 9px 12px; font-size: 14px; font-weight: 600; overflow-wrap: anywhere; }
+.card.sand .say { background: var(--card); }
+.say .cpy { all: unset; cursor: pointer; float: right; margin: -2px -4px 4px 10px; font: 500 10.5px/1 var(--f-mono); text-transform: uppercase; letter-spacing: .04em; padding: 6px 8px; border-radius: 8px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); color: var(--ink); }
+.say .cpy:focus-visible { outline: 3px solid var(--red); }
+.say small { display: block; font-weight: 500; color: var(--soft); font-size: 12.5px; margin-bottom: 2px; }
+.tw { overflow-x: auto; }
+.ctab { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 480px; }
+.ctab th { text-align: left; font: 500 11px/1.2 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--soft); padding: 8px 10px; background: var(--chip); }
+.ctab td { padding: 9px 10px; border-top: 1px solid var(--line); vertical-align: top; }
+.conf { font: 700 11px/1 var(--f-mono); color: var(--red-ink); white-space: nowrap; }
+
+@media (max-width: 980px) {
+  .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .add form { grid-template-columns: 1fr 1fr; }
+  .addc form { grid-template-columns: 1fr 1fr; }
+  .flow { grid-template-columns: 1fr 1fr; }
+  .nv-prices { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .kpis, .fields { grid-template-columns: 1fr 1fr; }
+  .add form, .addc form, .grid2, .flow, .launch .lrow { grid-template-columns: 1fr; }
+  .add .two { grid-column: auto; }
+  .nv-prices { grid-template-columns: 1fr 1fr; }
+  .crow { grid-template-columns: minmax(0, 1fr) auto; }
+  .crow .hm { display: none; }
+  .crow .mo { display: inline; }
+  .task { grid-template-columns: 10px minmax(0, 1fr); }
+  .task .btn { grid-column: 2; justify-self: start; }
+  .brand b { font-size: 21px; }
+}
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><span class="label">Elias · @eliasengquist_</span><b>Leads y clientes</b></div>
+    <nav class="tabs" role="tablist" aria-label="Vistas">
+      <button class="tab" role="tab" aria-selected="true" data-view="hoy">Hoy</button>
+      <button class="tab" role="tab" aria-selected="false" data-view="embudo">Embudo</button>
+      <button class="tab" role="tab" aria-selected="false" data-view="clientes">Clientes</button>
+      <button class="tab" role="tab" aria-selected="false" data-view="guion">Proceso</button>
+    </nav>
+    <div class="langs" role="group" aria-label="Idioma">
+      <button class="lf" data-lang="todos" aria-pressed="true">Todos</button>
+      <button class="lf" data-lang="es" aria-pressed="false">Español · €</button>
+      <button class="lf" data-lang="en" aria-pressed="false">Inglés · $</button>
+    </div>
+    <span class="status" id="status" aria-live="polite">Conectando con la base de datos…</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card add" id="addCard" aria-labelledby="h-add">
+    <h2 id="h-add">Nuevo lead</h2>
+    <form id="addForm" autocomplete="off">
+      <label class="f">Instagram<input id="n-ig" placeholder="@usuario"></label>
+      <label class="f">Nombre<input id="n-nombre" required placeholder="Nombre"></label>
+      <label class="f">De dónde viene<select id="n-origen"></select></label>
+      <label class="f">WhatsApp (opcional)<input id="n-tel" inputmode="tel" placeholder="+34 …"></label>
+      <div class="f full"><span class="label" style="margin-bottom:4px">Idioma</span>
+        <div class="entrada" role="radiogroup" aria-label="Idioma del lead">
+          <label><input type="radio" name="idioma" value="es" checked> Español · precios en €</label>
+          <label><input type="radio" name="idioma" value="en"> Inglés · precios en $</label>
+        </div>
+        <span class="clase-hint" id="n-hint" aria-live="polite"></span>
+      </div>
+      <label class="f two">Qué quiere o lo que contó<input id="n-obj" placeholder="Ej.: 3 años entrenando, banca parada en 80 kg, quiere más brazo"></label>
+      <label class="f">Tiempo entrenando<input id="n-anos" placeholder="Ej.: 2 años"></label>
+      <button class="btn" type="submit" id="addBtn">Añadir lead</button>
+    </form>
+    <p class="soft" id="addNote" aria-live="polite" style="font-size:13px"></p>
+  </section>
+
+  <section class="view" id="view-hoy" aria-labelledby="h-hoy">
+    <div class="card launch" id="launchCard"></div>
+    <div class="kpis" id="kpis"></div>
+    <h2 id="h-hoy" style="margin-bottom:10px">Qué toca hoy</h2>
+    <div class="tasks" id="todayList"><p class="empty">Cargando…</p></div>
+    <div class="card sand" style="margin-top:18px">
+      <span class="label">Cada día</span>
+      <h3>Un DM a cada comentario con palabra clave, responder a todos y seguimiento a los que no contestan.</h3>
+      <ul class="l">
+        <li><b>Comentarios:</b> en cuanto comenta, DM con la clase que toca y una pregunta. Cada uno se apunta aquí con su @.</li>
+        <li><b>Historias:</b> 1–3 de «detrás de entrenar a otros» (planificando, corrigiendo, revisando un vídeo). Sin inventar clientes.</li>
+        <li><b>Seguimiento:</b> 24 h sin respuesta, «¿pudiste ver la clase?». 48 h después, el último mensaje.</li>
+        <li><b>Nunca precios por DM.</b> El objetivo es que llegue a la llamada.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="view" id="view-embudo" hidden aria-labelledby="h-emb">
+    <h2 id="h-emb" style="margin-bottom:10px">Embudo</h2>
+    <div class="board" id="board"></div>
+  </section>
+
+  <section class="view" id="view-clientes" hidden aria-labelledby="h-cli">
+    <div class="card nivel" id="nivelCard" style="margin-bottom:16px"></div>
+    <div class="kpis" id="ckpis"></div>
+    <div class="card sand" style="margin-bottom:16px">
+      <details class="addc">
+        <summary>+ Añadir un cliente que ya tenías</summary>
+        <form id="addCli" autocomplete="off">
+          <label class="f">Nombre<input id="c-nombre" required placeholder="Nombre"></label>
+          <label class="f">Idioma<select id="c-idioma"><option value="es">Español · €</option><option value="en">Inglés · $</option></select></label>
+          <label class="f">Plan<select id="c-plan"></select></label>
+          <label class="f">Lo que paga<input id="c-imp" inputmode="decimal" placeholder="Ej.: 490"></label>
+          <label class="f">Fecha de alta<input id="c-alta" type="date" required></label>
+          <button class="btn" type="submit" id="c-btn">Añadir cliente</button>
+        </form>
+        <p class="soft" style="font-size:13px;margin-top:8px">Los clientes que ya tenías no cuentan para las plazas de lanzamiento ni para el tramo de precios.</p>
+        <p class="soft" id="c-note" aria-live="polite" style="font-size:13px"></p>
+      </details>
+    </div>
+    <h2 id="h-cli" style="margin-bottom:10px">Clientes</h2>
+    <div class="clist" id="clist"></div>
+    <p class="soft" style="font-size:13px;margin-top:12px"><b>Vida media</b> = media del tiempo entre el alta y la baja de los clientes que se han ido. <b>Facturado</b> va por separado en euros (mercado español) y en dólares (mercado inglés), con la primera venta y todo lo que viene después (segundos pagos, renovaciones, paso de mensual a trimestre).</p>
+  </section>
+
+  <section class="view" id="view-guion" hidden aria-labelledby="h-guion">
+    <div class="guide">
+      <div>
+        <span class="label">Proceso completo</span>
+        <h2 id="h-guion" style="margin-top:6px">De un comentario a una llamada con Elias.</h2>
+        <p class="soft" style="margin-top:6px"><b>A quién buscamos:</b> chicos que ya entrenan y quieren ganar músculo y fuerza de verdad, y que se note. Dispuestos a apuntar sus pesos, seguir el plan y ser constantes. Dos mercados: español (euros) e inglés (dólares).</p>
+      </div>
+      <div class="flow">
+        <article class="card"><span class="n">1</span><h3>DM con la clase</h3><ul class="l"><li>A cada comentario con palabra clave, la clase en Loom que toca.</li><li>Y una pregunta: cuánto lleva entrenando.</li></ul></article>
+        <article class="card"><span class="n">2</span><h3>Conversación</h3><ul class="l"><li>Situación, objetivo y qué le frena. Mensajes cortos, uno a uno.</li><li>Sin precios por DM.</li></ul></article>
+        <article class="card"><span class="n">3</span><h3>Llamada en Calendly</h3><ul class="l"><li>Videollamada gratis de 30 min con Elias.</li><li>Antes: recordatorio y «¿has visto la clase?».</li></ul></article>
+        <article class="card"><span class="n">4</span><h3>Cierre y pago</h3><ul class="l"><li>Año → semestre → trimestre. Se recomienda el trimestre como mínimo.</li><li>Pago por Stripe.</li></ul></article>
+      </div>
+
+      <div class="grid2">
+        <article class="card">
+          <span class="label">Calendly</span>
+          <h3>Un enlace por idioma</h3>
+          <p class="say"><small>Español</small>https://calendly.com/eliasengquistbusiness/30min</p>
+          <p class="say"><small>Inglés</small>https://calendly.com/eliasengquistbusiness/30-minute-meeting-clone</p>
+        </article>
+        <article class="card">
+          <span class="label">Qué clase va con cada palabra</span>
+          <div class="tw"><table class="ctab">
+            <thead><tr><th>Palabra</th><th>Qué se manda</th></tr></thead>
+            <tbody>
+              <tr><td><b>SOBRECARGA</b></td><td>Clase A (sobrecarga)</td></tr>
+              <tr><td><b>PLAN</b></td><td>Clase B (temporadas de fuerza y músculo)</td></tr>
+              <tr><td><b>BRAZOS</b></td><td>Clase A, hasta que esté grabada la clase corta de brazos</td></tr>
+              <tr><td><b>OVERLOAD</b></td><td>Clase de sobrecarga en inglés</td></tr>
+              <tr><td><b>PLAN en inglés</b></td><td>Clase de sobrecarga en inglés, hasta que exista la Clase B en inglés. Se responde en el idioma del comentario</td></tr>
+              <tr><td><b>RETO / FREE</b></td><td>Sin clase: flujo del vídeo «llevo gratis a uno»</td></tr>
+              <tr><td><b>COACH</b></td><td>Sin clase: «¿cuánto llevas entrenando y qué quieres conseguir?»</td></tr>
+            </tbody>
+          </table></div>
+        </article>
+      </div>
+
+      <div class="grid2">
+        <article class="card">
+          <span class="label">Flujo del setter · español</span>
+          <p class="say"><small>1 · Respuesta al comentario</small>¡Buenas! Te paso lo prometido 👇 [enlace a la clase en Loom]</p>
+          <p class="say"><small>1 · Y la pregunta</small>Una pregunta para orientarte mejor: ¿cuánto tiempo llevas entrenando?</p>
+          <p class="say"><small>2 · Situación</small>¿Y ahora mismo cómo vas? ¿Sigues progresando o llevas tiempo con los mismos pesos?</p>
+          <p class="say"><small>3 · Objetivo</small>¿Qué te gustaría conseguir en los próximos meses? ¿Más fuerza, más músculo, las dos?</p>
+          <p class="say"><small>4 · Obstáculo</small>¿Qué crees que te está frenando?</p>
+          <p class="say"><small>5 · Puente a la llamada</small>Tiene solución y es justo lo que trabaja Elias. Esta semana abre 5 plazas a precio de lanzamiento. ¿Te va bien una videollamada gratis de 30 min con él para ver tu caso? Aquí eliges hora: https://calendly.com/eliasengquistbusiness/30min</p>
+          <p class="say"><small>Si reserva</small>Perfecto, apuntado. Antes de la llamada mira la clase si no la has visto: [Loom]. Elias ya tendrá tu caso.</p>
+          <p class="say"><small>Si dice que ahora no puede pagar un coaching</small>Te entiendo. Hay opciones para empezar con menos, incluso mes a mes y sin permanencia. En la llamada Elias te explica cuál te encaja.</p>
+        </article>
+        <article class="card">
+          <span class="label">Setter flow · English</span>
+          <p class="say"><small>1 · Reply to the comment</small>Hey! Here's what I promised 👇 [Loom class link]</p>
+          <p class="say"><small>1 · And the question</small>Quick question so I can point you the right way: how long have you been training?</p>
+          <p class="say"><small>2 · Where they are now</small>And how's it going right now? Still making progress, or stuck on the same weights for a while?</p>
+          <p class="say"><small>3 · Goal</small>What do you want out of the next few months? More strength, more size, both?</p>
+          <p class="say"><small>4 · What's in the way</small>What do you think is holding you back?</p>
+          <p class="say"><small>5 · Bridge to the call</small>That's fixable, and it's exactly what Elias works on with his clients. He's opening 5 spots at launch pricing this week. Want to jump on a free 30-min video call with him to look at your case? Grab a time here: https://calendly.com/eliasengquistbusiness/30-minute-meeting-clone</p>
+          <p class="say"><small>If they book</small>Perfect, you're booked. Watch the class before the call if you haven't yet: [Loom]. Elias will already have your case.</p>
+          <p class="say"><small>If they can't afford coaching right now</small>Totally get it. There are ways to start smaller, even month to month with no commitment. Elias will walk you through what fits on the call.</p>
+        </article>
+      </div>
+
+      <article class="card sand">
+        <span class="label">En la llamada · precios del tramo actual</span>
+        <h3>Se empieza siempre por arriba: año → semestre → trimestre. Se recomienda el trimestre como mínimo.</h3>
+        <p class="soft" style="font-size:14px">Solo si hay una objeción real de precio se baja, en este orden y sin saltarse pasos:</p>
+        <div class="tw" id="ladder"></div>
+        <p class="soft" style="font-size:13.5px">El mensual nunca se enseña el primero ni como descuento para cerrar antes. No lleva análisis técnico ni dudas diarias por WhatsApp ni llamada mensual <span class="conf">[confirmar]</span>. Pago por <b>Stripe</b>: un enlace por plan; los pagos fraccionados, como suscripción o 2 cobros.</p>
+      </article>
+
+      <div class="grid2">
+        <article class="card dark">
+          <span class="label">La garantía · confirmada</span>
+          <h3>Solo para trimestre o más</h3>
+          <p class="soft" style="font-size:14.5px">Si en 3 meses hace su parte (entrena los días acordados, apunta sus series y manda la revisión semanal) y sus marcas en los básicos no suben, Elias le sigue llevando un mes más gratis. El mensual no lleva garantía <span class="conf">[confirmar]</span>.</p>
+          <p class="say" style="color:#0d0d0d;background:#ececea">Si en 3 meses haces tu parte (entrenas los días acordados, apuntas tus series y mandas la revisión semanal) y tus marcas en los básicos no suben, te sigo entrenando un mes más gratis.</p>
+          <p class="say" style="color:#0d0d0d;background:#ececea">If over 3 months you do your part (train the agreed days, log your sets and send your weekly check-in) and your numbers on the big lifts don't go up, I'll coach you one more month for free.</p>
+        </article>
+        <article class="card">
+          <span class="label">Qué lleva cada plan</span>
+          <div class="tw"><table class="ctab">
+            <thead><tr><th></th><th>Trimestre · Semestre · Año</th><th>Mensual</th></tr></thead>
+            <tbody>
+              <tr><td>Método completo en la app</td><td>Sí</td><td>Sí</td></tr>
+              <tr><td>Revisión semanal</td><td>Sí</td><td>Sí</td></tr>
+              <tr><td>Análisis técnico diario por WhatsApp</td><td>Sí</td><td>No</td></tr>
+              <tr><td>Dudas a diario por WhatsApp</td><td>Sí</td><td>No</td></tr>
+              <tr><td>Llamada de control mensual</td><td>Sí</td><td>No <span class="conf">[confirmar]</span></td></tr>
+              <tr><td>Garantía</td><td>Sí</td><td>No <span class="conf">[confirmar]</span></td></tr>
+            </tbody>
+          </table></div>
+          <p class="soft" style="font-size:13px">WhatsApp: vídeos de lunes a sábado, respuesta en menos de 24 h, hasta 3 vídeos al día por cliente <span class="conf">[confirmar]</span>.</p>
+        </article>
+      </div>
+
+      <article class="card">
+        <span class="label">Semana de lanzamiento · lunes 28 dic – domingo 3 ene</span>
+        <h3>5 plazas en español y 5 en inglés a precio de lanzamiento</h3>
+        <div class="tw"><table class="ctab">
+          <thead><tr><th>Día</th><th>Publicación</th><th>Setter</th></tr></thead>
+          <tbody>
+            <tr><td><b>Lun 28</b></td><td>Green screen SOBRECARGA + encuesta en historias</td><td>Escribe a todos los que votan «sí»</td></tr>
+            <tr><td><b>Mar 29</b></td><td>Yapping «Entrenar duro no basta» (PLAN)</td><td>DM a cada comentario. Reserva llamadas</td></tr>
+            <tr><td><b>Mié 30</b></td><td>Green screen PLAN + green screen EN (OVERLOAD). «Escríbeme COACH»</td><td>DMs y llamadas</td></tr>
+            <tr><td><b>Jue 31</b></td><td>Vídeo «Llevo gratis a uno de los que comenten» (RETO / FREE), por la mañana</td><td>Pasos 1 y 2 del flujo RETO. Nochevieja: nada por la tarde</td></tr>
+            <tr><td><b>Vie 1</b></td><td>Green screen BRAZOS</td><td>Solo respuestas</td></tr>
+            <tr><td><b>Sáb 2</b></td><td>Yapping «Si te aburres, ponte un reto» (COACH)</td><td>RETO cerrado a las 18:00. Por la noche, paso 3 a los no elegidos</td></tr>
+            <tr><td><b>Dom 3</b></td><td>Reel de rol de entrenador</td><td>Seguimiento a todos los que no reservaron o dijeron «lo pienso»</td></tr>
+          </tbody>
+        </table></div>
+        <p class="soft" style="font-size:13.5px">Si viene más gente y encaja, se acepta con las mismas condiciones. Solo se dice cuántas plazas quedan si es verdad. Nunca «agotado» ni «cerrado» si se sigue aceptando.</p>
+      </article>
+
+      <article class="card sand">
+        <span class="label">Reglas que no se saltan</span>
+        <ul class="l">
+          <li><b>Sin precios por DM.</b> El mes a mes solo sale si la persona dice que el dinero es el problema.</li>
+          <li><b>No se vende</b> si hay cualquier señal de trastorno de la conducta alimentaria, si es menor de edad o si hay un problema de salud: «Lo primero es que te vea un profesional de la salud».</li>
+          <li><b>Un «no» claro se respeta</b> a la primera.</li>
+          <li><b>Nada inventado:</b> ni plazas, ni clientes, ni testimonios, ni kilos prometidos.</li>
+          <li><b>Privacidad:</b> en la ficha, solo lo necesario para la venta y el plan. Nada de datos de salud más allá de una lesión que afecte al entrenamiento. Si se comparte algo fuera, sin nombre ni @.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+</main>
+
+<div class="drawer-bg" id="drawerBg" hidden></div>
+<aside class="drawer" id="drawer" hidden aria-label="Ficha del lead"></aside>
+
+<script>
+(function () {
+  var CAL = { es: "https://calendly.com/eliasengquistbusiness/30min", en: "https://calendly.com/eliasengquistbusiness/30-minute-meeting-clone" };
+  var STAGES = [
+    { id: "nuevo", name: "Nuevo" },
+    { id: "conversando", name: "Conversando" },
+    { id: "agendado", name: "Llamada agendada" },
+    { id: "hecha", name: "Llamada hecha" },
+    { id: "cliente", name: "Cliente" },
+    { id: "perdido", name: "Perdido" }
+  ];
+  var ORIGENES = [
+    { v: "Comentó SOBRECARGA", c: "A", lang: "es" },
+    { v: "Comentó PLAN", c: "B", lang: "es" },
+    { v: "Comentó BRAZOS", c: "BRAZOS", lang: "es" },
+    { v: "Comentó OVERLOAD", c: "OVER", lang: "en" },
+    { v: "Comentó PLAN (inglés)", c: "B", lang: "en" },
+    { v: "Comentó RETO / FREE", c: "RETO" },
+    { v: "Escribió COACH", c: "COACH" },
+    { v: "Respuesta a historia o encuesta" },
+    { v: "Nuevo seguidor" },
+    { v: "YouTube" },
+    { v: "Landing o Calendly", c: "CAL" },
+    { v: "WhatsApp directo" },
+    { v: "Recomendación" },
+    { v: "Otro" }
+  ];
+  function origenOf(l) { return ORIGENES.find(function (o) { return o.v === l.origen; }) || {}; }
+  function lang(l) { return l && l.idioma === "en" ? "en" : "es"; }
+
+  /* Qué clase mandar según la palabra clave y el idioma */
+  function claseOf(origen, lg) {
+    var c = (ORIGENES.find(function (o) { return o.v === origen; }) || {}).c;
+    if (c === "RETO") return { t: "Sin clase: flujo " + (lg === "en" ? "FREE" : "RETO") + " (gracias + 2 preguntas). Elias elige el sábado 2 por la noche.", send: false, reto: true };
+    if (c === "COACH") return { t: "Sin clase: pregúntale cuánto lleva entrenando y qué quiere conseguir, y sigue en el paso 2.", send: false };
+    if (c === "CAL") return { t: "Viene de la landing o ya tiene hora: si ha reservado, pásalo a Llamada agendada.", send: false };
+    if (lg === "en") {
+      if (c === "B") return { t: "Clase de sobrecarga en inglés (aún no existe la Clase B en inglés).", send: true, name: "la clase en inglés" };
+      if (c) return { t: "Clase de sobrecarga en inglés (overload).", send: true, name: "la clase en inglés" };
+    } else {
+      if (c === "A" || c === "OVER") return { t: "Clase A (sobrecarga) en Loom.", send: true, name: "la Clase A" };
+      if (c === "B") return { t: "Clase B (temporadas de fuerza y músculo) en Loom.", send: true, name: "la Clase B" };
+      if (c === "BRAZOS") return { t: "Clase A (sobrecarga): la clase corta de brazos aún no está grabada.", send: true, name: "la Clase A" };
+    }
+    return { t: "Si viene por un vídeo con palabra clave, la clase que toque. Si no, empieza por el paso 2.", send: false };
+  }
+
+  /* Mensajes del setter, ES y EN, sacados de la parte 6 */
+  var M = {
+    es: {
+      p1: "¡Buenas! Te paso lo prometido 👇 [enlace a la clase en Loom]",
+      p1b: "Una pregunta para orientarte mejor: ¿cuánto tiempo llevas entrenando?",
+      coach: "¡Buenas! Para ver si encajas: ¿cuánto llevas entrenando y qué quieres conseguir?",
+      reto1: "¡Gracias por apuntarte! 💪 Elias elige el sábado por la noche. Para que tenga tu caso, dos preguntas rápidas:",
+      reto2: "1) ¿Cuánto llevas entrenando y cómo vas ahora: progresas o llevas tiempo igual?\n2) ¿Qué quieres conseguir en los próximos meses?",
+      reto3: "Ya ha elegido. Esta vez no has sido tú, pero por lo que me contaste encajas bien. Elias tiene {X} plazas a precio de lanzamiento. ¿Te va bien una videollamada gratis de 30 min con él para ver tu caso?",
+      reto4: "Aquí eliges hora: " + CAL.es,
+      s2: "¿Y ahora mismo cómo vas? ¿Sigues progresando o llevas tiempo con los mismos pesos?",
+      s3: "¿Qué te gustaría conseguir en los próximos meses? ¿Más fuerza, más músculo, las dos?",
+      s4: "¿Qué crees que te está frenando?",
+      s5: "Tiene solución y es justo lo que trabaja Elias. Esta semana abre 5 plazas a precio de lanzamiento. ¿Te va bien una videollamada gratis de 30 min con él para ver tu caso? Aquí eliges hora: " + CAL.es,
+      f1: "¿Pudiste ver la clase? ¿Qué te pareció?",
+      f3: "Te escribo por última vez: quedan {X} plazas a precio de lanzamiento. Si te interesa, me dices y te paso hora.",
+      llenas: "Las 5 plazas de lanzamiento ya están cogidas. Aun así, si encajas, Elias te puede hacer hueco con las mismas condiciones. ¿Te paso hora para la llamada?",
+      dinero: "Te entiendo. Hay opciones para empezar con menos, incluso mes a mes y sin permanencia. En la llamada Elias te explica cuál te encaja.",
+      noencaja: "Gracias por contármelo. Ahora mismo no es lo que necesitas. Te dejo este vídeo para empezar: [vídeo de YouTube].",
+      reservado: "Perfecto, apuntado. Antes de la llamada mira la clase si no la has visto: [Loom]. Elias ya tendrá tu caso.",
+      recordatorio: "¡Buenas, {n}! Te recuerdo la llamada con Elias {cuando}. ¿Has podido ver la clase? Si no, aquí la tienes: [Loom]",
+      pago: "Perfecto. Te paso el enlace de pago ahora y, en cuanto esté, te mando el cuestionario y empezamos el lunes.",
+      post1: "¡Buenas, {n}! Como quedamos, te escribo. ¿Lo has podido pensar?",
+      post3: "{n}, te escribo por última vez sobre esto. Si quieres empezar, me dices y te paso el enlace. Y si no es el momento, sin problema.",
+      mensual: "Llevas un mes y ya has subido [X]. Si quieres seguir, te paso al trimestre y te descuento el mes que ya pagaste."
+    },
+    en: {
+      p1: "Hey! Here's what I promised 👇 [Loom class link]",
+      p1b: "Quick question so I can point you the right way: how long have you been training?",
+      coach: "Hey! Just to see if it's a fit: how long have you been training, and what are you going for?",
+      reto1: "Thanks for jumping in! 💪 Elias picks on Saturday night. Two quick questions so he has your case:",
+      reto2: "1) How long have you been training, and how's it going: still progressing or stuck?\n2) What do you want out of the next few months?",
+      reto3: "He's made his pick. It wasn't you this time, but from what you told me you're a good fit. Elias has {X} spots at launch pricing. Want a free 30-min video call with him to look at your case?",
+      reto4: "Grab a time here: " + CAL.en,
+      s2: "And how's it going right now? Still making progress, or stuck on the same weights for a while?",
+      s3: "What do you want out of the next few months? More strength, more size, both?",
+      s4: "What do you think is holding you back?",
+      s5: "That's fixable, and it's exactly what Elias works on with his clients. He's opening 5 spots at launch pricing this week. Want to jump on a free 30-min video call with him to look at your case? Grab a time here: " + CAL.en,
+      f1: "Did you get a chance to watch the class? What did you think?",
+      f3: "Last message from me: there are {X} spots left at launch pricing. If you're interested, just say the word and I'll send you a time.",
+      llenas: "The 5 launch spots are taken. If you're a good fit, Elias can still make room on the same terms. Want me to send you a time for the call?",
+      dinero: "Totally get it. There are ways to start smaller, even month to month with no commitment. Elias will walk you through what fits on the call.",
+      noencaja: "Thanks for being upfront with me. Right now this isn't what you need. Here's a video to get you started: [YouTube video].",
+      reservado: "Perfect, you're booked. Watch the class before the call if you haven't yet: [Loom]. Elias will already have your case.",
+      recordatorio: "Hey {n}! Quick reminder about your call with Elias {cuando}. Did you get a chance to watch the class? If not, here it is: [Loom]",
+      pago: "Perfect. I'll send you the payment link now, and once that's done I'll send over the questionnaire and we start Monday.",
+      post1: "Hey {n}! Like we said, I'm checking in. Did you get a chance to think it over?",
+      post3: "{n}, last message from me on this. If you want to get started, just say so and I'll send you the link. And if it's not the right time, no problem.",
+      mensual: "You've been at it a month and you're already up [X]. If you want to keep going, I'll move you to the three months and take off the month you already paid."
+    }
+  };
+  var SETTER = [
+    { k: "s2", t: "Paso 2 · Situación" },
+    { k: "s3", t: "Paso 3 · Objetivo" },
+    { k: "s4", t: "Paso 4 · Obstáculo" },
+    { k: "s5", t: "Paso 5 · Puente a la llamada (Calendly)" }
+  ];
+  var FOLLOW = [
+    { k: "f1", d: 1, t: "mensaje de las 24 h" },
+    { k: "f3", d: 3, t: "último mensaje (48 h después)" }
+  ];
+  var PRE = [
+    { k: "pre_reserva", t: "Mensaje de «apuntado»: que mire la clase antes de la llamada", s: "Nada más reservar" },
+    { k: "pre_recordatorio", t: "Recordatorio el día antes o esa mañana: ¿has visto la clase?", s: "Si no la ha visto, se la vuelves a pasar" },
+    { k: "pre_ficha", t: "Ficha repasada: marcas, objetivo, qué le frena, sus palabras exactas", s: "Las vas a usar en el resumen y en las objeciones" },
+    { k: "pre_stripe", t: "Enlaces de pago de Stripe a mano, en su moneda", s: "Los del tramo de precios actual" }
+  ];
+  var POST = [
+    { k: "post_0", d: 0, t: "Mismo día: si dijo que sí, enlace de Stripe y, al pagar, el cuestionario", s: "Si lo tiene que pensar, deja una hora concreta para mañana" },
+    { k: "post_1", d: 1, t: "Al día siguiente, a la hora acordada: «¿lo has podido pensar?»", s: "Si es el dinero: año en 2 pagos → trimestre → trimestre en 2 pagos → mensual" },
+    { k: "post_3", d: 3, t: "Día 3: último mensaje, sin presión", s: "Un «no» claro se respeta a la primera" }
+  ];
+
+  /* Precios (PROPUESTA, confirmar). Tramo 0: clientes 1–10 · tramo 1: 11–20 (+20 %) · tramo 2: 21–30 (+20 % otra vez) */
+  var P = {
+    es: { ano: [1000, 1200, 1450], ano2: [525, 630, 760], sem: [600, 720, 860], tri: [350, 420, 500], tri2: [175, 210, 250], men: [149, 179, 215] },
+    en: { ano: [1200, 1440, 1730], ano2: [630, 755, 910], sem: [700, 840, 1000], tri: [400, 480, 580], tri2: [200, 240, 290], men: [169, 199, 239] }
+  };
+  var PLANS = [
+    { id: "Año", k: "ano", m: 12 },
+    { id: "Año en 2 pagos", k: "ano2", m: 12, cuotas: 2, segundo: 6 },
+    { id: "Semestre", k: "sem", m: 6 },
+    { id: "Trimestre", k: "tri", m: 3 },
+    { id: "Trimestre en 2 pagos", k: "tri2", m: 3, cuotas: 2, segundo: 1.5 },
+    { id: "Mensual", k: "men", m: 1 }
+  ];
+  var TRAMOS = ["Clientes 1–10 · lanzamiento", "Clientes 11–20 · +20 %", "Clientes 21–30 · +20 % otra vez"];
+  var PLAZAS = 5;
+  var EXTRA_TIPOS = ["Segundo pago", "Renovación", "Paso de mensual a trimestre", "Ampliación a semestre o año", "Reto con Elias (extra)", "Otro"];
+  function planOf(id) { return PLANS.find(function (p) { return p.id === id; }); }
+  function cuota(id, lg, t) { var p = planOf(id); return p ? P[lg][p.k][t] : 0; }
+  function priceOf(id, lg, t) { var p = planOf(id); return p ? P[lg][p.k][t] * (p.cuotas || 1) : 0; }
+
+  var db = null, conectando = true, leads = [], openId = null, busy = {}, cfg = { modo: "auto", nivel: 0 }, filtro = "todos";
+  try { var fs = localStorage.getItem("elias-crm-lang"); if (fs === "es" || fs === "en") filtro = fs; } catch (e) {}
+  function $(id) { return document.getElementById(id); }
+  function esc(t) { var d = document.createElement("div"); d.textContent = t == null ? "" : String(t); return d.innerHTML.replace(/"/g, "&quot;").replace(/'/g, "&#39;"); }
+  function now() { return new Date().toISOString(); }
+  function days(iso) { if (!iso) return 0; return Math.floor((Date.now() - new Date(iso).getTime()) / 86400000); }
+  function hours(iso) { if (!iso) return 0; return (Date.now() - new Date(iso).getTime()) / 3600000; }
+  function fmtDate(iso) { if (!iso) return "—"; var d = new Date(String(iso).length === 10 ? iso + "T12:00:00" : iso), o = { day: "numeric", month: "short" }; if (d.getFullYear() !== new Date().getFullYear()) o.year = "numeric"; return d.toLocaleDateString("es-ES", o); }
+  function fmtDT(v) { if (!v) return ""; var d = new Date(v); return d.toLocaleDateString("es-ES", { weekday: "short", day: "numeric", month: "short" }) + " " + d.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" }); }
+  function num(v) { return parseFloat(String(v == null ? "" : v).replace(",", ".")) || 0; }
+  function money(n, lg) {
+    n = Number(n) || 0; var r = Math.round(n * 100) / 100, a = Math.abs(r), dec = Math.round(a * 100) % 100;
+    if (lg === "en") return (r < 0 ? "-" : "") + "$" + Math.floor(a).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + (dec ? "." + String(dec).padStart(2, "0") : "");
+    return (r < 0 ? "-" : "") + Math.floor(a).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".") + (dec ? "," + String(dec).padStart(2, "0") : "") + " €";
+  }
+  function cur(lg) { return lg === "en" ? "$" : "€"; }
+  function today() { var d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+  function altaOf(l) { return l.altaEl || (l.cerradoEl ? l.cerradoEl.slice(0, 10) : today()); }
+  function addMonths(iso, m) { var d = new Date(iso.slice(0, 10) + "T12:00:00"), whole = Math.floor(m); d.setMonth(d.getMonth() + whole); if (m > whole) d.setDate(d.getDate() + Math.round((m - whole) * 30)); return d; }
+  function planM(l) { var p = planOf(l.plan); return p ? p.m : 0; }
+  function finPlan(l) { var m = planM(l) + (l.extras || []).reduce(function (a, e) { return a + num(e.meses); }, 0); return m ? addMonths(altaOf(l), m) : null; }
+  function stayDays(l) { var end = l.estadoCliente === "baja" && l.bajaEl ? new Date(l.bajaEl + "T12:00:00") : new Date(); return Math.max(0, Math.round((end - new Date(altaOf(l) + "T12:00:00")) / 86400000)); }
+  function months(d) { return (d / 30.44).toLocaleString("es-ES", { maximumFractionDigits: 1 }); }
+  function billed(l) { return num(l.importe) + (l.extras || []).reduce(function (a, e) { return a + num(e.importe); }, 0); }
+  function first(n) { return (n || "").split(" ")[0] || ""; }
+  function setStatus(t, err) { var s = $("status"); s.textContent = t; s.className = "status" + (err ? " err" : ""); }
+  function isActive(l) { return l.estadoCliente !== "baja"; }
+  function clients() { return leads.filter(function (l) { return l.etapa === "cliente"; }); }
+  function nuevosClientes() { return clients().filter(function (l) { return l.origen !== "Cliente previo"; }); }
+  function vis(list) { return filtro === "todos" ? list : list.filter(function (l) { return lang(l) === filtro; }); }
+
+  /* Tramo de precios: automático según clientes nuevos cerrados (ES y EN juntos), o fijado a mano */
+  function tramoAuto(n) { return n < 10 ? 0 : (n < 20 ? 1 : 2); }
+  function tramo() { return cfg.modo === "manual" ? Math.max(0, Math.min(2, cfg.nivel | 0)) : tramoAuto(nuevosClientes().length); }
+  function tramoOf(l) { return typeof l.tramo === "number" ? l.tramo : tramo(); }
+  function plazas(lg) { return nuevosClientes().filter(function (l) { return lang(l) === lg; }).length; }
+  function quedan(lg) { return Math.max(0, PLAZAS - plazas(lg)); }
+
+  /* Tareas de cliente */
+  function renewTask(l) {
+    if (!isActive(l)) return null;
+    var f = finPlan(l); if (!f) return null;
+    var left = Math.ceil((f - new Date()) / 86400000), men = l.plan === "Mensual";
+    if (left < 0) return { t: "Plan terminado hace " + (-left) + " d: renovar o dar de baja", u: true };
+    if (men && left <= 7) return { t: "Su mes acaba el " + fmtDate(f.toISOString()) + ": ofrecer pasar al trimestre descontando el mes", u: left <= 3 };
+    if (left <= 21) return { t: "Su plan acaba el " + fmtDate(f.toISOString()) + ": ofrecer renovación", u: left <= 7 };
+    return null;
+  }
+  function controlTask(l) {
+    if (!isActive(l) || !l.plan || l.plan === "Mensual") return null;
+    var cs = (l.controles || []).slice().sort();
+    if (!cs.length) return { t: "Llamada de arranque: historial, lesiones, marcas y en qué temporada empieza", u: days(altaOf(l) + "T12:00:00") >= 3 };
+    var due = addMonths(cs[cs.length - 1], 1), left = Math.ceil((due - new Date()) / 86400000);
+    if (left < 0) return { t: "Llamada de control mensual atrasada " + (-left) + " d", u: true };
+    if (left <= 3) return { t: "Llamada de control mensual: " + (left === 0 ? "hoy" : "el " + fmtDate(due.toISOString())), u: left <= 0 };
+    return null;
+  }
+  function pagoTask(l) {
+    var p = planOf(l.plan); if (!isActive(l) || !p || !p.segundo) return null;
+    if ((l.extras || []).some(function (e) { return e.tipo === "Segundo pago"; })) return null;
+    var due = addMonths(altaOf(l), p.segundo), left = Math.ceil((due - new Date()) / 86400000);
+    if (left <= 3) return { t: "Segundo pago (" + money(cuota(l.plan, lang(l), tramoOf(l)), lang(l)) + "): comprobar en Stripe que se ha cobrado y apuntarlo", u: left <= 0 };
+    return null;
+  }
+  function clientTasks(l) { if (l.etapa !== "cliente") return []; return [renewTask(l), controlTask(l), pagoTask(l)].filter(Boolean); }
+
+  /* Siguiente acción del lead */
+  function followDue(l) {
+    var c = l.checks || {}, seg = l.seguimiento || {}, base = l.ultimoContacto || l.creado, d = days(base), reto = claseOf(l.origen, lang(l)).reto;
+    for (var i = FOLLOW.length - 1; i >= 0; i--) {
+      if (reto && FOLLOW[i].k === "f1") continue;
+      if (d >= FOLLOW[i].d && !seg[FOLLOW[i].k]) return { t: "Sin respuesta · " + FOLLOW[i].t, u: true, f: FOLLOW[i] };
+    }
+    if (seg.f3) return { t: "Seguimiento terminado: pasar a Perdido", u: false };
+    return null;
+  }
+  function nextAction(l) {
+    var st = l.etapa || "nuevo", c = l.checks || {}, lg = lang(l), cl = claseOf(l.origen, lg);
+    if (st === "nuevo") {
+      if (!c.paso1) {
+        if (cl.reto) return { t: "Pasos 1 y 2 del flujo " + (lg === "en" ? "FREE" : "RETO") + ": gracias y las 2 preguntas", u: true };
+        if (cl.send) return { t: "Mandar " + cl.name + " por DM y preguntar cuánto lleva entrenando", u: true };
+        return { t: "Primer mensaje: cuánto lleva entrenando y qué quiere conseguir", u: true };
+      }
+      if (cl.reto && !c.reto3 && new Date() >= new Date("2027-01-02T20:00:00")) return { t: "Paso 3 del flujo " + (lg === "en" ? "FREE" : "RETO") + ": ya ha elegido, ofrecer la llamada", u: true };
+      var fd = followDue(l); if (fd) return fd;
+      return { t: "Esperando respuesta (" + days(l.ultimoContacto || l.creado) + " d). Si contesta, pásalo a Conversando", u: false };
+    }
+    if (st === "conversando") {
+      var fd2 = hours(l.ultimoContacto || l.creado) >= 24 ? followDue(l) : null;
+      if (fd2 && fd2.f) return fd2;
+      for (var i = 0; i < SETTER.length; i++) if (!c[SETTER[i].k]) return { t: SETTER[i].t, u: true };
+      if (fd2) return fd2;
+      return { t: "Calendly enviado: esperando que reserve", u: false };
+    }
+    if (st === "agendado") {
+      if (!l.fechaLlamada) return { t: "Apunta el día y la hora de la llamada (Calendly " + lg.toUpperCase() + ")", u: true };
+      var when = new Date(l.fechaLlamada), left = (when - new Date()) / 3600000;
+      if (!c.pre_reserva) return { t: "Mensaje de «apuntado»: que mire la clase antes", u: true };
+      if (left < 0) return { t: "¿Se hizo la llamada? Pásalo a Llamada hecha", u: true };
+      if (left <= 24 && !c.pre_recordatorio) return { t: "Recordatorio de la llamada: ¿has visto la clase?", u: true };
+      if (when.toDateString() === new Date().toDateString() && (!c.pre_ficha || !c.pre_stripe)) return { t: "Hoy es la llamada: repasa su ficha y ten Stripe a mano", u: true };
+      return { t: "Llamada " + fmtDT(l.fechaLlamada), u: false };
+    }
+    if (st === "hecha") {
+      var dc = days(l.llamadaHechaEl);
+      for (var j = 0; j < POST.length; j++) if (dc >= POST[j].d && !c[POST[j].k]) return { t: POST[j].t, u: true };
+      return { t: "Seguimiento hecho: cerrar o pasar a Perdido", u: dc > 4 };
+    }
+    if (st === "cliente") {
+      if (!isActive(l)) return { t: "Baja · estuvo " + months(stayDays(l)) + " meses", u: false, done: true };
+      var ts = clientTasks(l); if (ts.length) return { t: ts[0].t, u: ts[0].u, done: true };
+      return { t: "Cliente activo · " + (l.plan || "plan sin apuntar") + " · " + money(billed(l), lg), u: false, done: true };
+    }
+    return { t: "Perdido" + (l.motivo ? " · " + l.motivo : ""), u: false, done: true };
+  }
+
+  /* Escrituras */
+  async function patch(id, data) {
+    if (!db) return;
+    if (busy[id]) { await busy[id]; }
+    var p = db.collection("leads").doc(id).update(Object.assign({ actualizado: now() }, data));
+    busy[id] = p.catch(function () {});
+    try { await p; } catch (e) { setStatus(e && e.code === "invalid_argument" ? "No tienes permiso para editar" : "No se ha podido guardar", true); }
+  }
+  var cfgBusy = Promise.resolve();
+  function saveCfg(next) {
+    if (!db) { cfg = next; renderAll(); return; }
+    cfgBusy = cfgBusy.then(function () { return db.collection("config").doc("precios").set({ modo: next.modo, nivel: next.nivel, actualizado: now() }); })
+      .catch(function (e) { setStatus(e && e.code === "invalid_argument" ? "No tienes permiso para cambiar precios" : "No se han podido guardar los precios", true); });
+  }
+
+  /* Render */
+  function tagOf(l) { var lg = lang(l); return '<span class="tag ' + lg + '">' + lg.toUpperCase() + '</span>'; }
+  function renderLaunch() {
+    var h = '<div class="nv-top" style="display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:baseline"><div><span class="label">Lanzamiento · semana del lunes 28 de diciembre</span><h3 style="margin-top:4px">5 plazas en español y 5 en inglés a precio de lanzamiento</h3></div></div><div class="lrow">';
+    [["es", "Español · €"], ["en", "Inglés · $"]].forEach(function (x) {
+      var n = plazas(x[0]), bars = ""; for (var i = 0; i < PLAZAS; i++) bars += '<i class="' + (i < n ? "on" : "") + '"></i>';
+      var note = n < PLAZAS ? "Quedan " + (PLAZAS - n) + ". Solo se dice si es el número real." : "Plazas anunciadas cubiertas" + (n > PLAZAS ? " · " + (n - PLAZAS) + " más con las mismas condiciones" : "") + ". Si encaja, se sigue aceptando.";
+      h += '<div class="plaza"><div class="pt"><span class="label">' + x[1] + '</span><b>' + n + '/' + PLAZAS + '</b></div><div class="bar" aria-hidden="true">' + bars + '</div><span class="soft" style="font-size:13px;font-weight:600">' + esc(note) + '</span></div>';
+    });
+    h += '</div><p class="soft" style="font-size:12.5px">Cuentan los clientes nuevos de cada idioma, mensuales incluidos <span class="conf">[confirmar]</span>. Nunca se dice «agotado» si se sigue aceptando.</p>';
+    $("launchCard").innerHTML = h;
+  }
+  function renderKpis() {
+    var L = vis(leads), c = function (s) { return L.filter(function (l) { return (l.etapa || "nuevo") === s; }).length; };
+    var week = L.filter(function (l) { return days(l.creado) < 7; }).length;
+    var pend = L.filter(function (l) { var a = nextAction(l); return a.u && !a.done; }).length;
+    var act = vis(clients()).filter(isActive).length;
+    var data = [[week, "Leads nuevos (7 días)"], [c("nuevo") + c("conversando"), "En DM, sin llamada"], [c("agendado"), "Llamadas agendadas"], [c("hecha"), "En seguimiento tras la llamada"], [act, "Clientes activos"], [pend, "Tareas urgentes", true]];
+    $("kpis").innerHTML = data.map(function (d) { return '<div class="kpi' + (d[2] && d[0] ? " hot" : "") + '"><b>' + d[0] + '</b><span>' + esc(d[1]) + '</span></div>'; }).join("");
+  }
+  function renderToday() {
+    var items = [];
+    vis(leads).forEach(function (l) {
+      var st = l.etapa || "nuevo";
+      if (st === "perdido") return;
+      if (st === "cliente") { clientTasks(l).forEach(function (t) { items.push({ l: l, a: t, cli: true }); }); return; }
+      items.push({ l: l, a: nextAction(l) });
+    });
+    items.sort(function (x, y) { return (y.a.u ? 1 : 0) - (x.a.u ? 1 : 0); });
+    var box = $("todayList");
+    if (!items.length) { box.innerHTML = '<p class="empty">' + (db ? "No hay nada pendiente. Cada persona que comente una palabra clave o escriba, apúntala arriba con su @." : conectando ? "Cargando…" : "Sin conexión con la base de datos. El CRM necesita abrirse desde claude.ai con una cuenta con acceso. La pestaña «Proceso» funciona igualmente.") + '</p>'; return; }
+    box.innerHTML = "";
+    items.forEach(function (o) {
+      var el = document.createElement("div"); el.className = "task" + (o.a.u ? " urgent" : "") + (o.cli ? " cli" : "");
+      el.innerHTML = '<span class="dot" aria-hidden="true"></span><div><b>' + tagOf(o.l) + ' ' + esc(o.l.nombre) + '</b><span class="t">' + esc(o.a.t) + (o.l.ig ? ' · ' + esc(o.l.ig) : '') + '</span></div><button type="button" class="btn small ghost">Abrir</button>';
+      el.querySelector("button").addEventListener("click", function () { openLead(o.l.id); });
+      box.appendChild(el);
+    });
+  }
+  function renderBoard() {
+    var b = $("board"); b.innerHTML = "";
+    STAGES.forEach(function (s) {
+      var items = vis(leads).filter(function (l) { return (l.etapa || "nuevo") === s.id; });
+      var col = document.createElement("div"); col.className = "col";
+      col.innerHTML = '<div class="col-h"><b>' + esc(s.name) + '</b><span>' + items.length + '</span></div>' + (items.length ? '' : '<p class="empty">Vacío</p>');
+      items.forEach(function (l) {
+        var a = nextAction(l), card = document.createElement("button");
+        card.type = "button"; card.className = "lead" + (a.u ? " warn" : "");
+        card.innerHTML = '<b>' + tagOf(l) + ' ' + esc(l.nombre) + '</b><span class="meta">' + esc(l.origen || "") + ' · ' + fmtDate(l.creado) + '</span><span class="next">' + esc(a.t) + '</span>';
+        card.addEventListener("click", function () { openLead(l.id); });
+        col.appendChild(card);
+      });
+      b.appendChild(col);
+    });
+  }
+  function renderClients() {
+    var cl = vis(clients()), act = cl.filter(isActive), gone = cl.filter(function (l) { return !isActive(l); });
+    var n = new Date(), mStart = new Date(n.getFullYear(), n.getMonth(), 1), ym = today().slice(0, 7);
+    var altasMes = cl.filter(function (l) { return altaOf(l).slice(0, 7) === ym; }).length;
+    var bajasMes = gone.filter(function (l) { return (l.bajaEl || "").slice(0, 7) === ym; }).length;
+    var inicioMes = cl.filter(function (l) { return new Date(altaOf(l) + "T12:00:00") < mStart && (isActive(l) || !l.bajaEl || new Date(l.bajaEl + "T12:00:00") >= mStart); }).length;
+    var vida = gone.length ? gone.reduce(function (a, l) { return a + stayDays(l); }, 0) / gone.length : null;
+    function sum(lg) { var xs = cl.filter(function (l) { return lang(l) === lg; }); return { t: xs.reduce(function (a, l) { return a + billed(l); }, 0), n: xs.length }; }
+    var es = sum("es"), en = sum("en");
+    var data = [
+      [act.length, "Clientes activos"],
+      [altasMes, "Altas este mes"],
+      [bajasMes, "Bajas este mes" + (inicioMes ? " · " + Math.round(bajasMes / inicioMes * 100) + " % abandono" : "")],
+      [vida == null ? "—" : months(vida) + " m", vida == null ? "Vida media (aún sin bajas)" : "Vida media · " + gone.length + " baja" + (gone.length > 1 ? "s" : "")]
+    ];
+    if (filtro !== "en") data.push([money(es.t, "es"), "Facturado en € · " + (es.n ? money(es.t / es.n, "es") + " por cliente" : "sin clientes")]);
+    if (filtro !== "es") data.push([money(en.t, "en"), "Facturado en $ · " + (en.n ? money(en.t / en.n, "en") + " por cliente" : "sin clientes")]);
+    $("ckpis").innerHTML = data.map(function (d) { return '<div class="kpi"><b>' + esc(d[0]) + '</b><span>' + esc(d[1]) + '</span></div>'; }).join("");
+    var box = $("clist");
+    if (!cl.length) { box.innerHTML = '<p class="empty">' + (db || conectando ? "Todavía no hay clientes. Cuando uno cierre, pásalo a «Cliente» o añade arriba los que ya tenías." : "Sin conexión con la base de datos: aquí saldrán los clientes al abrir el CRM desde claude.ai.") + '</p>'; return; }
+    var sorted = act.slice().sort(function (a, b) { return (finPlan(a) || 0) - (finPlan(b) || 0); }).concat(gone);
+    box.innerHTML = '<div class="crow head" aria-hidden="true"><span>Cliente</span><span class="hm">Alta</span><span class="hm">Fin del plan</span><span class="hm">Próxima llamada</span><span class="hm">Facturado</span><span>Estado</span></div>';
+    sorted.forEach(function (l) {
+      var f = finPlan(l), ts = clientTasks(l), b = document.createElement("button"), lg = lang(l);
+      var cs = (l.controles || []).slice().sort(), prox = l.plan === "Mensual" ? "No incluye" : (cs.length ? fmtDate(addMonths(cs[cs.length - 1], 1).toISOString()) : "Arranque");
+      b.type = "button"; b.className = "crow";
+      var pill = !isActive(l) ? '<span class="pill baja">Baja</span>' : (ts.length ? '<span class="pill warn">' + (ts.some(function (t) { return t.u; }) ? "Toca hoy" : "Pronto") + '</span>' : '<span class="pill">Activo</span>');
+      b.innerHTML = '<span><b>' + tagOf(l) + ' ' + esc(l.nombre) + '</b><small>' + esc(l.plan || "Plan sin apuntar") + '<span class="mo"> · ' + months(stayDays(l)) + ' m · ' + money(billed(l), lg) + '</span></small></span><span class="hm num">' + fmtDate(altaOf(l)) + '</span><span class="hm num">' + (isActive(l) ? (f ? fmtDate(f.toISOString()) : "—") : "Baja " + fmtDate(l.bajaEl)) + '</span><span class="hm num">' + (isActive(l) ? esc(prox) : "—") + '</span><span class="hm num">' + money(billed(l), lg) + '</span>' + pill;
+      b.addEventListener("click", function () { openLead(l.id); });
+      box.appendChild(b);
+    });
+  }
+  function renderNivel() {
+    var t = tramo(), n = nuevosClientes().length, auto = cfg.modo !== "manual", box = $("nivelCard");
+    var dots = ""; for (var i = 0; i <= 2; i++) dots += '<i class="' + (i <= t ? "on" : "") + '"></i>';
+    var langs = filtro === "todos" ? ["es", "en"] : [filtro];
+    var cards = "";
+    langs.forEach(function (lg) {
+      [["Año", ""], ["Año en 2 pagos", "2 × " + money(cuota("Año en 2 pagos", lg, t), lg)], ["Semestre", ""], ["Trimestre", "El que se recomienda", true], ["Trimestre en 2 pagos", "2 × " + money(cuota("Trimestre en 2 pagos", lg, t), lg)], ["Mensual", "Último escalón"]].forEach(function (p) {
+        cards += '<div class="' + (p[2] ? "star" : "") + '"><span>' + (langs.length > 1 ? lg.toUpperCase() + ' · ' : '') + esc(p[0]) + '</span><b>' + money(priceOf(p[0], lg, t), lg) + '</b><span>' + esc(p[1]) + '</span></div>';
+      });
+    });
+    var nextAt = t === 0 ? 10 : (t === 1 ? 20 : null);
+    box.innerHTML = '<div class="nv-top"><div><span class="label">Precios actuales · propuesta, confirmar</span><h3>Tramo ' + (t + 1) + ' de 3: ' + esc(TRAMOS[t]) + '</h3></div><div class="nv-dots" aria-hidden="true">' + dots + '</div></div>' +
+      '<div class="nv-prices">' + cards + '</div>' +
+      '<p class="soft" style="font-size:13.5px"><b>Clientes nuevos cerrados:</b> ' + n + ' (español e inglés juntos). ' + (auto ? (nextAt ? 'Con el cliente nº ' + (nextAt + 1) + ' se pasa solo al tramo ' + (t + 2) + '.' : 'Último tramo de la escalera.') : '<b>Tramo fijado a mano.</b> Por los clientes cerrados tocaría el tramo ' + (tramoAuto(n) + 1) + '.') + ' Cada cliente guarda el tramo con el que cerró. Los clientes que ya tenías no cuentan.</p>' +
+      '<div class="line"><div class="seg" role="group" aria-label="Cómo se elige el tramo"><button type="button" data-modo="auto" aria-pressed="' + auto + '">Automático</button>' + [0, 1, 2].map(function (k) { return '<button type="button" data-fijo="' + k + '" aria-pressed="' + (!auto && t === k) + '">Fijar tramo ' + (k + 1) + '</button>'; }).join("") + '</div></div>';
+    box.querySelector("[data-modo]").addEventListener("click", function () { saveCfg({ modo: "auto", nivel: tramoAuto(n) }); });
+    box.querySelectorAll("[data-fijo]").forEach(function (b) { b.addEventListener("click", function () { saveCfg({ modo: "manual", nivel: +b.dataset.fijo }); }); });
+  }
+  function renderLadder() {
+    var t = tramo(), rows = [
+      ["Presentar", "Año", "Año"], ["", "Semestre", "Semestre"], ["", "Trimestre (el que se recomienda)", "Trimestre"],
+      ["1 · Si le interesa el año", "Año en 2 pagos", "Año en 2 pagos"], ["2 · Si el año no", "Trimestre", "Trimestre"],
+      ["3 · Si es pagarlo de golpe", "Trimestre en 2 pagos", "Trimestre en 2 pagos"], ["4 · Solo si aun así no llega", "Mensual", "Mensual"]
+    ];
+    function cell(id, lg) { var p = planOf(id); return p.cuotas ? "2 × " + money(cuota(id, lg, t), lg) : money(priceOf(id, lg, t), lg) + (id === "Mensual" ? " / mes" : ""); }
+    $("ladder").innerHTML = '<table class="ctab"><thead><tr><th>Cuándo</th><th>Plan</th><th>Español</th><th>Inglés</th></tr></thead><tbody>' + rows.map(function (r) {
+      return '<tr><td>' + esc(r[0]) + '</td><td><b>' + esc(r[1]) + '</b></td><td>' + cell(r[2], "es") + '</td><td>' + cell(r[2], "en") + '</td></tr>';
+    }).join("") + '</tbody></table><p class="soft" style="font-size:12.5px;margin-top:6px">Tramo ' + (t + 1) + ': ' + esc(TRAMOS[t]) + '. Semestre en dólares <span class="conf">[confirmar]</span>.</p>';
+  }
+  function renderAll() { renderLaunch(); renderKpis(); renderToday(); renderBoard(); renderNivel(); renderLadder(); renderClients(); if (openId) renderDrawer(); }
+
+  /* Ficha */
+  function openLead(id) { openId = id; $("drawer").hidden = false; $("drawerBg").hidden = false; renderDrawer(); }
+  function closeLead() { openId = null; $("drawer").hidden = true; $("drawerBg").hidden = true; }
+  $("drawerBg").addEventListener("click", closeLead);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && openId) closeLead(); });
+
+  function msgBox(title, text, extra) { return '<div class="msg"><div class="row"><b>' + esc(title) + '</b>' + (extra || '') + '</div><p>' + esc(text).replace(/\n/g, "<br>") + '</p><button type="button" class="btn small ghost" data-copy="' + esc(text) + '" style="justify-self:start">Copiar</button></div>'; }
+  function chk(k, t, s, c) { return '<label><input type="checkbox" data-chk="' + k + '"' + (c[k] ? " checked" : "") + '><span>' + esc(t) + (s ? '<small>' + esc(s) + '</small>' : '') + '</span></label>'; }
+  function fillX(text, lg) { var q = quedan(lg); return text.replace("{X}", q ? String(q) : "[X]"); }
+
+  function renderDrawer() {
+    var l = leads.find(function (x) { return x.id === openId; });
+    var d = $("drawer");
+    if (!l) { closeLead(); return; }
+    var st = l.etapa || "nuevo", a = nextAction(l), c = l.checks || {}, seg = l.seguimiento || {}, lg = lang(l), m = M[lg], cl = claseOf(l.origen, lg), n = first(l.nombre);
+    var h = '<div class="drawer-head"><div><span class="label">' + esc(l.origen || "Lead") + ' · ' + (lg === "en" ? "Inglés · $" : "Español · €") + '</span><h2>' + tagOf(l) + ' ' + esc(l.nombre) + '</h2></div><button type="button" class="btn small ghost" id="dClose">Cerrar</button></div>';
+    h += '<div class="steps" role="group" aria-label="Etapa">' + STAGES.map(function (s) { return '<button type="button" data-stage="' + s.id + '" aria-pressed="' + (s.id === st) + '">' + esc(s.name) + '</button>'; }).join("") + '</div>';
+    h += '<div class="card"><span class="label">Siguiente paso</span><b>' + esc(a.t) + '</b>' + (st === "nuevo" || st === "conversando" ? '<span class="soft" style="font-size:13px"><b>Qué mandar:</b> ' + esc(cl.t) + '</span>' : '') + '</div>';
+    var igh = String(l.ig || "").replace(/^@/, "").trim();
+    if (igh || l.telefono) h += '<div class="line">' + (igh ? '<code>@' + esc(igh) + '</code><a class="btn small" href="https://instagram.com/' + encodeURIComponent(igh) + '" target="_blank" rel="noopener">Abrir Instagram</a>' : '') + (l.telefono ? '<code>' + esc(l.telefono) + '</code><a class="btn small ghost" href="https://wa.me/' + esc(String(l.telefono).replace(/\D/g, "")) + '" target="_blank" rel="noopener">WhatsApp</a>' : '') + '</div>';
+    h += '<div class="card"><div class="fields">' +
+      '<label class="f">Idioma<select data-f="idioma"><option value="es">Español · €</option><option value="en">Inglés · $</option></select></label>' +
+      '<label class="f">De dónde viene<select data-f="origen">' + ORIGENES.map(function (o) { return '<option>' + esc(o.v) + '</option>'; }).join("") + (l.origen === "Cliente previo" ? '<option>Cliente previo</option>' : '') + '</select></label>' +
+      '<label class="f">Instagram<input data-f="ig" value="' + esc(l.ig) + '"></label>' +
+      '<label class="f">WhatsApp<input data-f="telefono" value="' + esc(l.telefono) + '"></label>' +
+      '<label class="f">Tiempo entrenando<input data-f="anos" value="' + esc(l.anos) + '"></label>' +
+      '<label class="f">Marcas ahora<input data-f="marcas" value="' + esc(l.marcas) + '" placeholder="Banca, sentadilla, dominadas…"></label>' +
+      '<label class="f full">Objetivo (sus palabras)<input data-f="objetivo" value="' + esc(l.objetivo) + '"></label>' +
+      '<label class="f full">Qué le frena · su etiqueta (constante, ambicioso…)<input data-f="frena" value="' + esc(l.frena) + '"></label>' +
+      '<label class="f full">Notas<textarea data-f="notas" placeholder="Solo lo necesario. Nada de datos de salud salvo una lesión que afecte al plan.">' + esc(l.notas) + '</textarea></label></div></div>';
+    h += '<div class="card"><div class="line" style="justify-content:space-between"><b>Contactos (' + (l.toques || []).length + ')</b><span class="line"><select id="toqueCanal" style="width:auto"><option>Instagram DM</option><option>Audio</option><option>WhatsApp</option><option>Videollamada</option></select><button type="button" class="btn small" id="addToque">Registrar contacto</button></span></div>' +
+      '<div class="log">' + ((l.toques || []).slice().reverse().map(function (t) { return '<span>' + fmtDT(t.fecha) + ' · ' + esc(t.canal) + '</span>'; }).join("") || '<span>Todavía sin contactos.</span>') + '</div></div>';
+
+    if (st === "nuevo") {
+      h += '<div class="card sand"><span class="label">Primer mensaje</span>';
+      if (cl.reto) {
+        h += msgBox("1 · Gracias", m.reto1) + msgBox("2 · Las 2 preguntas", m.reto2);
+        h += '<div class="check">' + chk("paso1", "Pasos 1 y 2 enviados", "", c) + '</div>';
+        h += msgBox("3 · Después de elegir (sábado 2 por la noche, a los no elegidos)", quedan(lg) ? fillX(m.reto3, lg) : m.llenas) + msgBox("4 · Reservar", m.reto4);
+        h += '<div class="check">' + chk("reto3", "Paso 3 enviado", "", c) + '</div>';
+      } else if ((ORIGENES.find(function (o) { return o.v === l.origen; }) || {}).c === "COACH") {
+        h += msgBox("Si escribe COACH", m.coach) + '<div class="check">' + chk("paso1", "Enviado", "", c) + '</div>';
+      } else {
+        h += '<p class="clase-hint">' + esc(cl.t) + '</p>' + msgBox("1 · Respuesta al comentario", m.p1) + msgBox("1 · La pregunta", m.p1b);
+        h += '<div class="check">' + chk("paso1", cl.send ? "Clase y pregunta enviadas" : "Primer mensaje enviado", "", c) + '</div>';
+      }
+      h += '</div>';
+    }
+    if (st === "conversando") {
+      h += '<div class="card sand"><span class="label">Flujo del setter · mensajes cortos, uno a uno</span>' +
+        SETTER.map(function (s) { return msgBox(s.t, m[s.k], '<label style="display:flex;gap:6px;align-items:center;font-size:13px;font-weight:700"><input type="checkbox" data-chk="' + s.k + '"' + (c[s.k] ? " checked" : "") + ' style="width:auto"> Enviado</label>'); }).join("") +
+        '<p class="soft" style="font-size:13px">Calendly ' + lg.toUpperCase() + ': <a href="' + CAL[lg] + '" target="_blank" rel="noopener">' + esc(CAL[lg]) + '</a></p></div>';
+      h += '<details class="card"><summary style="cursor:pointer;font-weight:800">Otros mensajes (dinero, plazas cogidas, no encaja)</summary>' + msgBox("Si dice que ahora no puede pagar un coaching", m.dinero) + msgBox("Si las 5 plazas ya están cogidas", m.llenas) + msgBox("Si no encaja (principiante total, menor, salud)", m.noencaja) + '</details>';
+    }
+    if (st === "nuevo" || st === "conversando") {
+      h += '<div class="card sand"><span class="label">Si no contesta</span>' + FOLLOW.filter(function (f) { return !(cl.reto && f.k === "f1"); }).map(function (f) {
+        var txt = f.k === "f3" ? (quedan(lg) ? fillX(m.f3, lg) : m.llenas) : m.f1;
+        return msgBox(f.t, txt, '<label style="display:flex;gap:6px;align-items:center;font-size:13px;font-weight:700"><input type="checkbox" data-seg="' + f.k + '"' + (seg[f.k] ? " checked" : "") + ' style="width:auto"> Enviado</label>');
+      }).join("") + '<p class="soft" style="font-size:12.5px">Solo se dice cuántas plazas quedan si es el número real.</p></div>';
+      h += '<div class="line">' + (st === "nuevo" ? '<button type="button" class="btn" data-go="conversando">Ha contestado</button>' : '') + '<button type="button" class="btn' + (st === "nuevo" ? " ghost" : "") + '" data-go="agendado">Ha reservado llamada</button></div>';
+    }
+    if (st === "agendado" || st === "hecha" || (st === "cliente" && l.fechaLlamada)) {
+      h += '<div class="card"><label class="f">Fecha y hora de la llamada (la que salga en Calendly)<input type="datetime-local" data-f="fechaLlamada" value="' + esc(l.fechaLlamada || "") + '"></label></div>';
+    }
+    if (st === "agendado") {
+      var cuando = l.fechaLlamada ? (lg === "en" ? "on " + new Date(l.fechaLlamada).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" }) + " at " + new Date(l.fechaLlamada).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }) : "el " + new Date(l.fechaLlamada).toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long" }) + " a las " + new Date(l.fechaLlamada).toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" })) : (lg === "en" ? "[day and time]" : "[día y hora]");
+      h += '<div class="card sand"><span class="label">Antes de la llamada</span><div class="check">' + PRE.map(function (p) { return chk(p.k, p.t, p.s, c); }).join("") + '</div>' +
+        msgBox("Al reservar", m.reservado) + msgBox("Recordatorio", m.recordatorio.replace("{n}", n).replace("{cuando}", cuando)) + '</div>';
+      h += '<button type="button" class="btn" data-go="hecha" style="justify-self:start">Llamada hecha</button>';
+    }
+    if (st === "hecha") {
+      h += '<div class="card"><label class="f">Plan que le encaja<select data-f="planPropuesto"><option></option>' + PLANS.map(function (p) { return '<option value="' + esc(p.id) + '">' + esc(p.id) + ' · ' + money(priceOf(p.id, lg, tramo()), lg) + '</option>'; }).join("") + '</select></label><label class="f">Qué dijo / objeción<input data-f="objecion" value="' + esc(l.objecion) + '" placeholder="Ej.: lo tiene que hablar con su pareja"></label></div>';
+      h += '<div class="card sand"><span class="label">Después de la llamada · día ' + (days(l.llamadaHechaEl) + 1) + '</span><div class="check">' + POST.map(function (p) { return chk(p.k, p.t, p.s, c); }).join("") + '</div>' +
+        msgBox("Si dice que sí", m.pago) + msgBox("Al día siguiente", m.post1.replace("{n}", n)) + msgBox("Día 3", m.post3.replace("{n}", n)) + '</div>';
+      h += '<div class="line"><button type="button" class="btn" data-go="cliente">Ha pagado</button><button type="button" class="btn ghost" data-go="perdido">No ha cerrado</button></div>';
+    }
+    if (st === "cliente") {
+      var act = isActive(l), fp = finPlan(l), sd = stayDays(l), tr = tramoOf(l), cs = (l.controles || []).slice().sort();
+      h += '<div class="card sand"><span class="label">Cliente · ' + (act ? 'activo' : 'baja') + ' · tramo ' + (tr + 1) + '</span>' +
+        '<p><b>' + (act ? 'Lleva ' : 'Estuvo ') + months(sd) + ' meses</b> (' + sd + ' días)' + (act && fp ? ' · plan hasta el ' + fmtDate(fp.toISOString()) : '') + ' · facturado ' + money(billed(l), lg) + '</p>' +
+        clientTasks(l).map(function (t) { return '<p class="' + (t.u ? "alert" : "ok") + '">' + esc(t.t) + '</p>'; }).join("") +
+        '<div class="fields"><label class="f">Fecha de alta<input type="date" data-f="altaEl" value="' + esc(altaOf(l)) + '"></label>' +
+        '<label class="f">Plan<select data-f="plan" id="dPlan"><option></option>' + PLANS.map(function (p) { return '<option value="' + esc(p.id) + '">' + esc(p.id) + ' · ' + money(priceOf(p.id, lg, tr), lg) + '</option>'; }).join("") + '</select></label>' +
+        '<label class="f">Primer cobro (' + cur(lg) + ')<input data-f="importe" inputmode="decimal" value="' + esc(l.importe) + '"></label>' +
+        '<label class="f">Pago<select data-f="pago"><option></option><option>Stripe · pago único</option><option>Stripe · 2 pagos</option><option>Stripe · mensual</option><option>Otro</option></select></label>' +
+        '<label class="f full">Marcas al empezar (para la garantía)<input data-f="marcasInicio" value="' + esc(l.marcasInicio) + '" placeholder="Banca, sentadilla, peso muerto, dominadas…"></label>' +
+        '<label class="f full">Qué le convenció<input data-f="comoCerro" value="' + esc(l.comoCerro) + '"></label></div>' +
+        (planM(l) >= 3 ? '<p class="soft" style="font-size:13px"><b>Garantía:</b> si en 3 meses hace su parte (entrena los días acordados, apunta sus series y manda la revisión semanal) y sus marcas en los básicos no suben, un mes más gratis.' + (sd >= 85 && act ? ' <b>Toca revisarla ahora.</b>' : '') + '</p>' : (l.plan === "Mensual" ? '<p class="soft" style="font-size:13px">Mensual: sin WhatsApp diario ni llamada mensual. Al acabar el primer mes, ofrecer el trimestre descontando lo pagado <span class="conf">[confirmar]</span>.</p>' + msgBox("Después del primer mes", m.mensual) : '')) + '</div>';
+      if (l.plan !== "Mensual") {
+        h += '<div class="card"><span class="label">Llamadas de control mensual</span>' + (cs.length ? '<div class="log">' + cs.slice().reverse().map(function (x, i) { return '<span>' + fmtDate(x) + (i === cs.length - 1 ? ' · arranque' : '') + '</span>'; }).join("") + '</div>' : '<p class="soft" style="font-size:13.5px">La primera es la de arranque: historial, lesiones, marcas y en qué temporada empieza.</p>') +
+          '<div class="line"><input type="date" id="ctlFecha" value="' + today() + '" style="width:auto"><button type="button" class="btn small" id="ctlAdd">Apuntar llamada hecha</button>' + (cs.length ? '<button type="button" class="linkish" id="ctlUndo">Quitar la última</button>' : '') + '</div></div>';
+      }
+      h += '<div class="card"><span class="label">Más ventas de este cliente</span>' +
+        ((l.extras || []).map(function (e, i) { return '<div class="extra"><span><b>' + esc(e.tipo) + '</b> · ' + fmtDate(e.fecha) + (num(e.meses) ? ' · +' + num(e.meses) + ' meses' : '') + '</span><span>' + money(num(e.importe), lg) + ' <button type="button" class="btn small ghost" data-delx="' + i + '" aria-label="Quitar">×</button></span></div>'; }).join("") || '<p class="soft" style="font-size:13px">Nada todavía. Aquí van el segundo pago, renovaciones y el paso de mensual a trimestre.</p>') +
+        '<div class="fields"><label class="f">Tipo<select id="xTipo">' + EXTRA_TIPOS.map(function (t) { return '<option>' + t + '</option>'; }).join("") + '</select></label><label class="f">Importe (' + cur(lg) + ')<input id="xImp" inputmode="decimal"></label><label class="f">Meses que añade<input id="xMes" inputmode="numeric" placeholder="0"></label><label class="f" style="align-self:end"><button type="button" class="btn small" id="xAdd">Añadir</button></label></div></div>';
+      if (act) {
+        h += '<button type="button" class="btn small ghost" id="bajaBtn" style="justify-self:start">Dar de baja</button><div id="bajaBox" hidden class="card sand"><div class="fields"><label class="f">Fecha de baja<input type="date" id="bajaFecha" value="' + today() + '"></label><label class="f">Motivo<select id="bajaMotivo"><option>Terminó y no renueva</option><option>Ya sabe hacerlo solo</option><option>Precio</option><option>Falta de tiempo</option><option>No ve resultados</option><option>Lesión</option><option>Motivos personales</option><option>Otro</option></select></label></div><div class="line"><button type="button" class="btn small" id="bajaOk">Confirmar baja</button><button type="button" class="btn small ghost" id="bajaNo">Cancelar</button></div></div>';
+      } else {
+        h += '<div class="card"><p><b>Baja el ' + fmtDate(l.bajaEl) + '</b>' + (l.motivoBaja ? ' · ' + esc(l.motivoBaja) : '') + '</p><button type="button" class="btn small ghost" id="reactBtn" style="justify-self:start">Reactivar cliente</button></div>';
+      }
+    }
+    if (st === "perdido") {
+      h += '<div class="card sand"><label class="f">Motivo<select data-f="motivo"><option></option><option>No responde</option><option>Precio</option><option>No es el momento</option><option>Lo consulta con su pareja</option><option>Lo hace solo</option><option>No tiene tiempo</option><option>No encaja (principiante, menor, salud)</option><option>Un no claro</option><option>Otro</option></select></label><p class="soft" style="font-size:13px">Un «no» claro se respeta. Si más adelante escribe, se reabre la ficha.</p></div>';
+    }
+    h += '<p class="soft" style="font-size:12.5px">Creado ' + fmtDate(l.creado) + ' · actualizado ' + fmtDate(l.actualizado) + '</p>';
+    h += '<button type="button" class="btn small ghost" id="delBtn" style="justify-self:start">Borrar ficha</button><div id="delConfirm" hidden class="line"><span class="soft">¿Borrar esta ficha para siempre?</span><button type="button" class="btn small" id="delYes">Sí, borrar</button><button type="button" class="btn small ghost" id="delNo">Cancelar</button></div>';
+    d.innerHTML = h;
+
+    ["plan", "pago", "motivo", "idioma", "origen", "planPropuesto"].forEach(function (k) { var s = d.querySelector('select[data-f="' + k + '"]'); if (s) s.value = k === "idioma" ? lg : (l[k] || ""); });
+    if (st === "cliente") {
+      var dp = $("dPlan"); if (dp) dp.addEventListener("change", function () { var pr = cuota(dp.value, lg, tramoOf(l)), p = planOf(dp.value); if (pr) patch(l.id, { importe: String(pr), pago: p && p.cuotas ? "Stripe · 2 pagos" : (dp.value === "Mensual" ? "Stripe · mensual" : (l.pago || "Stripe · pago único")) }); });
+      d.querySelectorAll("[data-delx]").forEach(function (b) { b.addEventListener("click", function () { var x = (l.extras || []).slice(); x.splice(+b.dataset.delx, 1); patch(l.id, { extras: x }); }); });
+      if ($("xTipo")) $("xTipo").addEventListener("change", function () { if ($("xTipo").value === "Segundo pago" && !$("xImp").value) $("xImp").value = cuota(l.plan, lg, tramoOf(l)) || ""; });
+      $("xAdd").addEventListener("click", function () { var imp = $("xImp").value.trim(); if (!imp) { $("xImp").focus(); return; } var x = (l.extras || []).slice(); x.push({ fecha: now(), tipo: $("xTipo").value, importe: imp, meses: $("xMes").value.trim() }); patch(l.id, { extras: x.slice(-60) }); });
+      if ($("ctlAdd")) $("ctlAdd").addEventListener("click", function () { var v = $("ctlFecha").value || today(), x = (l.controles || []).slice(); x.push(v); patch(l.id, { controles: x.slice(-40) }); });
+      if ($("ctlUndo")) $("ctlUndo").addEventListener("click", function () { var x = (l.controles || []).slice().sort(); x.pop(); patch(l.id, { controles: x }); });
+      if ($("bajaBtn")) {
+        $("bajaBtn").addEventListener("click", function () { $("bajaBox").hidden = false; });
+        $("bajaNo").addEventListener("click", function () { $("bajaBox").hidden = true; });
+        $("bajaOk").addEventListener("click", function () { patch(l.id, { estadoCliente: "baja", bajaEl: $("bajaFecha").value || today(), motivoBaja: $("bajaMotivo").value }); });
+      }
+      if ($("reactBtn")) $("reactBtn").addEventListener("click", function () { patch(l.id, { estadoCliente: "activo", bajaEl: "", motivoBaja: "" }); });
+    }
+    $("dClose").addEventListener("click", closeLead);
+    d.querySelectorAll("[data-stage]").forEach(function (b) { b.addEventListener("click", function () { goStage(l, b.dataset.stage); }); });
+    d.querySelectorAll("[data-go]").forEach(function (b) { b.addEventListener("click", function () { goStage(l, b.dataset.go); }); });
+    d.querySelectorAll("[data-f]").forEach(function (inp) { inp.addEventListener("change", function () { var o = {}; o[inp.dataset.f] = inp.value; patch(l.id, o); }); });
+    d.querySelectorAll("[data-chk]").forEach(function (inp) { inp.addEventListener("change", function () { var cc = Object.assign({}, l.checks || {}); cc[inp.dataset.chk] = inp.checked; var o = { checks: cc }; if (inp.checked && /^(paso1|s[2-5]|reto3)$/.test(inp.dataset.chk)) o.ultimoContacto = now(); patch(l.id, o); }); });
+    d.querySelectorAll("[data-seg]").forEach(function (inp) { inp.addEventListener("change", function () { var ss = Object.assign({}, l.seguimiento || {}); ss[inp.dataset.seg] = inp.checked; patch(l.id, { seguimiento: ss }); }); });
+    d.querySelectorAll("[data-copy]").forEach(function (b) { b.addEventListener("click", function () { copy(b.dataset.copy, b); }); });
+    $("addToque").addEventListener("click", function () { var t = (l.toques || []).slice(); t.push({ fecha: now(), canal: $("toqueCanal").value }); patch(l.id, { toques: t.slice(-40), ultimoContacto: now() }); });
+    $("delBtn").addEventListener("click", function () { $("delConfirm").hidden = false; });
+    $("delNo").addEventListener("click", function () { $("delConfirm").hidden = true; });
+    $("delYes").addEventListener("click", async function () { if (!db) return; try { await db.collection("leads").doc(l.id).delete(); closeLead(); } catch (e) { setStatus("No se ha podido borrar", true); } });
+  }
+  function goStage(l, s) {
+    var o = { etapa: s };
+    if (s === "conversando") { o.ultimoContacto = now(); o.seguimiento = {}; }
+    if (s === "agendado" && !l.agendadoEl) o.agendadoEl = now();
+    if (s === "hecha" && !l.llamadaHechaEl) o.llamadaHechaEl = now();
+    if (s === "cliente" || s === "perdido") o.cerradoEl = now();
+    if (s === "cliente") {
+      if (!l.altaEl) o.altaEl = today();
+      if (!l.estadoCliente) o.estadoCliente = "activo";
+      if (typeof l.tramo !== "number") o.tramo = tramo();
+      if (!l.plan && l.planPropuesto) { o.plan = l.planPropuesto; o.importe = String(cuota(l.planPropuesto, lang(l), o.tramo != null ? o.tramo : tramoOf(l))); }
+    }
+    patch(l.id, o);
+  }
+  function copy(text, btn) {
+    function done(t) { var o = btn.textContent; btn.textContent = t; setTimeout(function () { btn.textContent = o; }, 1500); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { done("Copiado"); }, function () { done("Selecciona y copia"); });
+    else done("Selecciona y copia");
+  }
+
+  /* Pestañas e idioma */
+  document.querySelectorAll(".tab").forEach(function (t) {
+    t.addEventListener("click", function () {
+      document.querySelectorAll(".tab").forEach(function (x) { x.setAttribute("aria-selected", x === t ? "true" : "false"); });
+      ["hoy", "embudo", "clientes", "guion"].forEach(function (v) { $("view-" + v).hidden = v !== t.dataset.view; });
+      $("addCard").hidden = t.dataset.view === "guion" || t.dataset.view === "clientes";
+    });
+  });
+  function syncLangBtns() { document.querySelectorAll(".lf").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.lang === filtro ? "true" : "false"); }); }
+  document.querySelectorAll(".lf").forEach(function (b) {
+    b.addEventListener("click", function () { filtro = b.dataset.lang; try { localStorage.setItem("elias-crm-lang", filtro); } catch (e) {} syncLangBtns(); renderAll(); });
+  });
+  syncLangBtns();
+
+  /* Alta de lead */
+  $("n-origen").innerHTML = ORIGENES.map(function (o) { return '<option>' + esc(o.v) + '</option>'; }).join("");
+  function formLang() { return document.querySelector('input[name="idioma"]:checked').value; }
+  function updHint() { $("n-hint").textContent = "Qué mandar: " + claseOf($("n-origen").value, formLang()).t; }
+  $("n-origen").addEventListener("change", function () { var o = ORIGENES.find(function (x) { return x.v === $("n-origen").value; }); if (o && o.lang) document.querySelector('input[name="idioma"][value="' + o.lang + '"]').checked = true; updHint(); });
+  document.querySelectorAll('input[name="idioma"]').forEach(function (r) { r.addEventListener("change", updHint); });
+  updHint();
+  $("addForm").addEventListener("submit", async function (e) {
+    e.preventDefault();
+    if (!db) { $("addNote").textContent = "Sin conexión con la base de datos: abre el CRM desde claude.ai para guardar."; return; }
+    var nombre = $("n-nombre").value.trim(); if (!nombre) return;
+    var lg = formLang(), origen = $("n-origen").value;
+    var data = { nombre: nombre, ig: $("n-ig").value.trim(), telefono: $("n-tel").value.trim(), idioma: lg, origen: origen, objetivo: $("n-obj").value.trim(), anos: $("n-anos").value.trim(), etapa: origen === "Landing o Calendly" ? "agendado" : "nuevo", creado: now(), actualizado: now(), toques: [], checks: {}, seguimiento: {} };
+    if (data.etapa === "agendado") data.agendadoEl = now();
+    $("addBtn").disabled = true;
+    try {
+      await db.collection("leads").add(data);
+      $("addForm").reset(); updHint();
+      $("addNote").textContent = "Apuntado. Siguiente paso: " + nextAction(data).t.toLowerCase() + ".";
+    } catch (err) {
+      $("addNote").textContent = err && err.code === "quota_exceeded" ? "La base de datos está llena: borra fichas antiguas." : (err && err.code === "invalid_argument" ? "No tienes permiso para añadir en esta página." : "No se ha podido guardar. Inténtalo otra vez.");
+    }
+    $("addBtn").disabled = false;
+  });
+
+  /* Alta de cliente que ya tenías */
+  $("c-plan").innerHTML = PLANS.map(function (p) { return '<option value="' + esc(p.id) + '">' + esc(p.id) + '</option>'; }).join("");
+  $("c-plan").value = "Trimestre";
+  $("c-alta").value = today();
+  $("addCli").addEventListener("submit", async function (e) {
+    e.preventDefault();
+    if (!db) { $("c-note").textContent = "Sin conexión con la base de datos: abre el CRM desde claude.ai para guardar."; return; }
+    var nombre = $("c-nombre").value.trim(); if (!nombre) return;
+    var data = { nombre: nombre, telefono: "", ig: "", idioma: $("c-idioma").value, origen: "Cliente previo", objetivo: "", etapa: "cliente", estadoCliente: "activo", plan: $("c-plan").value, importe: $("c-imp").value.trim(), altaEl: $("c-alta").value || today(), creado: now(), actualizado: now(), cerradoEl: now(), toques: [], checks: {}, seguimiento: {}, extras: [], controles: [] };
+    $("c-btn").disabled = true;
+    try { await db.collection("leads").add(data); $("addCli").reset(); $("c-plan").value = "Trimestre"; $("c-alta").value = today(); $("c-note").textContent = "Cliente añadido."; }
+    catch (err) { $("c-note").textContent = err && err.code === "invalid_argument" ? "No tienes permiso para añadir en esta página." : "No se ha podido guardar. Inténtalo otra vez."; }
+    $("c-btn").disabled = false;
+  });
+
+  /* Copiar frases del Proceso */
+  document.querySelectorAll("#view-guion .say").forEach(function (p) {
+    var sm = p.querySelector("small"), txt = p.textContent.replace(sm ? sm.textContent : "", "").trim();
+    var b = document.createElement("button"); b.type = "button"; b.className = "cpy"; b.textContent = "Copiar";
+    b.addEventListener("click", function () { copy(txt, b); });
+    p.insertBefore(b, p.firstChild);
+  });
+
+  /* Conexión */
+  renderAll();
+  (async function () {
+    var c = null;
+    try { c = window.claude && window.claude.use ? await window.claude.use("db") : null; } catch (e) { c = null; }
+    conectando = false;
+    if (!c) {
+      setStatus("Sin conexión con la base de datos: abre el CRM desde claude.ai con tu cuenta.", true);
+      $("addBtn").disabled = true; $("c-btn").disabled = true; renderAll(); return;
+    }
+    db = c;
+    var timer = setTimeout(function () { setStatus("La base de datos tarda en responder…", true); }, 10000);
+    db.collection("leads").orderBy("creado", "desc").onSnapshot(function (snap) {
+      leads = snap.docs.map(function (d) { return Object.assign({ id: d.id }, d.data()); });
+      if (!snap.metadata.fromCache) { clearTimeout(timer); setStatus(leads.length + " fichas · actualizado en directo"); }
+      renderAll();
+    }, function (err) {
+      clearTimeout(timer);
+      setStatus(err && err.code === "revoked" ? "Acceso retirado" : "No se ha podido leer la base de datos", true);
+    });
+    db.collection("config").onSnapshot(function (snap) {
+      var d = snap.docs.find(function (x) { return x.id === "precios"; }), v = d ? d.data() : null;
+      cfg = { modo: v && v.modo === "manual" ? "manual" : "auto", nivel: v && typeof v.nivel === "number" ? Math.max(0, Math.min(2, v.nivel)) : 0 };
+      renderAll();
+    }, function () {});
+  })();
+})();
+</script>
