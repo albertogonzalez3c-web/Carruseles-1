@@ -39,7 +39,11 @@ def main(folder, nombre, externos=None):
     shutil.rmtree(out, ignore_errors=True)
     os.makedirs(os.path.join(out, "p"))
     files, cards = {}, []
-    for src, titulo, desc in ORDEN:
+    orden = ORDEN
+    custom = os.path.join(folder, "_orden.json")  # opcional: partes propias de un cliente
+    if os.path.exists(custom):
+        orden = [tuple(x) for x in json.load(open(custom, encoding="utf-8"))]
+    for src, titulo, desc in orden:
         path = os.path.join(folder, src)
         if not os.path.exists(path):
             continue
