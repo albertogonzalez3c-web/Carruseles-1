@@ -343,7 +343,7 @@ Ejemplos para su nicho (los datos siempre los suyos, los que te acaba de contar)
 
 «Se empieza así:
 – Primero, tus datos. Me rellenas un cuestionario: tus marcas, tu semana, lo que comes, lesiones, horarios. Con eso sé desde dónde partes.
-– Después, tu programa, hecho para ti. Lo organizo por temporadas: fuerza o hipertrofia según tu momento y lo que comes. Con sobrecarga progresiva: cada semana sabes qué peso toca y lo apuntamos todo. La comida ajustada a la fase y a lo que te gusta. Todo en la app, Norin.
+– Después, tu programa, hecho para ti. Lo organizo por temporadas: fuerza o hipertrofia según tu momento y lo que comes. Con sobrecarga progresiva: cada semana sabes qué peso toca y lo apuntamos todo. La comida ajustada a la fase y a lo que te gusta. Todo en la app, Norin. Me mandas tus series en vídeo y te corrijo la técnica cada día por WhatsApp, y cualquier duda, a diario. Cada semana reviso tu progreso y ajusto, y una vez al mes hacemos una llamada de control para decidir el siguiente paso.
 – Y luego, comunicación y revisiones. Una revisión conmigo cada semana y contacto diario por WhatsApp. Si un día te duele algo o no puedes ir, me escribes y lo ajustamos.
 Si te aburres, un reto aparte: curl estricto o dominadas con lastre. Y entrenamos para durar, sin lesiones.»
 
@@ -424,7 +424,7 @@ Las frases:
 1. Si le interesa el año: «Lo puedes hacer en dos pagos: 525 € ahora y 525 € en seis meses.»
 2. Si el año no: «Entonces empezamos con el trimestre, 350 €. Es lo mínimo para una temporada completa.»
 3. Si el problema es pagarlo de golpe: «El trimestre también lo podemos dividir en dos pagos de 175 €.»
-4. Solo si aun así no llega, el mensual: «Si ahora mismo el trimestre no te encaja, empezamos mes a mes y lo ves tú mismo. Son 149 € al mes, sin permanencia, con la app y revisión semanal; el contacto diario por WhatsApp va en los planes de 3 meses o más. Lo normal es que al segundo mes pases al trimestre, y si lo haces, te descuento el mes que ya has pagado.» **[confirmar descuento]**
+4. Solo si aun así no llega, el mensual: «Si ahora mismo el trimestre no te encaja, empezamos mes a mes y lo ves tú mismo. Son 149 € al mes, sin permanencia, con la app y revisión semanal; el análisis técnico y las dudas diarias por WhatsApp y la llamada mensual van en los planes de 3 meses o más. Lo normal es que al segundo mes pases al trimestre, y si lo haces, te descuento el mes que ya has pagado.» **[confirmar descuento]**
 
 **«Me lo tengo que pensar»**
 
@@ -592,7 +592,7 @@ Examples for his niche (always their own facts, the ones they just told you):
 
 «Here's how we get going:
 – First, your data. You fill in a questionnaire: your numbers, your week, what you eat, injuries, schedule. That tells me where you're starting from.
-– Then your program, built for you. I plan it in seasons: strength or hypertrophy, depending on where you're at and what you're eating. Progressive overload: every week you know exactly what you're hitting, and we track everything. Nutrition that fits the phase and the food you actually like. All in the app, Norin.
+– Then your program, built for you. I plan it in seasons: strength or hypertrophy, depending on where you're at and what you're eating. Progressive overload: every week you know exactly what you're hitting, and we track everything. Nutrition that fits the phase and the food you actually like. All in the app, Norin. You send me your sets on video and I fix your technique every day on WhatsApp, and any question, daily. Every week I review your progress and adjust, and once a month we get on a check-in call to set the next step.
 – And then, contact and check-ins. A check-in with me every week, and daily contact on WhatsApp. If something hurts or you can't make it one day, you message me and we adjust.
 If you get bored, a side challenge: strict curl or weighted pull-ups. And we train to last. No injuries.»
 

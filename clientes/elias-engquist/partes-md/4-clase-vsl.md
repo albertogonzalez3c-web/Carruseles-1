@@ -91,7 +91,7 @@ Una: sobrecarga progresiva. Cada semana, un poco más. Lo apuntamos todo.
 Dos: temporadas. Fuerza o hipertrofia según tu momento y tus calorías.
 Tres: fuerte y que se note, sin lesionarte. Pensamos en años, no en semanas.
 Y si te aburres, un reto aparte: curl estricto, dominadas con lastre.
-Todo va en la app, Norin: el entrenamiento y la comida. Lo revisamos juntos cada semana y hablamos a diario por WhatsApp.»
+Todo va en la app, Norin: el entrenamiento y la comida. Me mandas tus series en vídeo y te corrijo la técnica cada día por WhatsApp, y las dudas igual, a diario. Cada semana reviso tu progreso y una vez al mes hacemos una llamada para marcar el siguiente paso.»
 
 **2:45–3:30 · Para quién**
 «Es para ti si ya entrenas, quieres músculo y fuerza de verdad, y llevas tiempo igual o sin un plan. No es para quien busca una rutina gratis o resultados en un mes.»
@@ -117,7 +117,7 @@ One: progressive overload. A little more every week, and we track everything.
 Two: seasons. Strength or hypertrophy, depending on where you're at and how much you're eating.
 Three: be strong and look like it, without getting hurt. We think in years, not weeks.
 And if you get bored easily, you get a side challenge. Strict curl, weighted pull-ups, something to chase.
-Everything's in the app, Norin: your training and your nutrition. We check in every week, and you can reach me on WhatsApp every day.»
+Everything's in the app, Norin: your training and your nutrition. You send me your sets on video and I review your technique every day on WhatsApp, questions included. Every week I check your progress, and once a month we get on a call to set the next step.»
 
 **2:45–3:30 · Who it's for**
 «This is for you if you already train, you want real size and real strength, and you've been stuck or you don't have a plan. It's not for you if you're looking for a free program or results in a month.»

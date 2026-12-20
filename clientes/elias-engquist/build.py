@@ -15,6 +15,7 @@ FUENTES = {
     "partes-md/4-clase-vsl.md": ("4-clase-vsl.html", "Elias · Clase y VSL"),
     "partes-md/5-precios.md": ("5-precios.html", "Elias · Precios"),
     "partes-md/6-lanzamiento-llamada.md": ("6-lanzamiento-llamada.html", "Elias · Lanzamiento y llamada"),
+    "partes-md/7-oferta.md": ("7-oferta.html", "Elias · La oferta, pieza a pieza"),
 }
 
 CSS = """

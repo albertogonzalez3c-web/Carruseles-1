@@ -27,7 +27,7 @@ Todo **propuesta, confirmar**. El trimestre es el que se recomienda en la llamad
 
 **Propuesta, confirmar.**
 
-- **Qué incluye:** el mismo programa por temporadas en la misma app (Norin), con **revisión semanal pero sin el contacto diario por WhatsApp**. El trimestre, el semestre y el año llevan las dos cosas: revisión semanal y WhatsApp diario. Por qué: así el trimestre sigue siendo claramente mejor (más barato y más acompañamiento) y Elias protege su tiempo con los clientes de menos compromiso.
+- **Qué incluye:** el mismo programa por temporadas en la misma app (Norin), con **revisión semanal, pero sin WhatsApp diario (ni análisis técnico ni dudas) y sin llamada mensual** **[confirmar]**. El trimestre, el semestre y el año lo llevan todo: análisis técnico diario, dudas a diario, revisión semanal y llamada de control mensual (ver parte 7). Por qué: así el trimestre sigue siendo claramente mejor (más barato y más acompañamiento) y Elias protege su tiempo con los clientes de menos compromiso.
 - **Paso a trimestre:** después del primer mes se le ofrece pasar al trimestre y se le descuenta el mes pagado (149 €) **[confirmar]**. Ejemplo: paga 350 − 149 = 201 € y completa los 3 meses con el servicio completo.
 - **Regla:** el mensual solo se ofrece **después de una objeción real de precio**. Nunca como descuento para cerrar más rápido y nunca se enseña el primero.
 
