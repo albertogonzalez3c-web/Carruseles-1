@@ -48,6 +48,9 @@ cfg-extra.json (todas las claves son opcionales):
   totales ["yapping", …]   las 4 tarjetas de totales de la cabecera (con plan)
   reemplazos [["texto", "por"], …]   cambios de texto en Conversaciones y Mi día (con plan)
   ui {…}               textos de la interfaz (con plan; se suman a los del plan)
+  angulos ["…", …]     la lista de ángulos del desplegable de la ficha (si no está, se sacan de la tabla de piezas como siempre);
+                       útil con más de 99 piezas, cuyas filas de tabla no se leen
+  registroReglas ["…", "…", "…"]   las 3 reglas del Registro de volumen (si no está, las de siempre según volumen)
 """
 import copy, glob, html as H, json, os, re, sys, unicodedata
 from datetime import date, timedelta
@@ -1016,6 +1019,10 @@ def main(folder, cfg_path=None):
         CFG["ui"] = {**CFG["ui"], **G.UI_PLAN_ES, **X.get("ui", {})}
         if X.get("totales"):
             CFG["totalsTypes"] = [k for k in X["totales"] if k in TYPES]
+    if X.get("angulos"):  # flag: ángulos del desplegable
+        CFG["ANGLES"] = list(X["angulos"])
+    if X.get("registroReglas"):  # flag: reglas del Registro de volumen
+        CFG["registro"]["rules"] = list(X["registroReglas"])
     if solo:  # solo Conversaciones y Mi día: niveles con lo que se puede sumar ahí y sin piezas ni historias en la db
         CFG["soloTabs"] = solo
         day_max = len(DAYS) * (3 * CFG["dayXP"]["block"] + len(midia.get("checks", [])) * CFG["dayXP"]["check"] + CFG["dayXP"]["bonus"])
