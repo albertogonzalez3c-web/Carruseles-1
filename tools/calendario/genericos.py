@@ -241,6 +241,13 @@ STORIES_ES = {
 
 UI_ES = {}
 
+# Plan sin fechas (cfg "plan"): textos de la interfaz que hablan del mes o de hoy
+UI_PLAN_ES = {
+    "Mes": "Semanas", "Embudo del mes:": "Embudo del plan:", "En el mes:": "En el plan:", "Días del mes": "Días del plan",
+    "Hoy": "Día en curso", "Hoy por hoy": "De momento", "Contador de hoy": "Contador del día", "Fecha": "Día", "Elige una fecha.": "Elige un día.",
+    "Abre este organizador con tu cuenta de Claude para ver y editar tu mes.": "Abre este organizador con tu cuenta de Claude para ver y editar tu plan.",
+}
+
 # ---------------------------------------------------------------- MÉXICO / LATINOS (español neutro)
 MX_REPL = [("vale, ", "va, "), ("vale.", "va."), ("vale", "va"), ("móvil", "celular"), ("ordenador", "computadora"), ("vídeos", "videos"), ("vídeo", "video"),
            ("hicisteis", "hicieron"), ("me lo cuenta", "me lo cuenta"), ("pásale", "pásale"), ("tarde-noche", "tarde-noche"), ("apuntado", "anotado"), ("apunta ", "anota "), ("Apunta ", "Anota "),

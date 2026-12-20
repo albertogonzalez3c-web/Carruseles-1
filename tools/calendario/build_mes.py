@@ -36,6 +36,18 @@ cfg-extra.json (todas las claves son opcionales):
   desde "AAAA-MM-DD"   el mes empieza ese día en vez del 7 (cliente que entra a mitad de mes)
   fechaEnCabecera true  cada pieza va al día de su cabecera ("### 01 · Vie 11 · Semana 2 · …"), YouTube incluido
   grabacion {fechas: ["AAAA-MM-DD", …], titulo}   días de grabación exactos y nombre de la tarjeta (p. ej. sesiones de un ciclo que no va por días de la semana)
+  Plan sin fechas (flags aditivos; sin ellos, la salida no cambia):
+    python3 tools/calendario/build_mes.py clientes/<cliente> clientes/<cliente>/<salida>/cfg-extra.json
+    (el 2.º argumento es la ruta del cfg-extra.json; si falta, se lee <carpeta>/calendario/cfg-extra.json como siempre)
+  plan {dias: 14, base: "2000-01-03"}   plan de N días sin fechas: "Semana 1 · Días 1–7", "Día 1 · Lunes"… En la UI no sale ninguna fecha,
+                       ni mes, ni "hoy": las fechas ISO de base (un lunes ficticio) solo sirven para guardar. Cada pieza va al día de su cabecera
+                       ("### 01 · Día 3 · Semana 1 · YAPPING — …"), YouTube incluido; sin reservas, sin festivos, sin clase ni marca personal salvo que el cfg las traiga.
+                       historias.secuencia y las notas de grabación van por número de día (notas {"d1": "…"} o por día de la semana "0"–"6").
+  fuente "plan-2-semanas.md"   el .md de las piezas, relativo a la carpeta del cliente (por defecto contenido-diciembre.md)
+  salida "calendario-2-semanas"  carpeta de salida (index.html y writes-N.json), relativa a la carpeta del cliente
+  totales ["yapping", …]   las 4 tarjetas de totales de la cabecera (con plan)
+  reemplazos [["texto", "por"], …]   cambios de texto en Conversaciones y Mi día (con plan)
+  ui {…}               textos de la interfaz (con plan; se suman a los del plan)
 """
 import copy, glob, html as H, json, os, re, sys, unicodedata
 from datetime import date, timedelta
@@ -401,18 +413,55 @@ def solo_patch(out):
     return out
 
 
+def plan_patch(out):
+    """CFG.plan: organizador sin fechas. "Día N · Lunes" en vez de fechas, sin "hoy" ligado a la fecha real y con selector de día
+    en la ficha. Se aplica sobre la salida (la plantilla no cambia para el resto)."""
+    subs = [
+        ('const MON = MONTHS[Number(MONTH.slice(5)) - 1];',
+         'const MON = MONTHS[Number(MONTH.slice(5)) - 1];\n'
+         'const DOWL = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"];\n'
+         'const dayN = d => Math.round((parse(d) - parse(FIRST)) / 864e5) + 1;'),
+        ('const todayIso = iso(new Date());', 'const todayIso = "";'),
+        ('const clampDay = d => d < FIRST ? FIRST : d > LAST ? LAST : d;',
+         'const clampDay = d => !d ? planCur() : d < FIRST ? FIRST : d > LAST ? LAST : d;\n'
+         '/* Sin fechas: el "día en curso" es el primer día de Mi día sin cumplir. */\n'
+         'function planCur() { return allDays.find(k => !cumplido(dayDoc(k))) || LAST; }'),
+        ('const dayLabel = d => { const dd = parse(d); return `${DOW[(dd.getDay()+6)%7]} ${dd.getDate()} ${MON}`; };',
+         'const dayLabel = d => `${T("Día")} ${dayN(d)} · ${DOWL[(parse(d).getDay()+6)%7]}`;'),
+        ('el("div", { class: "dn" }, String(dd.getDate()), d === todayIso',
+         'el("div", { class: "dn" }, `${T("Día")} ${dayN(d)}`, d === todayIso'),
+        ('String(parse(k).getDate())', 'String(dayN(k))'),
+        ('field("f-date", T("Fecha"), el("input", { id: "f-date", type: "date", min: FIRST, max: LAST, value: draft.date, disabled: ro, onchange: bind("date") }))',
+         'field("f-date", T("Fecha"), el("select", { id: "f-date", disabled: ro, onchange: bind("date") }, allDays.map(k => el("option", { value: k, selected: draft.date === k }, dayLabel(k)))))'),
+        ('"aria-label": `${T("Historias")} ${full} ${date}`', '"aria-label": `${T("Historias")} ${full} ${dayLabel(date)}`'),
+        ('"aria-label": `${T("Historias")} ${label} ${d}`', '"aria-label": `${T("Historias")} ${label} ${dayLabel(d)}`'),
+    ]
+    for a, b in subs:
+        assert out.count(a) == 1, "plan: la plantilla ha cambiado, revisa plan_patch: " + a[:60]
+        out = out.replace(a, b)
+    return out
+
+
 # ------------------------------------------------------------------ principal
-def main(folder):
-    global FIRST, DAYS
+def main(folder, cfg_path=None):
+    global FIRST, DAYS, LAST, WEEK_STARTS, WEEK_NUM
     folder = folder.rstrip("/")
     cid = os.path.basename(folder)
-    extra_path = os.path.join(folder, "calendario", "cfg-extra.json")
+    extra_path = cfg_path or os.path.join(folder, "calendario", "cfg-extra.json")
     X = json.load(open(extra_path, encoding="utf-8")) if os.path.exists(extra_path) else {}
+    plan = X.get("plan")  # flag: plan de N días sin fechas (Día 1 = lunes de la semana 1)
+    if plan:
+        FIRST = date.fromisoformat(plan.get("base", "2000-01-03"))
+        LAST = FIRST + timedelta(int(plan.get("dias", 14)) - 1)
+        DAYS = [FIRST + timedelta(n) for n in range((LAST - FIRST).days + 1)]
+        WEEK_STARTS = [FIRST + timedelta(7 * i) for i in range((len(DAYS) + 6) // 7)]
+        WEEK_NUM = {i + 1: i for i in range(len(WEEK_STARTS))}
+    dia = lambda d: (d - FIRST).days + 1
     if X.get("desde"):  # flag: el mes empieza más tarde (sin él, FIRST sigue en el 7)
         FIRST = date.fromisoformat(X["desde"])
         DAYS = [FIRST + timedelta(n) for n in range((LAST - FIRST).days + 1)]
     solo = X.get("soloTabs")  # flag: solo Conversaciones / Mi día (no se leen ni se cargan piezas)
-    md_path = os.path.join(folder, "contenido-diciembre.md")
+    md_path = os.path.join(folder, X["fuente"]) if X.get("fuente") else os.path.join(folder, "contenido-diciembre.md")
     if not os.path.exists(md_path):
         md_path = os.path.join(folder, "guiones-semanas-3-5.md")
     md = "" if solo else open(md_path, encoding="utf-8").read()
@@ -461,7 +510,7 @@ def main(folder):
 
     # Piezas
     pieces = parse_pieces(md, en)
-    if len(pieces) < 40 and not solo:
+    if len(pieces) < 40 and not solo and not plan:
         print(f"AVISO: solo {len(pieces)} piezas leídas en {md_path}")
     TYPES, colors = {}, iter(COLORS)
     for p in pieces:
@@ -472,11 +521,13 @@ def main(folder):
     extra_types = {"youtube": ("YouTube", 80), "clase": ("Clase (Loom)" if not en else "Class (Loom)", 80), "personal": ("Marca personal" if not en else "Personal brand", 25),
                    "reserva": ("Reserva" if not en else "Backup", 20)}
     for k, (n, xp) in extra_types.items():
+        if plan and (k == "reserva" or (k == "clase" and not X.get("clase")) or (k == "personal" and not X.get("personal"))):
+            continue
         if k not in TYPES:
             TYPES[k] = {"name": n, "c": next(colors, "--t12"), "xp": xp}
     TYPES["grabacion"] = {"name": "Grabación" if not en else "Recording", "c": "--t-grab", "xp": 50}
 
-    hol = {k: v for k, v in holidays_for(pais, en).items()}
+    hol = {} if plan else {k: v for k, v in holidays_for(pais, en).items()}
     hol_cfg = {k: {"short": v[0], "long": v[1]} for k, v in hol.items()}
 
     # Reparto
@@ -496,7 +547,19 @@ def main(folder):
                 pins["^" + re.escape(p["title"]) + "$"] = ds(dt)
     feed = [p for p in pieces if p["type"] != "youtube"]
     ytp = [p for p in pieces if p["type"] == "youtube"]
-    placed, warns = distribute(feed, cap, pins, lambda x: x["type"])
+    if plan:  # cada pieza a su "Día N" de la cabecera
+        placed, warns = {d: [] for d in DAYS}, []
+        for p in pieces:
+            dm = re.search(r"D[ií]a\s*(\d+)", p["dayHint"] or "")
+            if dm and 1 <= int(dm.group(1)) <= len(DAYS):
+                head_date[p["num"]] = FIRST + timedelta(int(dm.group(1)) - 1)
+            else:
+                warns.append(f"pieza {p['num']} sin «Día N» en la cabecera: va al día más vacío")
+                head_date[p["num"]] = min(DAYS, key=lambda d: len(placed[d]))
+            if p["type"] != "youtube":
+                placed[head_date[p["num"]]].append(p)
+    else:
+        placed, warns = distribute(feed, cap, pins, lambda x: x["type"])
 
     items = {}
     def add(doc_id, data):
@@ -512,7 +575,7 @@ def main(folder):
             angle = p["tableAngle"] or (p["fields"].get("angle", "").split(".")[0][:60])
             data = {"date": ds(d), "type": p["type"], "angle": angle, "sub": str(p["num"]).zfill(num_w), "title": p["title"],
                     "hook": hooks[0] if hooks else "", "script": script, "cta": cta,
-                    "notes": ((f"Semana original: {p['week']}. " if not en else f"Original week: {p['week']}. ") if p["week"] == 1 else "") + (f"{p['dayHint']}. " if p["dayHint"] else "") + (("Test the alternative hooks as trial reels." if E else "Pon a prueba los ganchos alternativos como reels de prueba.") if p["type"] == "voz" else ""),
+                    "notes": ((f"Semana original: {p['week']}. " if not en else f"Original week: {p['week']}. ") if p["week"] == 1 and not plan else "") + (f"{p['dayHint']}. " if p["dayHint"] and not plan else "") + (("Test the alternative hooks as trial reels." if E else "Pon a prueba los ganchos alternativos como reels de prueba.") if p["type"] == "voz" else ""),
                     "status": "guion", "funnel": funnel_of(cta, palabra, p["type"]), "followAd": p["followAd"], "trial": p["type"] == "voz" and len(hooks) > 1,
                     "result": "", "slot": slot}
             data["notes"] = data["notes"].strip()
@@ -522,7 +585,7 @@ def main(folder):
     # Huecos → reserva (sin inventar guiones)
     rk = 0
     trial_src = [v for v in by_num.values() if v[1]["type"] in ("voz", "yapping") and "ALTERNATIV" in v[1]["script"]]
-    for d in DAYS:
+    for d in ([] if plan else DAYS):
         for slot in range(len(placed[d]), cap[d]):
             rk += 1
             prev = [v for v in trial_src if v[1]["date"] < ds(d)] or trial_src
@@ -550,7 +613,7 @@ def main(folder):
             cta = unq(p["fields"].get("cta", "").split("\n")[0])
             sub = str(p["num"]).zfill(num_w)
             add(f"{ds(d)}-{sub}", {"date": ds(d), "type": "youtube", "angle": p["tableAngle"], "sub": sub, "title": p["title"], "hook": hooks[0] if hooks else "", "script": script, "cta": cta,
-                                   "notes": "De cada vídeo salen 3–4 reels." if not en else "Cut 3–4 reels from each video.", "status": "guion", "funnel": "tofu", "followAd": False, "trial": False, "result": "", "slot": 9})
+                                   "notes": (yt_cfg.get("nota", "") if plan else "De cada vídeo salen 3–4 reels." if not en else "Cut 3–4 reels from each video."), "status": "guion", "funnel": "tofu", "followAd": False, "trial": False, "result": "", "slot": 9})
     elif yt_cfg["semanal"]:
         for i in range(4):
             d = yt_date(i)
@@ -628,7 +691,8 @@ def main(folder):
         ])
         ccta = cl.get("cta") or f"Message me {palabra} and we'll look at your case in a free consultation."
         cnotes = "Doesn't count as a feed piece. Use it in conversations (before the consultation) and on WhatsApp."
-    add(f"{cdate}-clase", {"date": cdate, "type": "clase", "angle": "Method" if E else "Método", "sub": "", "title": ctitle, "hook": "", "script": cscript,
+    if not plan or X.get("clase"):
+      add(f"{cdate}-clase", {"date": cdate, "type": "clase", "angle": "Method" if E else "Método", "sub": "", "title": ctitle, "hook": "", "script": cscript,
                           "cta": ccta, "notes": cnotes,
                           "status": "idea", "funnel": "bofu", "followAd": False, "trial": False, "result": "", "slot": 8})
 
@@ -644,7 +708,7 @@ def main(folder):
             {"titulo": "Why I do this", "gancho": "[the line from your story that represents you most]", "guion": "To camera, 30–45 s: where you come from, the moment that changed you, why you help who you help. Only what you want to tell.", "fecha": "2026-12-19"},
             {"titulo": "What nobody sees about my work", "gancho": "What nobody sees about being [your profession].", "guion": "Clips: reviewing check-ins (data covered), preparing plans, answering messages. Final text: \"every person, reviewed by hand\".", "fecha": "2026-12-27"},
         ]
-    for k, pp in enumerate(pers, 1):
+    for k, pp in enumerate([] if plan and not X.get("personal") else pers, 1):
         add(f"{pp['fecha']}-personal-{k}", {"date": pp["fecha"], "type": "personal", "angle": "Personal brand" if E else "Marca personal", "sub": "", "title": pp["titulo"], "hook": pp.get("gancho", ""),
                                            "script": (f"OPTIONAL · PERSONAL BRAND (to connect; doesn't count towards volume).\n\nHOOK: \"{pp.get('gancho', '')}\"\n\n{pp.get('guion', '')}" if E else f"OPCIONAL · MARCA PERSONAL (para conectar; no cuenta en el volumen).\n\nGANCHO: \"{pp.get('gancho', '')}\"\n\n{pp.get('guion', '')}"),
                                            "cta": pp.get("cta", ""), "notes": "Optional. If you're short on time, it stays out." if E else "Opcional. Si vas justo, se queda fuera.", "status": "idea", "funnel": "tofu", "followAd": False, "trial": False, "result": "", "slot": 7, "optional": True})
@@ -672,17 +736,20 @@ def main(folder):
             for v in sorted(feed_by_day(d), key=lambda v: v.get("slot", 0)):
                 if v["type"] == "reserva":
                     continue
-                lines.append(f"- {d.day} · {v['sub'] + ' ' if v['sub'] else ''}{TYPES[v['type']]['name']}: {v['title']}{((' (optional)' if E else ' (opcional)')) if v.get('optional') else ''}")
+                lines.append(f"- {('Día ' + str(dia(d))) if plan else d.day} · {v['sub'] + ' ' if v['sub'] else ''}{TYPES[v['type']]['name']}: {v['title']}{((' (optional)' if E else ' (opcional)')) if v.get('optional') else ''}")
         if k == 0 and ds(g) <= "2026-12-16" <= ds(nxt):
             pass
         clase_here = any(g <= date.fromisoformat(cdate) < nxt for _ in [0])
         nota = grab_cfg.get("notas", {}).get(str(g.weekday()), "")
         rng = f"{cover[0].day}–{cover[-1].day}" if len(cover) > 1 else str(cover[0].day)
-        notes = "\n".join(filter(None, [nota, (f"Piezas del {rng} de diciembre:" if not en else f"Pieces for Dec {rng}:") , *lines,
+        if plan:
+            nota = grab_cfg.get("notas", {}).get(f"d{dia(g)}", nota)
+            rng = f"{dia(cover[0])}–{dia(cover[-1])}" if len(cover) > 1 else str(dia(cover[0]))
+        notes = "\n".join(filter(None, [nota, ((f"Piezas de los días {rng}:" if len(cover) > 1 else f"Piezas del día {rng}:") if plan else f"Piezas del {rng} de diciembre:" if not en else f"Pieces for Dec {rng}:") , *lines,
                                          (("+ The Loom-style class (separate block)." if E else "+ La clase tipo Loom (bloque aparte).") if clase_here else ""),
                                          *(["Carousels aren't filmed: build them in Canva from their script.", "Log in the Volume log how long recording and editing took."] if E else
                                            ["Los carruseles no se graban: se montan en Canva con su guion.", "Apunta en el Registro de volumen cuánto tardas en grabar y en editar."])]))
-        add(f"{ds(g)}-grabacion", {"date": ds(g), "type": "grabacion", "angle": "", "title": (f"{grab_cfg.get('titulo', 'Grabación por lotes')} · {rng} dic" if not en else f"Batch recording · Dec {rng}"),
+        add(f"{ds(g)}-grabacion", {"date": ds(g), "type": "grabacion", "angle": "", "title": (f"{grab_cfg.get('titulo', 'Grabación por lotes')} · {'días' if len(cover) > 1 else 'día'} {rng}" if plan else f"{grab_cfg.get('titulo', 'Grabación por lotes')} · {rng} dic" if not en else f"Batch recording · Dec {rng}"),
                                   "notes": notes, "status": "idea"})
 
     # Historias
@@ -739,7 +806,7 @@ def main(folder):
         if d in gdays:
             fmt, goal = grab_name, S["goals"].get("Día de grabación" if not en else "Recording day", "")
             mtext = S["grabM"] + "\n" + mtext
-        if d.day in seqd and dd not in ("2026-12-24", "2026-12-25", "2026-12-31"):
+        if (dia(d) if plan else d.day) in seqd and dd not in ("2026-12-24", "2026-12-25", "2026-12-31"):
             fmt, goal = seq_name, S["goals"].get("Secuencia" if not en else "Sequence", "")
             ttext = S["seqText"].format(PALABRA=palabra) + "\n" + pick(kinds["n"])
         if dd in hol:
@@ -771,14 +838,17 @@ def main(folder):
         mix = ", ".join(f"{n} {k.lower()}" for k, n in sorted(cnt.items(), key=lambda x: -x[1]))
         gd = [str(d.day) for d in gdays if d in wd]
         sq = [str(x) for x in seqd if any(d.day == x for d in wd)]
+        if plan:
+            gd = [f"día {dia(d)}" for d in gdays if d in wd]
+            sq = [f"día {x}" for x in seqd if any(dia(d) == x for d in wd)]
         hl = [f"{date.fromisoformat(k).day} {v[0]}" for k, v in hol.items() if date.fromisoformat(k) in wd and v[0] not in ("Posadas",)]
         if any(v[0] == "Posadas" for k, v in hol.items() if date.fromisoformat(k) in wd):
             hl.append("Posadas")
         Lg = ("Grabación", "Secuencia", "Días señalados") if not en else ("Recording", "Sequence", "Holidays")
         note = " · ".join(filter(None, [mix, (f"{Lg[0]}: " + ", ".join(gd)) if gd else "", (f"{Lg[1]} {palabra}: " + ", ".join(sq)) if sq else "", (f"{Lg[2]}: " + ", ".join(hl)) if hl else ""]))
-        focus = (wk_heads.get(i + 2) or "").strip('"“” ')
+        focus = (wk_heads.get(i + 1 if plan else i + 2) or "").strip('"“” ')
         s0 = max(s, FIRST) if X.get("desde") else s  # flag: la primera semana se nombra desde el día de arranque
-        WEEKS.append({"start": ds(s), "name": (f"Semana {i + 2} · {s0.day}–{e.day} dic" if not en else f"Week {i + 2} · Dec {s0.day}–{e.day}"), "focus": focus, "note": note, "lead": i == 0})
+        WEEKS.append({"start": ds(s), "name": (f"Semana {i + 1} · Días {dia(s)}–{dia(e)}" if plan else f"Semana {i + 2} · {s0.day}–{e.day} dic" if not en else f"Week {i + 2} · Dec {s0.day}–{e.day}"), "focus": focus, "note": note, "lead": i == 0})
 
     # Niveles: el máximo realista del mes reparte 8 escalones
     feed_xp = sum(TYPES[v["type"]]["xp"] for v in items.values() if not v.get("optional"))
@@ -803,6 +873,9 @@ def main(folder):
         s = next((s for s in conv["situaciones"] if s["id"] == sid), None)
         if s:
             s.update(ov)
+    if plan:  # fuera las variantes ligadas a diciembre
+        for s in conv["situaciones"]:
+            s["variantes"] = [v for v in s["variantes"] if not re.search(r"diciembre|navidad", v.get("label", ""), re.I)]
     deep_merge(conv, X.get("conv", {}))
     deep_merge(midia, X.get("midia", {}))
     voz = {"tema": "nutrición y entrenamiento" if not en else "nutrition and training", "quien": "[a quién ayudas]", "ayudo": "[lo que consigues]",
@@ -828,6 +901,18 @@ def main(folder):
         return o
     conv = fill(conv)
     midia = fill(midia)
+    if plan and X.get("reemplazos"):  # flag: cambios de texto en Conversaciones y Mi día
+        def repl(o):
+            if isinstance(o, str):
+                for a, b in X["reemplazos"]:
+                    o = o.replace(a, b)
+                return o
+            if isinstance(o, list):
+                return [repl(x) for x in o]
+            if isinstance(o, dict):
+                return {k: repl(v) for k, v in o.items()}
+            return o
+        conv, midia = repl(conv), repl(midia)
     conv["crmUrl"] = crm_url
     errs = []
     for s in conv["situaciones"]:
@@ -887,7 +972,9 @@ def main(folder):
     # Rotación y guía de historias para la cabecera
     S_cfg = {"label": S["label"], "h": S["h"], "rules": S["rules"], "rotation": rot, "guide": guide,
              "extra": [p for p in ([" ".join(st["intro"])] if st["intro"] else []) + extra_par]}
-    if seqd:
+    if seqd and plan:
+        S_cfg["rules"] = S_cfg["rules"][:-1] + [["Secuencia " + palabra + ":", "días " + ", ".join(str(x) for x in seqd[:-1]) + (" y " if len(seqd) > 1 else "") + str(seqd[-1]) + "."]]
+    elif seqd:
         S_cfg["rules"] = S_cfg["rules"] + [["Secuencia este mes:" if not en else "Sequence this month:", ", ".join(str(x) for x in seqd) + (" de diciembre." if not en else " December.")]]
 
     # Tema, cabecera y pie
@@ -895,6 +982,9 @@ def main(folder):
     reglas = re.search(r"^\*\*(?:Reglas[^*]*|Cómo usarlo[^*]*|Rules[^*]*)\*\*\s*(.+)$", md, re.M)
     nfeed = sum(1 for v in items.values() if v["type"] not in ("grabacion", "clase") and not v.get("optional"))
     nres = sum(1 for v in items.values() if v["type"] == "reserva")
+    if plan and not X.get("lede"):
+        X["lede"] = (f"Tus {nfeed} piezas repartidas en {len(DAYS)} días, sin fechas: empiezas por el Día 1 cuando quieras. Toca una pieza para ver su guion y marca el check cuando esté publicada. "
+                     "Historias, conversaciones y tu día en bloques, en sus pestañas. Lo que va entre [corchetes] lo completas tú.")
     lede = X.get("lede") or (f"Tus 50 piezas de diciembre repartidas del 7 al 31, {vol['porDia']} al día en el feed" + (f" (más {nres} de reserva para completar el volumen)" if nres else "")
                              + (", con YouTube cada semana" if ytp or yt_cfg["semanal"] else "") + f", una clase tipo Loom y 2 días de grabación por semana. "
                              "Toca una pieza para ver su guion y marca el check cuando esté publicada. Historias, conversaciones y tu día en bloques, en sus pestañas. Lo que va entre [corchetes] lo completas tú.")
@@ -906,10 +996,10 @@ def main(folder):
                  if not en else [f"All posted, no overwhelm → next week {min(vol['porDia'] + 1, vol['max'])} a day", f"70–99 % or overwhelmed → stay at {vol['porDia']} a day", f"Under 70 % → drop to {vol['min']} a day"])
     CFG = {
         "lang": lang, "nombre": nombre, "corto": corto, "palabra": palabra,
-        "title": X.get("title", f"Diciembre de {corto}" if not en else f"{corto}'s December"),
-        "label": X.get("label", f"{nombre} · {X.get('cuenta', '')} · 7–31 diciembre 2026".replace(" ·  ·", " ·") if not en else f"{nombre} · Dec 7–31, 2026"),
-        "h1": X.get("h1", "Tu diciembre, organizado" if not en else "Your December, organized"), "lede": lede,
-        "FIRST": ds(FIRST), "LAST": ds(LAST), "storageKey": "org-" + cid,
+        "title": X.get("title", f"Plan de {len(DAYS)} días de {corto}" if plan else f"Diciembre de {corto}" if not en else f"{corto}'s December"),
+        "label": X.get("label", f"{nombre} · {X.get('cuenta', '')} · plan de {len(DAYS)} días".replace(" ·  ·", " ·") if plan else f"{nombre} · {X.get('cuenta', '')} · 7–31 diciembre 2026".replace(" ·  ·", " ·") if not en else f"{nombre} · Dec 7–31, 2026"),
+        "h1": X.get("h1", "Tu plan, organizado" if plan else "Tu diciembre, organizado" if not en else "Your December, organized"), "lede": lede,
+        "FIRST": ds(FIRST), "LAST": ds(LAST), "storageKey": "org-" + cid + ("-" + slug(X.get("salida", "plan")) if plan else ""),
         "TYPES": TYPES, "totalsTypes": [k for k, _ in sorted(((k, sum(1 for v in items.values() if v["type"] == k)) for k in TYPES if k not in ("grabacion", "reserva", "clase", "personal")), key=lambda x: -x[1])][:4],
         "ANGLES": sorted({p["tableAngle"] for p in pieces if p["tableAngle"]}) + (["Method", "Personal brand"] if E else ["Método", "Marca personal"]),
         "LEVELS": LEVELS, "WEEKS": WEEKS, "holidays": hol_cfg, "links": links,
@@ -921,6 +1011,11 @@ def main(folder):
     }
     if E:
         CFG["ui"] = {**G.UI_EN, **G.UI_EN_EXTRA}
+    if plan:  # sin fechas: textos de la interfaz y tarjetas de totales
+        CFG["plan"] = {"dias": len(DAYS)}
+        CFG["ui"] = {**CFG["ui"], **G.UI_PLAN_ES, **X.get("ui", {})}
+        if X.get("totales"):
+            CFG["totalsTypes"] = [k for k in X["totales"] if k in TYPES]
     if solo:  # solo Conversaciones y Mi día: niveles con lo que se puede sumar ahí y sin piezas ni historias en la db
         CFG["soloTabs"] = solo
         day_max = len(DAYS) * (3 * CFG["dayXP"]["block"] + len(midia.get("checks", [])) * CFG["dayXP"]["check"] + CFG["dayXP"]["bonus"])
@@ -937,7 +1032,9 @@ def main(folder):
     out = re.sub(r"^<title>.*?</title>", f"<title>{H.escape(CFG['title'])}</title>", out)
     if solo:
         out = solo_patch(out)
-    dest = os.path.join(folder, "calendario")
+    if plan:
+        out = plan_patch(out)
+    dest = os.path.join(folder, X["salida"]) if X.get("salida") else os.path.join(folder, "calendario")
     os.makedirs(dest, exist_ok=True)
     open(os.path.join(dest, "index.html"), "w", encoding="utf-8").write(out)
     for f in glob.glob(os.path.join(dest, "writes-*.json")):
@@ -964,4 +1061,4 @@ if __name__ == "__main__":
     if len(sys.argv) < 2:
         print(__doc__)
         sys.exit(1)
-    main(sys.argv[1])
+    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
