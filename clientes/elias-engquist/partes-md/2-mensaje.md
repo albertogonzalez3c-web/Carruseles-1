@@ -119,7 +119,7 @@ Siempre las mismas, en todo: reels, historias, YouTube, llamada.
 - **Comer para crecer** / «sin recursos no hay progreso»
 - **Reto**
 - **THE BUILT METHOD** **[confirmar nombre]**
-- Palabras clave de comentario: **SOBRECARGA**, **PROGRAMACIÓN**, **MÉTODO**. En DM: **COACH**.
+- Palabras clave de comentario: **SOBRECARGA**, **PLAN**, **BRAZOS** (en inglés **OVERLOAD** y **PLAN**). En DM: **COACH**.
 
 ---
 

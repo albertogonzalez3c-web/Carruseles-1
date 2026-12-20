@@ -177,74 +177,83 @@ Cierre del vídeo: «Si te pasa algo parecido con la comida, pide ayuda a un pro
 
 ## Green screen técnico (con palabra clave)
 
-Gráficas listas y guía de montaje: green-screen-montaje.md y la carpeta green-screen/ (PNG transparentes por bloque).
-
-Formato del ejemplo 3 que mandó Alberto: **green screen sobre gráficos, su cara en una esquina de abajo, cajas con etiqueta, ~55 s**. Un tema técnico partido en bloques, su propio caso como prueba y la palabra clave al final. Fondo oscuro, sudadera o camiseta, micrófono, subtítulos. Cajas: negras con letra blanca condensada o blancas con letra negra, como sus historias.
+Estos son los guiones definitivos. Cada frase tiene su gráfica (V1-G1, V1-G2…): los PNG están en la carpeta green-screen/graficas y la guía completa de grabación y montaje en green-screen-montaje.md. Elias va recortado abajo y las gráficas ocupan la parte de arriba. Sin cifras de peso inventadas.
 
 Regla: todo es educativo. Nada de prometer resultados ni plazos.
 
-### Variante 1 · «Las 3 formas de sobrecarga progresiva» · Palabra clave: SOBRECARGA
+### V1 · Carga progresiva · comenta SOBRECARGA (~60 s)
 
-| Tiempo | En pantalla | Detrás | Qué dice |
-|---|---|---|---|
-| 0–5 s | Título: SOBRECARGA PROGRESIVA | Clip de su récord en FIBO | «Si en 3 meses no has subido nada en ningún ejercicio, no estás entrenando para crecer. Estás manteniendo.» |
-| 5–15 s | Caja: 1 · MÁS PESO | Tabla «Sem 1: 100 kg × 8 → Sem 4: 105 kg × 8» | «La más obvia: mismo ejercicio, mismas repeticiones, más kilos. Pero no se puede subir peso todas las semanas.» |
-| 15–28 s | Caja: 2 · MÁS REPETICIONES | Tabla «100 kg × 6 → × 7 → × 8 → subo a 105» | «Por eso trabajo con un rango: cuando llegas arriba del rango con buena técnica, subes el peso y vuelves abajo. Es la doble progresión.» |
-| 28–40 s | Caja: 3 · MEJOR REPETICIÓN | Su curl estricto | «La que nadie cuenta: mismo peso, pero más control, más rango, sin balanceo. Mi récord es de curl ESTRICTO. Sin trampa.» |
-| 40–50 s | Caja: APÚNTALO TODO | Libreta o app | «Si no lo apuntas, no sabes si progresas. Y si no progresas, tu físico no cambia.» |
-| 50–55 s | COMENTA «SOBRECARGA» | Su cara a pantalla completa | «Comenta SOBRECARGA y te paso cómo lo programo yo.» |
+| # | Elias dice | Gráfica | Texto exacto en pantalla | Detrás |
+|---|---|---|---|---|
+| 1 | Si llevas meses entrenando y sigues moviendo los mismos pesos, tu músculo no tiene ningún motivo para crecer. | V1-G1 | ¿LOS MISMOS PESOS? · CERO MOTIVOS PARA CRECER | A2 |
+| 2 | Y la carga progresiva no es solo meter más kilos. Puedes progresar con más peso, con más repeticiones o con mejor técnica moviendo lo mismo. | V1-G2 | CARGA PROGRESIVA · 3 cajas: + PESO · + REPETICIONES · MEJOR TÉCNICA | Negro |
+| 3 | Yo uso la doble progresión. Eliges un rango, por ejemplo de seis a diez repeticiones, y vas sumando repeticiones con el mismo peso. | V1-G3 | DOBLE PROGRESIÓN · RANGO 6–10 · fichas: 6 → 7 → 8 → 9 → 10 · MISMO PESO | Negro |
+| 4 | Cuando llegas a diez en todas las series, subes el peso y vuelves a empezar desde abajo del rango. | V1-G4 | 10 · 10 · 10 ✓ → + PESO → VUELVES A 6 | Negro |
+| 5 | Son saltos pequeños, pero hechos cada pocas semanas durante un año suman muchísimo. | V1-G5 | Escalera que sube durante 12 meses · SALTOS PEQUEÑOS × 1 AÑO | Negro |
+| 6 | Para eso tienes que apuntar cada serie. Si no lo apuntas, no sabes si estás progresando o te lo estás inventando. | V1-G6 | APÚNTALO TODO · tarjeta de registro: SERIE 1 · SERIE 2 · SERIE 3 (con huecos para kg × reps) | A4 |
+| 7 | Así es como he entrenado siempre, y así llegué al récord de curl estricto en la FIBO. | V1-G7 | RÉCORD DE CURL ESTRICTO · FIBO | A1 |
+| 8 | Comenta la palabra SOBRECARGA y te mando una clase sobre cómo aplicarla en tu entreno. | V1-G8 | COMENTA «SOBRECARGA» | Elias a pantalla completa |
 
-### Variante 2 · «Por qué llevas 2 años con el mismo físico» · Palabra clave: PROGRAMACIÓN
+### V2 · ¿Estancado? Bloques de fuerza y de músculo · comenta PLAN (~45 s)
 
-| Tiempo | En pantalla | Detrás | Qué dice |
-|---|---|---|---|
-| 0–6 s | Título: 2 AÑOS IGUAL | Su foto de los primeros 2 años (la del gimnasio con camiseta amarilla de su historia, **nunca** la de la época de la anorexia) | «Estuve 2 años entrenando a tope y mi físico casi no cambió. Y no era falta de ganas.» |
-| 6–18 s | Cajas: ESTÍMULO + RECURSOS | Las dos cajas una al lado de la otra | «Para crecer necesitas dos cosas: un estímulo que vaya a más, eso es la sobrecarga, y recursos para construir: comida y descanso. Yo tenía uno y me faltaba el otro.» |
-| 18–30 s | Gráfica | Línea plana y, después de «+ CALORÍAS», una línea que sube | «Cuando empecé a comer lo que necesitaba, avancé en meses más que en esos 2 años.» |
-| 30–45 s | Línea de tiempo | «BLOQUE FUERZA → BLOQUE HIPERTROFIA → …» | «Y otra cosa: no puedes estar todo el año igual. Hay temporadas de fuerza, con básicos pesados, y temporadas de hipertrofia, con más volumen. Las calorías van según la temporada. Pero en todas buscas lo mismo: progresar.» |
-| 45–52 s | Título: FÍSICO DE RÉCORD | Antes y después +100 kg (fotos de la landing) | «Fuerza y físico van de la mano. No hay otra.» |
-| 52–56 s | COMENTA «PROGRAMACIÓN» | Su cara a pantalla completa | «Comenta PROGRAMACIÓN y te explico cómo organizo el año.» |
+| # | Elias dice | Gráfica | Texto exacto en pantalla | Detrás |
+|---|---|---|---|---|
+| 1 | ¿Llevas meses peleándote para subirle dos kilos a la barra? Puede que el problema no sea tu programa. | V2-G1 | ¿ESTANCADO? · +2 KG… DESDE HACE MESES | A2 |
+| 2 | Un bloque de fuerza te enseña a usar el músculo que ya tienes. Pero cuando ya eres eficiente, toca construir más. | V2-G2 | BLOQUE DE FUERZA · USAR EL MÚSCULO QUE YA TIENES | Negro |
+| 3 | Por eso parte del año la dedico a ganar tamaño. Más repeticiones, más accesorios y series cerca del fallo. | V2-G3 | BLOQUE DE MÚSCULO · 3 cajas: + REPETICIONES · + ACCESORIOS · CERCA DEL FALLO | Negro |
+| 4 | Más músculo hoy es más peso en la barra mañana. Alternas bloques y la fuerza vuelve a subir. | V2-G4 | FUERZA → MÚSCULO → FUERZA ↑ · MÁS MÚSCULO HOY = MÁS PESO MAÑANA | Negro |
+| 5 | Yo lo he vivido en mi propio cuerpo. Fuerte y con físico, no tienes que elegir. | V2-G5 | FUERTE Y CON FÍSICO · NO TIENES QUE ELEGIR | A5 |
+| 6 | Comenta la palabra PLAN y te mando una clase sobre cómo montar tus bloques de fuerza y de músculo. | V2-G6 | COMENTA «PLAN» | Elias a pantalla completa |
 
-### Variante 3 · «Físico de récord: cómo organizar tu año» · Palabra clave: MÉTODO
+### V3 · Brazos: menos series, mejores series · comenta BRAZOS (~40 s)
 
-Detrás: una línea de tiempo de 12 meses con bloques FUERZA (gris) → HIPERTROFIA (blanco) → FUERZA…, y debajo una barra de calorías (mantenimiento / superávit / déficit). Al final, su antes y después +100 kg (fotos de la landing).
+| # | Elias dice | Gráfica | Texto exacto en pantalla | Detrás |
+|---|---|---|---|---|
+| 1 | Tus brazos no necesitan más series. Necesitan mejores series. | V3-G1 | BRAZOS · MENOS SERIES, MEJORES SERIES | A3 |
+| 2 | Yo pasé de dedicar un día entero a los brazos, sin apenas progresar, a entrenarlos tres veces por semana. | V3-G2 | ANTES: 1 DÍA DE BRAZOS ✗ → AHORA: 3 VECES POR SEMANA ✓ | Negro |
+| 3 | Reparto las series en dos o tres sesiones. Entreno primero el músculo que quiero priorizar. Y hago menos series, pero cada una la doy entera. | V3-G3 | 3 cajas: 1 · REPARTE EN 2–3 SESIONES · 2 · PRIMERO LO QUE PRIORIZAS · 3 · MENOS SERIES, ENTERAS | Negro |
+| 4 | Y cada semana intento ganarle algo a la anterior. Una repetición más o un poco más de peso. | V3-G4 | CADA SEMANA: +1 REPETICIÓN O + PESO | Negro |
+| 5 | Así entreno los brazos, y así llegué al récord de curl estricto en la FIBO. | V3-G5 | RÉCORD DE CURL ESTRICTO · FIBO | A1 |
+| 6 | Comenta la palabra BRAZOS y te mando una clase sobre cómo entreno los brazos. | V3-G6 | COMENTA «BRAZOS» | Elias a pantalla completa |
 
-| Tiempo | En pantalla | Qué dice |
-|---|---|---|
-| 0–6 s | Título: FÍSICO DE RÉCORD · CÓMO ORGANIZAR TU AÑO | «Si haces lo mismo los 12 meses del año, te estás dejando resultados. Yo divido el año en temporadas.» |
-| 6–20 s | 1 · FASE DE FUERZA · básicos · 3–6 reps · calorías de mantenimiento | «Fase de fuerza: básicos, pocas repeticiones, descanso largo. Comiendo en mantenimiento o un poco más.» |
-| 20–34 s | 2 · FASE DE HIPERTROFIA · más volumen · 8–12 reps · superávit | «Fase de hipertrofia: más series, más repeticiones y más comida. Aquí es donde se construye.» |
-| 34–44 s | 3 · LAS CALORÍAS DECIDEN · déficit = mantener fuerza | «Las calorías mandan. Si estás en déficit, no busques marcas, busca mantenerlas.» |
-| 44–52 s | EN TODAS: SOBRECARGA · +100 KG (detrás: antes y después +100 kg) | «Y en todas las fases, lo mismo: un poco más que la última vez. Así he ganado más de 100 kilos.» |
-| 52–58 s | COMENTA «MÉTODO» | «Comenta MÉTODO y te enseño cómo trabajo.» |
+### V1 EN · Progressive overload · comment OVERLOAD (~65 s)
 
-### Variante EN · «3 ways to progressive overload» · Keyword: OVERLOAD (prueba de mercado)
+| # | Elias says | Graphic | On-screen text | Behind |
+|---|---|---|---|---|
+| 1 | If you've been training for months and you're still moving the same weights, your muscles have no reason to grow. | EN1-G1 | SAME WEIGHTS? · ZERO REASON TO GROW | A2 |
+| 2 | And progressive overload isn't just adding more plates. You can progress with more weight, more reps, or better technique with the same load. | EN1-G2 | PROGRESSIVE OVERLOAD · + WEIGHT · + REPS · BETTER TECHNIQUE | Black |
+| 3 | I use double progression. Pick a rep range, for example six to ten, and keep adding reps with the same weight. | EN1-G3 | DOUBLE PROGRESSION · RANGE 6–10 · 6 → 7 → 8 → 9 → 10 · SAME WEIGHT | Black |
+| 4 | Once you hit ten on every set, add weight and start again from the bottom of the range. | EN1-G4 | 10 · 10 · 10 ✓ → + WEIGHT → BACK TO 6 | Black |
+| 5 | They're small jumps, but done every few weeks for a whole year, they add up to a lot. | EN1-G5 | Staircase over 12 months · SMALL JUMPS × 1 YEAR | Black |
+| 6 | That's why you need to log every set. If you don't write it down, you don't know if you're progressing or just guessing. | EN1-G6 | LOG EVERY SET · SET 1 · SET 2 · SET 3 | A4 |
+| 7 | This is how I've always trained, and it's how I set the strict curl record at FIBO. | EN1-G7 | STRICT CURL RECORD · FIBO | A1 |
+| 8 | Comment the word OVERLOAD and I'll send you a class on how to apply it to your training. | EN1-G8 | COMMENT «OVERLOAD» | Full screen |
 
-La variante 1 en inglés. Se publica la misma semana y se compara el número de comentarios con la española.
+### V2 EN · Strength and muscle blocks · comment PLAN (~45 s)
 
-| Time | On screen | Behind | Script |
-|---|---|---|---|
-| 0–5 s | Title: PROGRESSIVE OVERLOAD | Clip of his FIBO record | «If you haven't gone up on a single lift in 3 months, you're not training to grow. You're maintaining.» |
-| 5–15 s | Box: 1 · MORE WEIGHT | Table «Wk 1: 100 kg × 8 → Wk 4: 105 kg × 8» | «The obvious one: same exercise, same reps, more weight. But you can't add weight every single week.» |
-| 15–28 s | Box: 2 · MORE REPS | Table «100 kg × 6 → × 7 → × 8 → up to 105» | «That's why I use a rep range. Hit the top of the range with good form, add weight, drop back down. That's double progression.» |
-| 28–40 s | Box: 3 · BETTER REPS | His strict curl | «The one nobody talks about: same weight, more control, more range, no swinging. My record is in the STRICT curl. No cheating.» |
-| 40–50 s | Box: TRACK EVERYTHING | Notebook or app | «If you don't write it down, you don't know if you're progressing. And if you're not progressing, your physique isn't changing.» |
-| 50–55 s | COMMENT «OVERLOAD» | Face full screen | «Comment OVERLOAD and I'll send you how I program it.» |
+| # | Elias says | Graphic | On-screen text | Behind |
+|---|---|---|---|---|
+| 1 | Been fighting for months to add two kilos to the bar? Your program might not be the problem. | EN2-G1 | STUCK? · +2 KG… FOR MONTHS | A2 |
+| 2 | A strength block teaches you to use the muscle you already have. But once you're efficient, it's time to build more. | EN2-G2 | STRENGTH BLOCK · USE THE MUSCLE YOU HAVE | Black |
+| 3 | So I spend part of the year gaining size. More reps, more accessories, and sets close to failure. | EN2-G3 | MUSCLE BLOCK · + REPS · + ACCESSORIES · CLOSE TO FAILURE | Black |
+| 4 | More muscle today means more weight on the bar tomorrow. Alternate blocks and your strength starts moving again. | EN2-G4 | STRENGTH → MUSCLE → STRENGTH ↑ · MORE MUSCLE TODAY = MORE WEIGHT TOMORROW | Black |
+| 5 | I've lived it in my own body. Strong and a crazy physique, you don't have to choose. | EN2-G5 | STRONG AND A CRAZY PHYSIQUE · YOU DON'T HAVE TO CHOOSE | A5 |
+| 6 | Comment the word PLAN and I'll send you a class on how to set up your strength and muscle blocks. | EN2-G6 | COMMENT «PLAN» | Full screen |
 
-Qué se mide: comentarios con la palabra clave en las primeras 48 h, ES contra EN. Si el inglés da al menos la mitad que el español, se prueba un segundo green screen en inglés (PROGRAM), traduciendo la variante 2.
+Qué se mide: comentarios con la palabra clave en las primeras 48 h, español contra inglés. Si el inglés saca al menos la mitad que el español, se mantiene un green screen en inglés por semana.
 
 ## 8 guiones de yapping
 
 A cámara, en el gimnasio o en el coche, 30–45 s. Plano fijo, subtítulos. Directo y seco.
 
 **1 · «Entrenar duro no basta»**
-«Entrené 2 años sin fallar ni un día. Y no cambié. No era falta de ganas. Era falta de comida y de un plan. Entrenar duro no basta. Tienes que comer para crecer y progresar en cada sesión. Si llevas tiempo igual, empieza por ahí. Comenta MÉTODO.»
+«Entrené 2 años sin fallar ni un día. Y no cambié. No era falta de ganas. Era falta de comida y de un plan. Entrenar duro no basta. Tienes que comer para crecer y progresar en cada sesión. Si llevas tiempo igual, empieza por ahí. Comenta PLAN.»
 
 **2 · «Subir de peso no es mejorar el físico»**
-«Mi primer volumen llegué a 128 kilos. Y no me gustaba lo que veía. Había ganado más grasa que músculo. Subir de peso no es lo mismo que mejorar el físico. Un volumen se hace con calorías controladas y sobrecarga, no comiendo todo lo que ves. Comenta PROGRAMACIÓN.»
+«Mi primer volumen llegué a 128 kilos. Y no me gustaba lo que veía. Había ganado más grasa que músculo. Subir de peso no es lo mismo que mejorar el físico. Un volumen se hace con calorías controladas y sobrecarga, no comiendo todo lo que ves. Comenta PLAN.»
 
 **3 · «Me arranqué el pectoral»**
-«Preparando un campeonato me arranqué el pectoral del hueso. Cirugía, complicaciones, y tres semanas sin mover el brazo. Lo que aprendí: el que dura es el que gana. Calienta, escucha tu cuerpo y no busques un récord cada día. Esto no es consejo médico, es lo que me pasó a mí. Comenta MÉTODO.»
+«Preparando un campeonato me arranqué el pectoral del hueso. Cirugía, complicaciones, y tres semanas sin mover el brazo. Lo que aprendí: el que dura es el que gana. Calienta, escucha tu cuerpo y no busques un récord cada día. Esto no es consejo médico, es lo que me pasó a mí. Comenta PLAN.»
 
 **4 · «Fuerte y que se note»**
 «Mucha gente cree que tiene que elegir: o fuerte, o estético. Yo no elegí. Los básicos te hacen fuerte y el volumen bien hecho te hace grande. Si los combinas por temporadas, tienes las dos cosas. No hay otra. Comenta SOBRECARGA.»
@@ -256,7 +265,7 @@ A cámara, en el gimnasio o en el coche, 30–45 s. Plano fijo, subtítulos. Dir
 «Pregunta rápida: ¿cuánto hiciste en press banca hace 4 semanas? Si no lo sabes, no estás progresando, estás adivinando. Apunta cada serie. Peso y repeticiones. Y la próxima vez, un poco más. Así de simple. Comenta SOBRECARGA.»
 
 **7 · «Perdí años por miedo a comer»** (ángulo 7)
-«Durante años comí menos de lo que necesitaba. Entrenaba cada día y no cambiaba. Le tenía miedo a la comida, y eso me costó años. Hoy lo tengo claro: comer suficiente es parte del entrenamiento. Sin recursos no hay progreso. Si te pasa algo parecido con la comida, pide ayuda a un profesional. Yo tardé en hacerlo. Comenta MÉTODO.»
+«Durante años comí menos de lo que necesitaba. Entrenaba cada día y no cambiaba. Le tenía miedo a la comida, y eso me costó años. Hoy lo tengo claro: comer suficiente es parte del entrenamiento. Sin recursos no hay progreso. Si te pasa algo parecido con la comida, pide ayuda a un profesional. Yo tardé en hacerlo. Comenta PLAN.»
 
 **8 · «Sube la comida poco a poco»** (ángulo 7)
 «Si llevas tiempo comiendo poco y de golpe intentas comer el doble, ni tu estómago ni tu cabeza lo aguantan. Y lo dejas. Yo lo hice poco a poco: un poco más cada semana, hasta que el cuerpo se acostumbra. Prepárate poco a poco para que a nivel digestivo y mental aguante. Comer suficiente también es sobrecarga. Comenta SOBRECARGA.»
@@ -273,4 +282,4 @@ Mismo estilo que los yapping o los green screen. El guion completo, el flujo del
 
 ## Qué hace el setter con los comentarios
 
-Cada comentario con SOBRECARGA, PROGRAMACIÓN, MÉTODO, OVERLOAD o PROGRAM recibe un DM. Los de RETO y FREE (la pieza gratis) tienen su propio flujo. El flujo está en la parte 6 (Lanzamiento y llamada).
+Cada comentario con SOBRECARGA, PLAN, BRAZOS u OVERLOAD (o PLAN en inglés) recibe un DM. Los de RETO y FREE (la pieza gratis) tienen su propio flujo. El flujo está en la parte 6 (Lanzamiento y llamada).

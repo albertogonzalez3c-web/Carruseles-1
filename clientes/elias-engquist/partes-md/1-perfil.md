@@ -136,7 +136,7 @@ Tiene 3 fijadas. Recomendación:
 **Fijadas (fila 1)**
 
 1. «NEW STRICT CURL WORLDRECORD AT FIBO 2026» → se queda. Es su mejor prueba.
-2. Un reel nuevo: **«Por qué llevé 2 años igual (y cómo lo arreglé)»**, su historia en 45–60 s. Sin cifras de peso bajo; sí «entrenar duro no basta», su mujer, comer bien, el volumen y la definición. Cierre: «Comenta MÉTODO».
+2. Un reel nuevo: **«Por qué llevé 2 años igual (y cómo lo arreglé)»**, su historia en 45–60 s. Sin cifras de peso bajo; sí «entrenar duro no basta», su mujer, comer bien, el volumen y la definición. Cierre: «Comenta PLAN».
 3. Un reel o carrusel nuevo: **«Así trabajo con mis clientes»**, el resumen de la destacada COACHING en 6–8 frases. Cierre: «Escríbeme COACH».
 
 La boda y «World record at 21» (que es suya) pasan a la fila 2 o se desfijan. **[confirmar con Elias, la boda es personal]**

@@ -11,7 +11,7 @@ Precios siempre **propuesta, confirmar** (parte 5).
 - Perfil cambiado: nombre, categoría Coach, bio en español (parte 1).
 - Destacadas COACHING (ES) y COACHING EN subidas.
 - Landing publicada y en la bio.
-- Green screen variante 1 (SOBRECARGA) y variante 2 (PROGRAMACIÓN) grabados, más el de inglés (OVERLOAD).
+- Green screen variante 1 (SOBRECARGA) y variante 2 (PLAN) grabados, más el de inglés (OVERLOAD).
 - Clase A grabada en Loom, en español y, si da tiempo, en inglés.
 - Calendly ES (https://calendly.com/eliasengquistbusiness/30min) y EN (https://calendly.com/eliasengquistbusiness/30-minute-meeting-clone) con 3–4 huecos al día del 28 al 3. Los dos son una videollamada gratis de 30 min en la que Elias analiza tu caso.
 - Vídeo «Llevo gratis a uno de los que comenten» grabado (ES y versión corta EN) y las bases escritas en la descripción.
@@ -24,10 +24,10 @@ Precios siempre **propuesta, confirmar** (parte 5).
 | Día | Historias | Reel / publicación | Setter |
 |---|---|---|---|
 | Lun 28 | «Esta semana abro 5 plazas en español y 5 en inglés. Te cuento el miércoles.» + encuesta «¿Te interesa?» + detrás de entrenar a otros | Green screen variante 1 (SOBRECARGA) | Escribe a todos los que votan «sí» en la encuesta |
-| Mar 29 | Su historia en 4 historias (versión corta, sin peso bajo) + caja de preguntas + detrás de entrenar a otros | Yapping «Entrenar duro no basta» (comenta MÉTODO) | DM a cada comentario. Reserva llamadas |
-| Mié 30 | «Abiertas las plazas. 5 + 5. Escríbeme COACH.» + enlace a la destacada COACHING + detrás de entrenar a otros | Green screen variante 2 (PROGRAMACIÓN) + green screen EN (OVERLOAD) | DMs + llamadas |
+| Mar 29 | Su historia en 4 historias (versión corta, sin peso bajo) + caja de preguntas + detrás de entrenar a otros | Yapping «Entrenar duro no basta» (comenta PLAN) | DM a cada comentario. Reserva llamadas |
+| Mié 30 | «Abiertas las plazas. 5 + 5. Escríbeme COACH.» + enlace a la destacada COACHING + detrás de entrenar a otros | Green screen variante 2 (PLAN) + green screen EN (OVERLOAD) | DMs + llamadas |
 | Jue 31 | Plazas que quedan (solo si es real: «Quedan 3 en español») + aviso del vídeo gratis («comenta RETO») + respuestas a la caja + detrás de entrenar a otros | **Vídeo «Llevo gratis a uno de los que comenten»** (RETO; en inglés, FREE), por la mañana. El clip de YouTube de rol de entrenador pasa a historias | DMs y llamadas por la mañana. Pasos 1 y 2 del flujo RETO a cada comentario. Nochevieja: nada por la tarde |
-| Vie 1 | Ligero: entreno de año nuevo y «sigue abierto hasta el domingo» + detrás de entrenar a otros | Green screen variante 3 (MÉTODO) | Solo respuestas. Llamadas si alguien las pide |
+| Vie 1 | Ligero: entreno de año nuevo y «sigue abierto hasta el domingo» + detrás de entrenar a otros | Green screen variante 3 (BRAZOS) | Solo respuestas. Llamadas si alguien las pide |
 | Sáb 2 | Plazas que quedan + pantalla planificando a alguien + detrás de entrenar a otros. Por la noche: «Ya he elegido. Le escribo en privado» | Yapping «Si te aburres, ponte un reto» (escríbeme COACH) | DMs + llamadas. Comentarios RETO cerrados a las 18:00; Elias elige; por la noche, paso 3 del flujo RETO a los no elegidos |
 | Dom 3 | «Último día de la semana de lanzamiento. Si quieres una de las plazas, reserva hoy tu llamada.» Una historia por la mañana y otra por la tarde + el elegido del vídeo RETO, solo si da permiso + detrás de entrenar a otros | Reel de rol de entrenador (planificando en el portátil) | Seguimiento a todos los que no reservaron, dijeron «lo pienso» o comentaron RETO y no contestaron |
 
@@ -115,7 +115,7 @@ Si hay cualquier señal de trastorno de la conducta alimentaria, menor de edad o
 
 Mensajes cortos. Uno, esperar respuesta, el siguiente. Nunca un bloque de texto. **[confirmar con Alberto si el setter firma como Elias o como su equipo]**
 
-**1 · Respuesta al comentario** (SOBRECARGA, PROGRAMACIÓN o MÉTODO)
+**1 · Respuesta al comentario** (SOBRECARGA, PLAN o BRAZOS)
 > ¡Buenas! Te paso lo prometido 👇 [enlace a la clase en Loom]
 > Una pregunta para orientarte mejor: ¿cuánto tiempo llevas entrenando?
 
@@ -168,7 +168,7 @@ Si hay cualquier señal de trastorno de la conducta alimentaria o un problema de
 
 Same rules: short messages, one at a time, no prices in DMs.
 
-**1 · Reply to the comment** (OVERLOAD or PROGRAM)
+**1 · Reply to the comment** (OVERLOAD or PLAN)
 > Hey! Here's what I promised 👇 [Loom class link]
 > Quick question so I can point you the right way: how long have you been training?
 

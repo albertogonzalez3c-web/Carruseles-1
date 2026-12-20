@@ -69,41 +69,69 @@ function twoBoxes(strike) {
   return row(b('ESTÍMULO', 'sobrecarga', false) + b('RECURSOS', 'comida + descanso', strike), 36);
 }
 
-// ---------- gráficas (texto = green-screen-montaje.md) ----------
+function stairs(label) {
+  // Escalera de 12 peldaños (12 meses), sin números de peso
+  const steps = Array.from({ length: 12 }, (_, i) => `<rect x="${60 + i * 72}" y="${470 - (i + 1) * 30}" width="72" height="${(i + 1) * 30}" fill="${i === 11 ? RED : '#fff'}" stroke="#0D0D0D" stroke-width="4"/>`).join('');
+  return `<svg width="1000" height="560" viewBox="0 0 1000 560"><rect width="1000" height="560" fill="#0D0D0D" opacity=".82"/>${steps}
+    <path d="M60 470H940" stroke="#8a8a8a" stroke-width="5"/>
+    <text x="500" y="535" text-anchor="middle" class="svgt" font-size="54" fill="#fff">${label}</text></svg>`;
+}
+
+function logCard(head, rows) {
+  const r = rows.map((t) => `<div class="lr"><span>${t}</span><span class="lh">___ kg × ___</span></div>`).join('');
+  return `<div class="log"><div class="lt">${head}</div>${r}</div>`;
+}
+
+const tri = (a, b, c, size = 60) => col(chip(a, size) + chip(b, size) + chip(c, size), 18);
+const flow = (a, b, c, s = 70) => row(boxW(a, s) + arrowR(50) + boxW(b, s) + arrowR(50) + boxW(c, s), 10);
+
+// ---------- gráficas (texto = ../green-screen-montaje.md, frase a frase) ----------
 const GRAFICAS = {
-  // Variante 1 · SOBRECARGA
-  'V1-G1': col(title('SOBRECARGA<br>PROGRESIVA', 170)),
-  'V1-G2': col(head('1', 'MÁS PESO') + sp(20) + weekCard('SEMANA 1 · 100 kg × 8', 'SEMANA 4 · 105 kg × 8')),
-  'V1-G3': col(head('2', 'MÁS REPETICIONES') + sp(20) + reps(['100 × 6', '100 × 7', '100 × 8', '105 × 6']) + sp(10) + boxW('DOBLE PROGRESIÓN', 70)),
-  'V1-G4': col(head('3', 'MEJOR REPETICIÓN') + sp(16) + row(chip('CONTROL', 64) + chip('RANGO COMPLETO', 64)) + chip('SIN BALANCEO', 64), 22),
-  'V1-G5': col(boxB('APÚNTALO TODO', 120, 'padding:26px 48px 20px')),
-  'V1-G6': cta('SOBRECARGA'),
+  // V1 · Carga progresiva · SOBRECARGA
+  'V1-G1': col(title('¿LOS MISMOS<br>PESOS?', 170) + sp(20) + boxW(`${red('CERO')} MOTIVOS PARA CRECER`, 66)),
+  'V1-G2': col(boxB('CARGA PROGRESIVA', 100) + sp(24) + tri('+ PESO', '+ REPETICIONES', 'MEJOR TÉCNICA', 70)),
+  'V1-G3': col(boxB('DOBLE PROGRESIÓN', 100) + sp(10) + boxW(`RANGO ${red('6–10')}`, 76) + sp(20) + reps(['6', '7', '8', '9', '10']) + sp(10) + title('MISMO PESO', 90)),
+  'V1-G4': col(row(chip('10') + chip('10') + chip('10') + `<span class="ok">✓</span>`, 16) + arrowD(80) + boxW(`${red('+')} PESO`, 100) + arrowD(80) + boxB('VUELVES A 6', 90)),
+  'V1-G5': col(stairs('12 MESES') + sp(20) + boxW(`SALTOS PEQUEÑOS ${red('× 1 AÑO')}`, 66)),
+  'V1-G6': col(boxB('APÚNTALO TODO', 110) + sp(24) + logCard('REGISTRO', ['SERIE 1', 'SERIE 2', 'SERIE 3'])),
+  'V1-G7': col(title('RÉCORD DE<br>CURL ESTRICTO', 150) + sp(16) + boxW(red('FIBO'), 110)),
+  'V1-G8': cta('SOBRECARGA'),
 
-  // Variante 2 · PROGRAMACIÓN
-  'V2-G1': col(title(`${red('2')} AÑOS<br>IGUAL`, 200)),
-  'V2-G2a': col(twoBoxes(false)),
-  'V2-G2b': col(twoBoxes(true)),
-  'V2-G3': col(chart()),
-  'V2-G4': col(timeline2() + sp(40) + boxW(`EN TODAS: ${red('PROGRESAR')}`, 80)),
-  'V2-G5': col(title('FÍSICO<br>DE RÉCORD', 190)),
-  'V2-G6': cta('PROGRAMACIÓN'),
+  // V2 · Bloques de fuerza y de músculo · PLAN
+  'V2-G1': col(title('¿ESTANCADO?', 180) + sp(20) + boxW(`${red('+2 KG')}… DESDE HACE MESES`, 64)),
+  'V2-G2': col(boxB('BLOQUE DE FUERZA', 100) + sp(20) + boxW('USAR EL MÚSCULO<br>QUE YA TIENES', 70, 'white-space:normal')),
+  'V2-G3': col(boxB('BLOQUE DE MÚSCULO', 100) + sp(24) + tri('+ REPETICIONES', '+ ACCESORIOS', 'CERCA DEL FALLO', 70)),
+  'V2-G4': col(flow('FUERZA', 'MÚSCULO', `FUERZA ${red('↑')}`) + sp(36) + boxB(`MÁS MÚSCULO HOY<br>= ${red('MÁS PESO MAÑANA')}`, 70, 'white-space:normal')),
+  'V2-G5': col(title('FUERTE Y<br>CON FÍSICO', 170) + sp(16) + boxW(`NO TIENES QUE ${red('ELEGIR')}`, 72)),
+  'V2-G6': cta('PLAN'),
 
-  // Variante 3 · MÉTODO
-  'V3-G1': col(title('FÍSICO<br>DE RÉCORD', 180) + sp(10) + boxW('CÓMO ORGANIZAR TU AÑO', 72)),
-  'V3-G2': col(year(0) + sp(30) + row(chip('BÁSICOS') + chip('3–6 REPS') + chip('MANTENIMIENTO'), 18)),
-  'V3-G3': col(year(1) + sp(30) + row(chip('MÁS VOLUMEN') + chip('8–12 REPS') + chip('SUPERÁVIT'), 18)),
-  'V3-G4': col(boxB('LAS CALORÍAS DECIDEN', 96) + sp(20) + boxW('DÉFICIT', 76) + arrowD(80) + boxW('MANTENER LA FUERZA', 76), 18),
-  'V3-G5': col(boxB(`EN TODAS: ${red('SOBRECARGA')}`, 84) + sp(20) + title(`${red('+')}100 KG`, 230)),
-  'V3-G6': cta('MÉTODO'),
+  // V3 · Brazos · BRAZOS
+  'V3-G1': col(title('BRAZOS', 220) + sp(10) + boxW(`MENOS SERIES, ${red('MEJORES SERIES')}`, 62)),
+  'V3-G2': col(row(boxB('ANTES', 70) + boxW(`1 DÍA DE BRAZOS <span class="r">✗</span>`, 70), 0) + arrowD(80) + row(boxB('AHORA', 70) + boxW(`3 VECES POR SEMANA <span class="r">✓</span>`, 64), 0)),
+  'V3-G3': col(chip(`${red('1')} · REPARTE EN 2–3 SESIONES`, 62) + chip(`${red('2')} · PRIMERO LO QUE PRIORIZAS`, 62) + chip(`${red('3')} · MENOS SERIES, ENTERAS`, 62), 22),
+  'V3-G4': col(boxB('CADA SEMANA', 100) + sp(20) + row(boxW(`${red('+1')} REPETICIÓN`, 70) + title('O', 80) + boxW(`${red('+')} PESO`, 70), 22)),
+  'V3-G5': col(title('RÉCORD DE<br>CURL ESTRICTO', 150) + sp(16) + boxW(red('FIBO'), 110)),
+  'V3-G6': cta('BRAZOS'),
 
-  // Variante EN · OVERLOAD
-  'EN-G1': col(title('PROGRESSIVE<br>OVERLOAD', 170)),
-  'EN-G2': col(head('1', 'MORE WEIGHT') + sp(20) + weekCard('WEEK 1 · 100 kg × 8', 'WEEK 4 · 105 kg × 8')),
-  'EN-G3': col(head('2', 'MORE REPS') + sp(20) + reps(['100 × 6', '100 × 7', '100 × 8', '105 × 6']) + sp(10) + boxW('DOUBLE PROGRESSION', 70)),
-  'EN-G4': col(head('3', 'BETTER REPS') + sp(16) + row(chip('CONTROL', 64) + chip('FULL RANGE', 64)) + chip('NO SWINGING', 64), 22),
-  'EN-G5': col(boxB('TRACK EVERYTHING', 120, 'padding:26px 48px 20px')),
-  'EN-G6': cta('OVERLOAD', 'COMMENT'),
+  // EN1 · Progressive overload · OVERLOAD
+  'EN1-G1': col(title('SAME<br>WEIGHTS?', 180) + sp(20) + boxW(`${red('ZERO')} REASON TO GROW`, 70)),
+  'EN1-G2': col(boxB('PROGRESSIVE OVERLOAD', 88) + sp(24) + tri('+ WEIGHT', '+ REPS', 'BETTER TECHNIQUE', 70)),
+  'EN1-G3': col(boxB('DOUBLE PROGRESSION', 96) + sp(10) + boxW(`RANGE ${red('6–10')}`, 76) + sp(20) + reps(['6', '7', '8', '9', '10']) + sp(10) + title('SAME WEIGHT', 90)),
+  'EN1-G4': col(row(chip('10') + chip('10') + chip('10') + `<span class="ok">✓</span>`, 16) + arrowD(80) + boxW(`${red('+')} WEIGHT`, 100) + arrowD(80) + boxB('BACK TO 6', 90)),
+  'EN1-G5': col(stairs('12 MONTHS') + sp(20) + boxW(`SMALL JUMPS ${red('× 1 YEAR')}`, 70)),
+  'EN1-G6': col(boxB('LOG EVERY SET', 110) + sp(24) + logCard('LOG', ['SET 1', 'SET 2', 'SET 3'])),
+  'EN1-G7': col(title('STRICT CURL<br>RECORD', 160) + sp(16) + boxW(red('FIBO'), 110)),
+  'EN1-G8': cta('OVERLOAD', 'COMMENT'),
+
+  // EN2 · Strength and muscle blocks · PLAN
+  'EN2-G1': col(title('STUCK?', 220) + sp(20) + boxW(`${red('+2 KG')}… FOR MONTHS`, 70)),
+  'EN2-G2': col(boxB('STRENGTH BLOCK', 104) + sp(20) + boxW('USE THE MUSCLE<br>YOU HAVE', 72, 'white-space:normal')),
+  'EN2-G3': col(boxB('MUSCLE BLOCK', 104) + sp(24) + tri('+ REPS', '+ ACCESSORIES', 'CLOSE TO FAILURE', 70)),
+  'EN2-G4': col(flow('STRENGTH', 'MUSCLE', `STRENGTH ${red('↑')}`, 56) + sp(36) + boxB(`MORE MUSCLE TODAY<br>= ${red('MORE WEIGHT TOMORROW')}`, 64, 'white-space:normal')),
+  'EN2-G5': col(title('STRONG AND A<br>CRAZY PHYSIQUE', 140) + sp(16) + boxW(`YOU DON'T HAVE TO ${red('CHOOSE')}`, 66)),
+  'EN2-G6': cta('PLAN', 'COMMENT'),
 };
+const CTAS = new Set(['V1-G8', 'V2-G6', 'V3-G6', 'EN1-G8', 'EN2-G6']);
 
 const CSS = `
 *{box-sizing:border-box;margin:0;padding:0}
@@ -130,6 +158,11 @@ body{font-family:Anton,'Bebas Neue',Impact,sans-serif;color:#fff;-webkit-font-sm
 .sub2{color:#333}
 .strk{position:relative;display:inline-block}
 .strk:after{content:"";position:absolute;left:-18px;right:-18px;top:54%;height:14px;background:${RED};transform:rotate(-4deg)}
+.ok{font-family:Arial,sans-serif;font-size:90px;color:${RED};text-shadow:0 2px 8px rgba(0,0,0,.9)}
+.log{background:#fff;color:#0D0D0D;width:760px;padding:26px 40px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.lt{font-size:60px;border-bottom:5px solid #0D0D0D;padding-bottom:10px;margin-bottom:10px}
+.lr{display:flex;justify-content:space-between;font-size:56px;padding:12px 0;border-bottom:2px solid #ccc}
+.lh{font-family:Oswald,sans-serif;color:#777}
 .tli{display:flex;flex-direction:column;align-items:center}
 .svgt{font-family:Anton}
 .year{position:relative;display:flex;width:1000px;height:190px;gap:0;background:#0D0D0D;padding:0}
@@ -143,7 +176,7 @@ body{font-family:Anton,'Bebas Neue',Impact,sans-serif;color:#fff;-webkit-font-sm
 `;
 
 function page(id, inner) {
-  const mid = /-G6$/.test(id);
+  const mid = CTAS.has(id);
   return `<!doctype html><html><head><meta charset="utf-8">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Oswald:wght@600&display=block" rel="stylesheet">
