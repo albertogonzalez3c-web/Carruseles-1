@@ -10,7 +10,7 @@
 | 02 | S2 | Corrección de técnica | El press inclinado que no me hacía crecer el pecho | Técnica · pecho |
 | 03 | S2 | Lo que como en un día | Lo que como en un día de volumen limpio | Comer variado |
 | 04 | S2 | Carrusel conexión | De 60 a 90 kilos y no me gustaba lo que veía | Tu historia · volumen |
-| 05 | S2 | Entrena conmigo | Espalda para verte más ancho | Verse más ancho |
+| 05 | S2 | Entrena conmigo | Espalda y hombro para verte más masculino | Verse más masculino |
 | 06 | S2 | Voz en off | En el gimnasio me veía bien y en casa fatal | Espejo y fotos |
 | 07 | S3 (14–20) | Físico con mensaje | Con 90 kilos no me veía grande, me veía gordo | Error de volumen |
 | 08 | S3 | Carrusel valor | 5 errores de volumen que cometí yo | Error de volumen |
@@ -117,19 +117,19 @@ Más suave que el resto: **2 bloques al día** (mañana y tarde-noche) de 2–3 
 **Cierre / CTA:** "Sígueme: este mes te cuento cada paso."
 **Pie de post:** Si estás en volumen y cada vez te ves más blando, no estás solo. Yo llegué a 90 kilos así.
 
-### 05 · Semana 2 · ENTRENA CONMIGO — "Espalda para verte más ancho"
-**Ángulo:** Verse más ancho. Lo que busca tu cliente: que se le vea la forma en V con camiseta.
-**Mensaje central:** La anchura sale de la espalda y del hombro lateral, no de hacer más pecho.
-**Ganchos:** 1. "Si quieres verte más ancho con camiseta, entrena esto." 2. "Mi día de espalda, ejercicio por ejercicio." 3. "Lo que hago para que la espalda se vea ancha."
+### 05 · Semana 2 · ENTRENA CONMIGO — "Espalda y hombro para verte más masculino"
+**Ángulo:** Verse más masculino. Lo que busca tu cliente: dejar de verse como un crío y que se le vea la forma en V con camiseta.
+**Mensaje central:** Lo que más masculino te hace ver es la espalda y el hombro lateral, no hacer más pecho.
+**Ganchos:** 1. "Si quieres dejar de verte como un crío con camiseta, entrena esto." 2. "Mi día de espalda, ejercicio por ejercicio." 3. "Lo que hago para que la espalda se vea ancha."
 **Guion:**
 1. (Clips de tu sesión real con el nombre de cada ejercicio encima.)
 2. [Ejercicio 1 de tu rutina de hoy]: [la clave técnica que usas].
 3. [Ejercicio 2]: [la clave].
 4. [Ejercicio 3]: [la clave].
-5. Elevaciones laterales al final: el hombro lateral también te hace ver más ancho.
+5. Elevaciones laterales al final: el hombro lateral es lo que más cambia tu silueta de frente.
 6. Pocas series, bien hechas y cerca del fallo. No hace falta más.
 **Cierre / CTA:** "Guárdalo y pruébalo esta semana."
-**Pie de post:** Durante años entrené pecho y brazo y me veía estrecho. Esto es lo que cambió.
+**Pie de post:** Durante años entrené pecho y brazo y seguía pareciendo un crío. Esto es lo que cambió.
 
 ### 06 · Semana 2 · VOZ EN OFF — "En el gimnasio me veía bien y en casa fatal"
 **Ángulo:** Espejo y fotos. Al que se hace fotos en casa y se desanima.
