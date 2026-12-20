@@ -56,7 +56,7 @@ Cada pieza acaba con la palabra clave: **«Comenta SOBRECARGA»** o **«Escríbe
    Frases en cámara: «Más lento abajo.» «Esa no cuenta, no has llegado abajo.» «Esta sí cuenta como repetición.» «La semana que viene, 2,5 kg más.»
    Texto en pantalla: «Corrigiendo a un chico al que estoy ayudando».
 2. **Planificando la semana de alguien en el portátil** (estilo Lean Protocol).
-   Plano: pantalla con la hoja de progresión o la app **[confirmar app]**, sus manos, él explicando en voz baja.
+   Plano: pantalla con la hoja de progresión o la app Norin, sus manos, él explicando en voz baja.
    Guion: «Este chico lleva un año igual en banca. Semana 1: 100 kg × 8. Semana 2: 100 × 9. Semana 3: 102,5 × 8. Si no puede, no sube. Así de simple.»
 3. **Videollamada o revisión con un cliente.**
    Plano: él al portátil con cascos, la cara y la voz del otro ocultas o con permiso.
@@ -160,6 +160,19 @@ Momentos clip:
 4. «Come en mantenimiento, así que le toca fase de fuerza.»
 5. «Si quieres que te lo haga a ti, escríbeme COACH.»
 
+### Vídeo extra (ángulo 7, la comida)
+
+**«Cómo subo calorías sin reventarme la digestión»**
+Qué grabar: un día de comidas, contando cómo reparte la comida en el día y cómo fue subiendo poco a poco con los años. Solo lo que hace él de verdad, sin inventar cantidades. Entre comida y comida, una sesión corta.
+Momentos clip:
+
+1. «Durante años comí menos de lo que necesitaba. Me costó años de progreso.»
+2. «No pasas de comer poco a comer el doble en una semana. Se sube poco a poco.»
+3. «Hay que preparar el cuerpo poco a poco, para que a nivel digestivo y mental aguante.»
+4. «Comer suficiente también es sobrecarga. Sin recursos no hay progreso.»
+
+Cierre del vídeo: «Si te pasa algo parecido con la comida, pide ayuda a un profesional.» Sin cifras de peso bajo y sin hablar de perder peso. Va de comer para crecer.
+
 ---
 
 ## Green screen técnico (con palabra clave)
@@ -218,7 +231,7 @@ La variante 1 en inglés. Se publica la misma semana y se compara el número de 
 
 Qué se mide: comentarios con la palabra clave en las primeras 48 h, ES contra EN. Si el inglés da al menos la mitad que el español, se prueba un segundo green screen en inglés (PROGRAM), traduciendo la variante 2.
 
-## 6 guiones de yapping
+## 8 guiones de yapping
 
 A cámara, en el gimnasio o en el coche, 30–45 s. Plano fijo, subtítulos. Directo y seco.
 
@@ -240,8 +253,22 @@ A cámara, en el gimnasio o en el coche, 30–45 s. Plano fijo, subtítulos. Dir
 **6 · «Apunta tus pesos»**
 «Pregunta rápida: ¿cuánto hiciste en press banca hace 4 semanas? Si no lo sabes, no estás progresando, estás adivinando. Apunta cada serie. Peso y repeticiones. Y la próxima vez, un poco más. Así de simple. Comenta SOBRECARGA.»
 
+**7 · «Perdí años por miedo a comer»** (ángulo 7)
+«Durante años comí menos de lo que necesitaba. Entrenaba cada día y no cambiaba. Le tenía miedo a la comida, y eso me costó años. Hoy lo tengo claro: comer suficiente es parte del entrenamiento. Sin recursos no hay progreso. Si te pasa algo parecido con la comida, pide ayuda a un profesional. Yo tardé en hacerlo. Comenta MÉTODO.»
+
+**8 · «Sube la comida poco a poco»** (ángulo 7)
+«Si llevas tiempo comiendo poco y de golpe intentas comer el doble, ni tu estómago ni tu cabeza lo aguantan. Y lo dejas. Yo lo hice poco a poco: un poco más cada semana, hasta que el cuerpo se acostumbra. Prepárate poco a poco para que a nivel digestivo y mental aguante. Comer suficiente también es sobrecarga. Comenta SOBRECARGA.»
+
+Reglas del ángulo 7: nada de cifras de peso bajo (los 38 kg no salen), nada de perder peso ni restringir. Si la pieza toca su historia con la comida, cierra con la línea de ayuda, como el 7.
+
+---
+
+## Pieza del lanzamiento: «Llevo gratis a uno de los que comenten»
+
+Mismo estilo que los yapping o los green screen. El guion completo, el flujo del setter y las reglas están en la parte 6 (Lanzamiento y llamada). Palabra clave: **RETO** (en inglés, **FREE**).
+
 ---
 
 ## Qué hace el setter con los comentarios
 
-Cada comentario con SOBRECARGA, PROGRAMACIÓN, MÉTODO, OVERLOAD o PROGRAM recibe un DM. El flujo está en la parte 6 (Lanzamiento y llamada).
+Cada comentario con SOBRECARGA, PROGRAMACIÓN, MÉTODO, OVERLOAD o PROGRAM recibe un DM. Los de RETO y FREE (la pieza gratis) tienen su propio flujo. El flujo está en la parte 6 (Lanzamiento y llamada).

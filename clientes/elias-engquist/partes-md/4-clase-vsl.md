@@ -42,8 +42,8 @@ Comer poco y pretender marcas. Sin comida no hay sobrecarga que aguante.
 Y buscar un récord cada día. Así es como te lesionas. Yo me arranqué el pectoral. Esto es largo plazo.»
 
 **Pantalla 6 · Cierre** (6:45–8:30)
-«Esto es lo que hago con la gente con la que trabajo en THE BUILT METHOD: un programa por temporadas, con progresión semana a semana, la comida ajustada a la fase y yo revisando que se cumpla. Para los que se aburren, además, un reto: curl estricto o dominadas con lastre.
-Si quieres que lo veamos para tu caso, reserva una llamada conmigo. Son 30 minutos. Te digo si te puedo ayudar y, si no, te lo digo también. El enlace está debajo del vídeo. Este mes abro solo 5 plazas.»
+«Esto es lo que hago con la gente con la que trabajo en THE BUILT METHOD: un programa por temporadas, con progresión semana a semana, la comida ajustada a la fase, todo en la app, revisión conmigo cada semana y contacto diario por WhatsApp. Para los que se aburren, además, un reto: curl estricto o dominadas con lastre.
+Si quieres que lo veamos para tu caso, reserva una llamada conmigo. Son 30 minutos. Te digo si te puedo ayudar y, si no, te lo digo también. Es una videollamada gratis en la que analizo tu caso. El enlace está debajo del vídeo. Abro 5 plazas a este precio de lanzamiento.»
 
 ---
 
@@ -70,8 +70,8 @@ Si quieres que lo veamos para tu caso, reserva una llamada conmigo. Son 30 minut
 «Me arranqué el pectoral del hueso preparando un campeonato. Cirugía, complicaciones, tres semanas sin mover el brazo. Cuatro meses después, ya estaba otra vez batiendo marcas. Lo que me enseñó: cada fase tiene que dejarte sano para la siguiente. Esto no es consejo médico; es lo que me pasó a mí.»
 
 **Pantalla 7 · Cierre** (7:00–8:30)
-«Así trabajo en THE BUILT METHOD: decidimos la temporada según tu momento y tus calorías, programo la progresión semana a semana y reviso que se cumpla. Si te aburres, te pongo un reto aparte.
-Si quieres que planifiquemos tu año, reserva una llamada. 30 minutos. El enlace está debajo. Este mes hay solo 5 plazas.»
+«Así trabajo en THE BUILT METHOD: decidimos la temporada según tu momento y tus calorías, programo la progresión semana a semana en la app, lo revisamos juntos cada semana y hablamos a diario por WhatsApp. Si te aburres, te pongo un reto aparte.
+Si quieres que planifiquemos tu año, reserva una llamada. 30 minutos, gratis, por videollamada. El enlace está debajo. Abro 5 plazas a este precio de lanzamiento.»
 
 ---
 
@@ -90,13 +90,14 @@ Preparada, **no se pone todavía en la landing**. La landing funciona sin ella. 
 Una: sobrecarga progresiva. Cada semana, un poco más. Lo apuntamos todo.
 Dos: temporadas. Fuerza o hipertrofia según tu momento y tus calorías.
 Tres: fuerte y que se note, sin lesionarte. Pensamos en años, no en semanas.
-Y si te aburres, un reto aparte: curl estricto, dominadas con lastre.»
+Y si te aburres, un reto aparte: curl estricto, dominadas con lastre.
+Todo va en la app, Norin: el entrenamiento y la comida. Lo revisamos juntos cada semana y hablamos a diario por WhatsApp.»
 
 **2:45–3:30 · Para quién**
 «Es para ti si ya entrenas, quieres músculo y fuerza de verdad, y llevas tiempo igual o sin un plan. No es para quien busca una rutina gratis o resultados en un mes.»
 
 **3:30–4:00 · Precio y cierre**
-«Trabajo por trimestre, semestre o año, desde 350 euros los tres meses. Es precio de lanzamiento para los 10 primeros. Si encajas, reserva la llamada aquí debajo. Hablamos 30 minutos y te digo si puedo ayudarte y cómo.»
+«Trabajo por trimestre, semestre o año, desde 350 euros los tres meses. Es precio de lanzamiento para los 10 primeros. Abro 5 plazas a este precio. Si encajas, reserva la llamada aquí debajo. Es una videollamada gratis de 30 minutos: analizo tu caso y te digo si puedo ayudarte y cómo.»
 
 ---
 
@@ -115,13 +116,14 @@ Ready to record, **not on the landing yet**. Same structure as the Spanish one, 
 One: progressive overload. A little more every week, and we track everything.
 Two: seasons. Strength or hypertrophy, depending on where you're at and how much you're eating.
 Three: be strong and look like it, without getting hurt. We think in years, not weeks.
-And if you get bored easily, you get a side challenge. Strict curl, weighted pull-ups, something to chase.»
+And if you get bored easily, you get a side challenge. Strict curl, weighted pull-ups, something to chase.
+Everything's in the app, Norin: your training and your nutrition. We check in every week, and you can reach me on WhatsApp every day.»
 
 **2:45–3:30 · Who it's for**
 «This is for you if you already train, you want real size and real strength, and you've been stuck or you don't have a plan. It's not for you if you're looking for a free program or results in a month.»
 
 **3:30–4:00 · Price and next step**
-«I coach in three-month, six-month and twelve-month blocks, starting at 400 dollars for three months. That's launch pricing for the first ten people. If this sounds like you, book a call below. Thirty minutes. I'll tell you straight if I can help and how.»
+«I coach in three-month, six-month and twelve-month blocks, starting at 400 dollars for three months. That's launch pricing for the first ten people. I'm opening five spots at this price. If this sounds like you, book a call below. It's a free thirty-minute video call where I look at your case, and I'll tell you straight if I can help and how.»
 
 ---
 
@@ -153,5 +155,5 @@ Eating too little and expecting PRs. Without food, nothing holds.
 And trying to max out every day. That's how you get hurt. I tore my pec. This is a long game.»
 
 **Slide 6 · Close** (6:45–8:30)
-«This is what I do with the people I coach in THE BUILT METHOD: a program built in seasons, progression week by week, food matched to the phase, and me checking it actually gets done. If you get bored, a side challenge: strict curl or weighted pull-ups.
-If you want me to look at your case, book a call. Thirty minutes. I'll tell you if I can help, and if I can't, I'll tell you that too. Link's below. I'm only opening five spots this month.»
+«This is what I do with the people I coach in THE BUILT METHOD: a program built in seasons, progression week by week, food matched to the phase, all in the app, a check-in with me every week and daily contact on WhatsApp. If you get bored, a side challenge: strict curl or weighted pull-ups.
+If you want me to look at your case, book a call. Thirty minutes. I'll tell you if I can help, and if I can't, I'll tell you that too. It's a free video call where I look at your case. Link's below. I'm opening five spots at this launch price.»

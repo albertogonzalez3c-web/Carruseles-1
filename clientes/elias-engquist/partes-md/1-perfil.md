@@ -13,7 +13,7 @@ Primer paso, sin complicarse: perfil en español, una destacada del coaching en 
 - En el grid aparece la etiqueta «THE BUILT METHOD»: lo usamos como nombre del método. **[confirmar nombre del método]**
 - Un solo cliente hasta ahora, a 490 €.
 
-**Conflicto de datos:** la fijada dice «World record at 21 years old» y su historia dice «at just 22 years old». Además, en la miniatura de esa fijada no se ve claro que sea él. **[confirmar edad del récord y qué es esa fijada]**. Mientras tanto, en la landing y en los guiones decimos solo «récord del mundo de curl estricto», sin edad.
+La fijada «World record at 21 years old» es suya (confirmado por Alberto). Solo queda un detalle menor: esa fijada dice 21 años y su historia dice «at just 22 years old» **[confirmar edad, prioridad baja]**. Mientras tanto, en la landing y en los guiones decimos solo «récord del mundo de curl estricto», sin edad.
 
 ---
 
@@ -80,10 +80,10 @@ Misma estructura que la destacada de referencia (Lean Protocol). Elias no tiene 
    Texto: «Fase 2 · Hipertrofia. Más volumen y más comida. Mi volumen de 1,5 años: de 117 a 149 kg con 196 cm. Sin progresión no hay fase que valga.»
 6. **Plano:** él escribiendo en el portátil o la app.
    Texto: «Dieta adaptada a lo que te gusta comer y a la fase en la que estés. Sin dietas imposibles.»
-7. **Plano:** pantalla del plan en la app **[confirmar qué app usa]**.
-   Texto: «Te monto el plan en la app y me aseguro de que se ejecute bien: técnica, cargas y descanso. Si quieres, un reto aparte: curl estricto o dominadas lastradas.»
+7. **Plano:** pantalla del plan en la app Norin.
+   Texto: «Te monto el entrenamiento y la comida en la app (Norin) y me aseguro de que se ejecute bien: técnica, cargas y descanso. Si quieres, un reto aparte: curl estricto o dominadas lastradas.»
 8. **Plano:** él revisando un vídeo de técnica en el móvil.
-   Texto: «Revisión semanal y contacto directo conmigo **[confirmar: frecuencia de revisiones y si hay contacto diario]**. Y entrenamos con cabeza: rompí mi pectoral. No quiero que te pase.»
+   Texto: «Revisión conmigo cada semana y contacto diario por WhatsApp. Y entrenamos con cabeza: rompí mi pectoral. No quiero que te pase.»
 9. **Plano:** collage de sus fotos (volumen 117→149, definición 128→110, el curl en FIBO 2026, su vuelta tras la lesión). **[casos de clientes cuando los haya, con permiso]**
    Texto: «Si quieres ser fuerte y parecerlo, escríbeme COACH o reserva tu llamada 👇» + sticker de enlace a la landing (o al Calendly en español).
 
@@ -97,16 +97,17 @@ Mismos planos, textos en inglés:
 4. «Phase 1 · Strength. Heavy basics, low reps, maintenance calories or a bit above. Every week, more weight or more reps.»
 5. «Phase 2 · Hypertrophy. More volume, more food. My 1.5-year bulk: 117 to 149 kg at 196 cm. No progression, no phase.»
 6. «Nutrition built around the food you like and the phase you're in. No impossible diets.»
-7. «Your plan in the app, and I make sure it's done right: technique, loads, rest. Optional challenge: strict curl or weighted pull-ups.»
-8. «Weekly check-in and direct contact with me [confirmar]. And we train smart: I tore my pec. I don't want that for you.»
+7. «Your training and nutrition in the app (Norin), and I make sure it's done right: technique, loads, rest. Optional challenge: strict curl or weighted pull-ups.»
+8. «A check-in with me every week and daily contact on WhatsApp. And we train smart: I tore my pec. I don't want that for you.»
 9. Collage of his own results [client cases when available, with permission]. «If you want to be strong and look like it, DM me COACH or book your call 👇» + link sticker to the English section of the landing.
 
 ### Destacada MI HISTORIA (español)
 
 Traducir la MY STORY que ya tiene, historia por historia, con los mismos fondos. Dos cambios:
 
-- **Añadir una historia** justo después de la de la bulimia: «Si te sientes identificado con esto, pide ayuda profesional. Yo tardé en hacerlo.» **[confirmar con Elias el texto exacto]**
-- El dato de los 38 kg se queda solo si él quiere. Es su historia y decide él. No se usa en ningún otro sitio.
+- **Añadir una historia** justo después de la de la bulimia: «Si te pasa algo parecido con la comida, pide ayuda a un profesional. Yo tardé en hacerlo.» Decidido: esta línea se queda en la destacada.
+- El dato de los 38 kg solo puede aparecer aquí, en su destacada, si él quiere. Es su historia y decide él. No se usa como gancho, ni en anuncios, ni en la landing, ni en ningún otro sitio.
+- La parte de la comida (historias 6 y 7) es la base del ángulo 7, «No tener miedo a la comida» (parte 2): comer para crecer, nunca peso ni restricción.
 - Cerrar con: «Escríbeme COACH» en vez de «DM me COACHING».
 
 Textos traducidos, en orden:
@@ -114,7 +115,7 @@ Textos traducidos, en orden:
 1. «MI HISTORIA. De luchar contra la anorexia y la bulimia a ser atleta de fuerza con récord mundial.»
 2. «No siempre fui el que ves hoy. De joven luché contra la anorexia. Cada día era una pelea con la comida, con mi cuerpo y con mi cabeza.»
 3. «Acabé pasando al otro extremo. Desarrollé bulimia. La culpa y la frustración me superaban.»
-4. *(nueva)* «Si te sientes identificado, pide ayuda profesional.»
+4. *(nueva)* «Si te pasa algo parecido con la comida, pide ayuda a un profesional. Yo tardé en hacerlo.»
 5. «Empecé a entrenar. Por primera vez encontré algo que me gustaba de verdad. Pero me quedaba mucho por aprender.»
 6. «Dos años entrenando sin fallar. Pero no comía lo suficiente. Mi físico apenas cambió. Lección: entrenar duro no basta.»
 7. «Conocí a la que hoy es mi mujer. Empecé a comer bien. En pocos meses avancé más que en dos años.»
@@ -138,7 +139,7 @@ Tiene 3 fijadas. Recomendación:
 2. Un reel nuevo: **«Por qué llevé 2 años igual (y cómo lo arreglé)»**, su historia en 45–60 s. Sin cifras de peso bajo; sí «entrenar duro no basta», su mujer, comer bien, el volumen y la definición. Cierre: «Comenta MÉTODO».
 3. Un reel o carrusel nuevo: **«Así trabajo con mis clientes»**, el resumen de la destacada COACHING en 6–8 frases. Cierre: «Escríbeme COACH».
 
-La boda y «World record at 21» pasan a la fila 2 o se desfijan. **[confirmar con Elias, la boda es personal]**
+La boda y «World record at 21» (que es suya) pasan a la fila 2 o se desfijan. **[confirmar con Elias, la boda es personal]**
 
 **Fila 2 (lo primero que se ve al bajar)**
 

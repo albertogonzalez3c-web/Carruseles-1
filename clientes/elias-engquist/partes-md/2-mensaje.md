@@ -38,7 +38,7 @@ A quién le hablamos: chicos que ya entrenan, que quieren músculo y fuerza de v
 
 ---
 
-## Los 6 ángulos y sus ganchos
+## Los 7 ángulos y sus ganchos
 
 ### 1. Sobrecarga progresiva (el principal, muy pesado con este)
 
@@ -88,6 +88,22 @@ Dos años entrenando sin comer suficiente. Primer volumen con demasiada grasa. L
 - «Subir de peso no es lo mismo que mejorar el físico. Lo aprendí a los 128 kg.»
 - «En unos meses avancé más que en 2 años. Solo cambié una cosa.»
 
+### 7. No tener miedo a la comida / Aprender a comer para crecer
+
+Perdió años por comer demasiado poco. Hay que perderle el miedo a la comida y subir poco a poco, para que la digestión y la cabeza lo aguanten: «preparar poco a poco para que a nivel digestivo y mental aguante». Comer suficiente es parte de la sobrecarga: sin recursos no hay progreso.
+
+- «Perdí años por comer poco. No por entrenar mal.»
+- «Comer suficiente también es sobrecarga. Sin recursos no hay progreso.»
+- «Si te da miedo comer, no vas a crecer. Así fui subiendo yo, poco a poco.»
+
+Cómo se trata:
+
+- Va de **comer para crecer**. Nunca de perder peso, de restringir ni de cifras de peso.
+- El dato de los 38 kg **no se usa**: ni de gancho, ni en anuncios, ni en la landing. Solo puede salir en su destacada MI HISTORIA, si él quiere.
+- Nada de glamurizar ni de cultura de dieta. Nada de «peso objetivo».
+- Toda pieza que toque su historia con la comida (anorexia, bulimia, miedo a comer) cierra con: **«Si te pasa algo parecido con la comida, pide ayuda a un profesional.»**
+- Guiones de este ángulo: yapping 7 y 8 y el vídeo de YouTube «Cómo subo calorías sin reventarme la digestión» (parte 3).
+
 ---
 
 ## Palabras que se repiten
@@ -100,6 +116,7 @@ Siempre las mismas, en todo: reels, historias, YouTube, llamada.
 - **Físico de récord** [propuesta, confirmar]
 - **Básicos**
 - **Largo plazo**
+- **Comer para crecer** / «sin recursos no hay progreso»
 - **Reto**
 - **THE BUILT METHOD** **[confirmar nombre]**
 - Palabras clave de comentario: **SOBRECARGA**, **PROGRAMACIÓN**, **MÉTODO**. En DM: **COACH**.
@@ -108,7 +125,8 @@ Siempre las mismas, en todo: reels, historias, YouTube, llamada.
 
 ## De qué NO hablar
 
-- **Nada de usar la anorexia o la bulimia como gancho**, ni en reels ni en anuncios. Ni el peso más bajo. Eso queda solo en su destacada MI HISTORIA, si él quiere. Meta además lo restringe.
+- **Nada de usar la anorexia o la bulimia como gancho**, ni en reels ni en anuncios. Ni el peso más bajo (los 38 kg): ni gancho, ni anuncios, ni landing. Eso queda solo en su destacada MI HISTORIA, si él quiere, con la línea de ayuda detrás. Meta además lo restringe.
+- El ángulo 7 (la comida) habla de comer para crecer. Nunca de bajar de peso, restringir o cifras de peso.
 - Nada de glamurizar estar muy delgado o muy grande «a cualquier precio».
 - **No prometer resultados ni plazos** («gana 10 kg en 3 meses»). Ni del cliente ni de nadie.
 - Nada de consejo médico. La lesión del pectoral se cuenta como experiencia y lección de largo plazo.
