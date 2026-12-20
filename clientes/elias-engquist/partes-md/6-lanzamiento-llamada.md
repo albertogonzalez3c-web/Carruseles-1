@@ -343,8 +343,8 @@ Ejemplos para su nicho (los datos siempre los suyos, los que te acaba de contar)
 
 «Se empieza así:
 – Primero, tus datos. Me rellenas un cuestionario: tus marcas, tu semana, lo que comes, lesiones, horarios. Con eso sé desde dónde partes.
-– Después, tu programa, hecho para ti. Lo organizo por temporadas: fuerza o hipertrofia según tu momento y lo que comes. Con sobrecarga progresiva: cada semana sabes qué peso toca y lo apuntamos todo. La comida ajustada a la fase y a lo que te gusta. Todo en la app, Norin. Me mandas tus series en vídeo y te corrijo la técnica cada día por WhatsApp, y cualquier duda, a diario. Cada semana reviso tu progreso y ajusto, y una vez al mes hacemos una llamada de control para decidir el siguiente paso.
-– Y luego, comunicación y revisiones. Una revisión conmigo cada semana y contacto diario por WhatsApp. Si un día te duele algo o no puedes ir, me escribes y lo ajustamos.
+– Después, tu programa, hecho para ti. Lo organizo por temporadas: fuerza o hipertrofia según tu momento y lo que comes. Con sobrecarga progresiva: cada semana sabes qué peso toca y lo apuntamos todo. La comida ajustada a la fase y a lo que te gusta. Todo en la app, Norin.
+– Y luego, el acompañamiento. Me mandas tus series en vídeo y te corrijo la técnica cada día por WhatsApp, y cualquier duda, también a diario. Si un día te duele algo o no puedes ir, me escribes y lo ajustamos. Cada semana reviso tu progreso y ajusto cargas y comida. Y una vez al mes hacemos una llamada de control, cara a cara, para ver el mes con los números delante y decidir el siguiente paso.
 Si te aburres, un reto aparte: curl estricto o dominadas con lastre. Y entrenamos para durar, sin lesiones.»
 
 **El caso**
@@ -592,8 +592,8 @@ Examples for his niche (always their own facts, the ones they just told you):
 
 «Here's how we get going:
 – First, your data. You fill in a questionnaire: your numbers, your week, what you eat, injuries, schedule. That tells me where you're starting from.
-– Then your program, built for you. I plan it in seasons: strength or hypertrophy, depending on where you're at and what you're eating. Progressive overload: every week you know exactly what you're hitting, and we track everything. Nutrition that fits the phase and the food you actually like. All in the app, Norin. You send me your sets on video and I fix your technique every day on WhatsApp, and any question, daily. Every week I review your progress and adjust, and once a month we get on a check-in call to set the next step.
-– And then, contact and check-ins. A check-in with me every week, and daily contact on WhatsApp. If something hurts or you can't make it one day, you message me and we adjust.
+– Then your program, built for you. I plan it in seasons: strength or hypertrophy, depending on where you're at and what you're eating. Progressive overload: every week you know exactly what you're hitting, and we track everything. Nutrition that fits the phase and the food you actually like. All in the app, Norin.
+– And then, the coaching itself. You send me your sets on video and I fix your technique every day on WhatsApp, and any question, daily too. If something hurts or you can't make it one day, you message me and we adjust. Every week I review your progress and adjust your loads and nutrition. And once a month we get on a check-in call, face to face, to go over the month with the numbers in front of us and set the next step.
 If you get bored, a side challenge: strict curl or weighted pull-ups. And we train to last. No injuries.»
 
 **The case**
@@ -673,7 +673,7 @@ The phrases:
 1. If they want the year: «You can do it in two payments: $630 now and $630 in six months.»
 2. If the year's too much: «Then let's start with the three months, $400. That's the minimum for a full season.»
 3. If it's paying it all at once: «We can split the three months into two payments of $200 too.»
-4. Only if that still doesn't work, month to month: «If three months doesn't work right now, let's go month to month and you see for yourself. It's $169 a month, no commitment, with the app and a weekly check-in; daily WhatsApp contact comes with the three-month plans and up. Most people move to the three months after the second month, and if you do, I'll take the month you already paid off.» [confirmar discount]
+4. Only if that still doesn't work, month to month: «If three months doesn't work right now, let's go month to month and you see for yourself. It's $169 a month, no commitment, with the app and a weekly check-in; the daily technique review and questions on WhatsApp and the monthly call come with the three-month plans and up. Most people move to the three months after the second month, and if you do, I'll take the month you already paid off.» [confirmar discount]
 
 **«Let me think about it»**
 
