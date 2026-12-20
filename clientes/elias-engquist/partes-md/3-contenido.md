@@ -186,11 +186,11 @@ Regla: todo es educativo. Nada de prometer resultados ni plazos.
 | # | Elias dice | Gráfica | Texto exacto en pantalla | Detrás |
 |---|---|---|---|---|
 | 1 | Si llevas meses entrenando y sigues moviendo los mismos pesos, tu músculo no tiene ningún motivo para crecer. | V1-G1 | ¿LOS MISMOS PESOS? · CERO MOTIVOS PARA CRECER | A2 |
-| 2 | Y la carga progresiva no es solo meter más kilos. Puedes progresar con más peso, con más repeticiones o con mejor técnica moviendo lo mismo. | V1-G2 | CARGA PROGRESIVA · 3 cajas: + PESO · + REPETICIONES · MEJOR TÉCNICA | Negro |
+| 2 | La carga progresiva no es solo meter más kilos. Puedes progresar con más peso, con más repeticiones o con mejor técnica moviendo lo mismo. | V1-G2 | CARGA PROGRESIVA · 3 cajas: + PESO · + REPETICIONES · MEJOR TÉCNICA | Negro |
 | 3 | Yo uso la doble progresión. Eliges un rango, por ejemplo de seis a diez repeticiones, y vas sumando repeticiones con el mismo peso. | V1-G3 | DOBLE PROGRESIÓN · RANGO 6–10 · fichas: 6 → 7 → 8 → 9 → 10 · MISMO PESO | Negro |
 | 4 | Cuando llegas a diez en todas las series, subes el peso y vuelves a empezar desde abajo del rango. | V1-G4 | 10 · 10 · 10 ✓ → + PESO → VUELVES A 6 | Negro |
-| 5 | Son saltos pequeños, pero hechos cada pocas semanas durante un año suman muchísimo. | V1-G5 | Escalera que sube durante 12 meses · SALTOS PEQUEÑOS × 1 AÑO | Negro |
-| 6 | Para eso tienes que apuntar cada serie. Si no lo apuntas, no sabes si estás progresando o te lo estás inventando. | V1-G6 | APÚNTALO TODO · tarjeta de registro: SERIE 1 · SERIE 2 · SERIE 3 (con huecos para kg × reps) | A4 |
+| 5 | Son saltos pequeños, pero, hechos cada pocas semanas durante un año, suman muchísimo. | V1-G5 | Escalera que sube durante 12 meses · SALTOS PEQUEÑOS × 1 AÑO | Negro |
+| 6 | Por eso tienes que apuntar cada serie. Si no lo apuntas, no sabes si estás progresando o te lo estás inventando. | V1-G6 | APÚNTALO TODO · tarjeta de registro: SERIE 1 · SERIE 2 · SERIE 3 (con huecos para kg × reps) | A4 |
 | 7 | Así es como he entrenado siempre, y así llegué al récord de curl estricto en la FIBO. | V1-G7 | RÉCORD DE CURL ESTRICTO · FIBO | A1 |
 | 8 | Comenta la palabra SOBRECARGA y te mando una clase sobre cómo aplicarla en tu entreno. | V1-G8 | COMENTA «SOBRECARGA» | Elias a pantalla completa |
 
@@ -237,7 +237,7 @@ Regla: todo es educativo. Nada de prometer resultados ni plazos.
 | 2 | A strength block teaches you to use the muscle you already have. But once you're efficient, it's time to build more. | EN2-G2 | STRENGTH BLOCK · USE THE MUSCLE YOU HAVE | Black |
 | 3 | So I spend part of the year gaining size. More reps, more accessories, and sets close to failure. | EN2-G3 | MUSCLE BLOCK · + REPS · + ACCESSORIES · CLOSE TO FAILURE | Black |
 | 4 | More muscle today means more weight on the bar tomorrow. Alternate blocks and your strength starts moving again. | EN2-G4 | STRENGTH → MUSCLE → STRENGTH ↑ · MORE MUSCLE TODAY = MORE WEIGHT TOMORROW | Black |
-| 5 | I've lived it in my own body. Strong and a crazy physique, you don't have to choose. | EN2-G5 | STRONG AND A CRAZY PHYSIQUE · YOU DON'T HAVE TO CHOOSE | A5 |
+| 5 | I've lived it in my own body. Strong and jacked. You don't have to choose. | EN2-G5 | STRONG AND JACKED · YOU DON'T HAVE TO CHOOSE | A5 |
 | 6 | Comment the word PLAN and I'll send you a class on how to set up your strength and muscle blocks. | EN2-G6 | COMMENT «PLAN» | Full screen |
 
 Qué se mide: comentarios con la palabra clave en las primeras 48 h, español contra inglés. Si el inglés saca al menos la mitad que el español, se mantiene un green screen en inglés por semana.

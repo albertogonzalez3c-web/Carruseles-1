@@ -128,7 +128,7 @@ const GRAFICAS = {
   'EN2-G2': col(boxB('STRENGTH BLOCK', 104) + sp(20) + boxW('USE THE MUSCLE<br>YOU HAVE', 72, 'white-space:normal')),
   'EN2-G3': col(boxB('MUSCLE BLOCK', 104) + sp(24) + tri('+ REPS', '+ ACCESSORIES', 'CLOSE TO FAILURE', 70)),
   'EN2-G4': col(flow('STRENGTH', 'MUSCLE', `STRENGTH ${red('↑')}`, 56) + sp(36) + boxB(`MORE MUSCLE TODAY<br>= ${red('MORE WEIGHT TOMORROW')}`, 64, 'white-space:normal')),
-  'EN2-G5': col(title('STRONG AND A<br>CRAZY PHYSIQUE', 140) + sp(16) + boxW(`YOU DON'T HAVE TO ${red('CHOOSE')}`, 66)),
+  'EN2-G5': col(title('STRONG<br>AND JACKED', 170) + sp(16) + boxW(`YOU DON'T HAVE TO ${red('CHOOSE')}`, 66)),
   'EN2-G6': cta('PLAN', 'COMMENT'),
 };
 const CTAS = new Set(['V1-G8', 'V2-G6', 'V3-G6', 'EN1-G8', 'EN2-G6']);

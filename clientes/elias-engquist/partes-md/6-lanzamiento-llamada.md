@@ -117,6 +117,8 @@ Mensajes cortos. Uno, esperar respuesta, el siguiente. Nunca un bloque de texto.
 
 **1 · Respuesta al comentario** (SOBRECARGA, PLAN o BRAZOS)
 > ¡Buenas! Te paso lo prometido 👇 [enlace a la clase en Loom]
+
+Qué clase va con cada palabra: SOBRECARGA → Clase A (sobrecarga). PLAN → Clase B (temporadas de fuerza y músculo). BRAZOS → **falta grabar una clase corta de brazos (3–4 min)**; mientras no exista, se manda la Clase A, que es lo que él aplica a los brazos.
 > Una pregunta para orientarte mejor: ¿cuánto tiempo llevas entrenando?
 
 **2 · Situación**
@@ -170,6 +172,8 @@ Same rules: short messages, one at a time, no prices in DMs.
 
 **1 · Reply to the comment** (OVERLOAD or PLAN)
 > Hey! Here's what I promised 👇 [Loom class link]
+
+Which class goes with each word: OVERLOAD → English Loom class (progressive overload). PLAN in English → **the English version of Class B is missing**; until it exists, send the overload class. Rule for PLAN: reply in the language of the comment.
 > Quick question so I can point you the right way: how long have you been training?
 
 **2 · Where they are now**
