@@ -14,20 +14,20 @@ Plan sin fechas: empiezas por el **Día 1 (lunes)** y sigues en orden hasta el *
 
 | Día | Reel A | Reel B | Carrusel | YouTube | Grabación |
 |---|---|---|---|---|---|
-| Día 1 · Lunes | 01 Yapping · A los 48 estoy mejor que a los 30 (AD) | 02 Green screen · Tu cuerpo gasta casi lo mismo que a los 25 (AD) | 03 Tu primera semana si llevas años parado | — | Sesión 1 |
-| Día 2 · Martes | 04 Voz en off · Las siete de la tarde ya no son mi peor hora (AD) | 05 Green screen · El músculo que se va cada década | — | — | — |
+| Día 1 · Lunes | 01 Yapping · Estirar antes no te libra de lesionarte (AD) | 02 Green screen · Casi la mitad no sabe que tiene la tensión alta (AD) | 03 Tu primera semana si llevas años parado | — | Sesión 1 |
+| Día 2 · Martes | 04 Voz en off · Veinte minutos entre el trabajo y casa (AD) | 05 Green screen · El músculo que se va cada década | — | — | — |
 | Día 3 · Miércoles | 06 Yapping · Si empezara hoy con 45 años y cero tiempo | 07 Green screen · A dieta y durmiendo poco: pierdes músculo | 08 2 días o 3: así lo organizaría | 09 VSL encubierta · Sin energía a los 40 | — |
-| Día 4 · Jueves | 10 Yapping · "No tengo tiempo": hice la cuenta (AD) | 11 Voz en off · Mi semana real | — | — | Sesión 2 |
+| Día 4 · Jueves | 10 Yapping · Una semana sin entrenar: cómo se vuelve (AD) | 11 Voz en off · Mi semana real | — | — | Sesión 2 |
 | Día 5 · Viernes | 12 Yapping · El error de volver como a los 20 | 13 Green screen · El café de la tarde te roba sueño | 14 7 cosas para llegar a casa con energía | — | — |
-| Día 6 · Sábado | 15 Voz en off · La confianza por el suelo (AD) | 16 Yapping · Lo que le diría a mi yo de 35 | — | — | — |
+| Día 6 · Sábado | 15 Voz en off · La postura perfecta no existe (AD) | 16 Yapping · Lo que le diría a mi yo de 35 | — | — | — |
 | Día 7 · Domingo | 17 Green screen · 500 calorías más sin darte cuenta | 18 Yapping · Después de unos días comiendo de más | — | 19 Consejos · Lo que como en un día y cómo entreno | — |
-| Día 8 · Lunes | 20 Yapping · No necesitas motivación: necesitas dos huecos | 21 Green screen · Cuántos pasos de verdad | 22 Proteína sin batidos | — | Sesión 3 |
-| Día 9 · Martes | 23 Green screen · Cuánta proteína necesitas | 24 Voz en off · Comiendo lo mismo que mi familia | — | — | — |
-| Día 10 · Miércoles | 25 Yapping · Me levantaba con dolores: lo primero que cambié (AD) | 26 Green screen · Abdominales para quitar barriga | 27 Barriga a los 40: lo que funciona y lo que no | — | — |
+| Día 8 · Lunes | 20 Yapping · No necesitas motivación: necesitas dos huecos | 21 Green screen · Cuántos pasos de verdad | 22 Cena con amigos sin ser el raro | — | Sesión 3 |
+| Día 9 · Martes | 23 Green screen · Cuánta proteína necesitas | 24 Voz en off · Si entrenas por la tarde, el hidrato a mediodía | — | — | — |
+| Día 10 · Miércoles | 25 Yapping · Mucho peso, medio recorrido (AD) | 26 Green screen · Abdominales para quitar barriga | 27 Barriga a los 40: lo que funciona y lo que no | — | — |
 | Día 11 · Jueves | 28 Yapping · 3 señales de que necesitas ayuda | 29 Green screen · Tu primer mes de fuerza | — | — | Sesión 4 |
 | Día 12 · Viernes | 30 Voz en off · No volví a tener 20 (AD) | 31 Green screen · El ayuno 16:8 no hizo magia | 32 Así trabajo: Fuerte Otra Vez | 33 VSL encubierta · Perder barriga después de los 40 | — |
-| Día 13 · Sábado | 34 Yapping · Qué pasa en una llamada conmigo | 35 Voz en off · Más fuerte. Más sano. Más presente (AD) | — | — | — |
-| Día 14 · Domingo | 36 Yapping · Esto no es para todo el mundo (AD) | 37 Yapping · Lo que te pido esta semana | — | — | — |
+| Día 13 · Sábado | 34 Yapping · Qué pasa en una llamada conmigo | 35 Voz en off · Duermes ocho horas y te levantas reventado | — | — | — |
+| Día 14 · Domingo | 36 Yapping · ¿Pesas o cardio primero? (AD) | 37 Yapping · Lo que te pido esta semana | — | — | — |
 
 (AD) = apta anuncio.
 
@@ -40,31 +40,31 @@ Plan sin fechas: empiezas por el **Día 1 (lunes)** y sigues en orden hasta el *
 
 | Nº | Día | Formato | Título | Ángulo |
 |---|---|---|---|---|
-| 01 | Día 1 | Yapping | A los 48 estoy mejor que a los 30. No es genética | Mentalidad +40 |
-| 02 | Día 1 | Green screen | Tu cuerpo gasta casi lo mismo que a los 25 | Metabolismo +40 |
+| 01 | Día 1 | Yapping | Estirar antes de entrenar no te libra de lesionarte | Mitos / lesiones |
+| 02 | Día 1 | Green screen | Casi la mitad no sabe que tiene la tensión alta | Salud +40 |
 | 03 | Día 1 | Carrusel | Tu primera semana si llevas años parado | Empezar de cero |
-| 04 | Día 2 | Voz en off | Las siete de la tarde ya no son mi peor hora | Energía al llegar a casa |
+| 04 | Día 2 | Voz en off | Veinte minutos entre el trabajo y la puerta de casa | Estrés / llegar a casa |
 | 05 | Día 2 | Green screen | El músculo que se va cada década | Fuerza y músculo +40 |
 | 06 | Día 3 | Yapping | Si empezara hoy con 45 años y cero tiempo | Tiempo y agenda |
 | 07 | Día 3 | Green screen | A dieta y durmiendo poco: pierdes músculo, no grasa | Sueño / barriga |
 | 08 | Día 3 | Carrusel | 2 días o 3: así lo organizaría | Tiempo y agenda |
 | 09 | Día 3 | YouTube | Por qué a los 40 llegas a casa sin energía (y cómo la recuperé) | Energía al llegar a casa |
-| 10 | Día 4 | Yapping | "No tengo tiempo": hice la cuenta | Tiempo / objeciones |
+| 10 | Día 4 | Yapping | Una semana sin entrenar: cómo se vuelve | Volver tras un parón |
 | 11 | Día 4 | Voz en off | Mi semana real: trabajo, casa y tres entrenos | Tiempo y agenda |
 | 12 | Día 5 | Yapping | El error de volver al gimnasio como a los 20 | Errores de los +40 |
 | 13 | Día 5 | Green screen | El café de la tarde te roba sueño aunque te duermas | Sueño / energía |
 | 14 | Día 5 | Carrusel | 7 cosas que hago para llegar a casa con energía | Energía al llegar a casa |
-| 15 | Día 6 | Voz en off | La confianza por el suelo | Mi historia |
+| 15 | Día 6 | Voz en off | La postura perfecta no existe | Dolores / horas sentado |
 | 16 | Día 6 | Yapping | Lo que le diría a mi yo de 35 | Mi historia |
 | 17 | Día 7 | Green screen | 500 calorías más al día sin darte cuenta | Barriga / comida |
 | 18 | Día 7 | Yapping | Después de unos días comiendo de más: lo que no hago | Consolidar / no compensar |
 | 19 | Día 7 | YouTube | Lo que como en un día y cómo entreno a los 48 | Comida familiar / fuerza |
 | 20 | Día 8 | Yapping | No necesitas motivación: necesitas dos huecos fijos | Tiempo y agenda |
 | 21 | Día 8 | Green screen | Cuántos pasos al día de verdad | Energía / barriga |
-| 22 | Día 8 | Carrusel | Proteína sin batidos: lo que lleva cada comida | Comida familiar |
+| 22 | Día 8 | Carrusel | Cena con amigos sin ser el raro de la mesa | Comida social |
 | 23 | Día 9 | Green screen | Cuánta proteína necesita un hombre de 45 que entrena | Fuerza y músculo +40 |
-| 24 | Día 9 | Voz en off | Comiendo lo mismo que mi familia | Comida familiar |
-| 25 | Día 10 | Yapping | Me levantaba con dolores: lo primero que cambié | Dolores al levantarse |
+| 24 | Día 9 | Voz en off | Si entrenas por la tarde, el hidrato va a mediodía | Comida y entreno |
+| 25 | Día 10 | Yapping | Mucho peso, medio recorrido: el error que más veo | Técnica / rol de entrenador |
 | 26 | Día 10 | Green screen | Abdominales para quitar barriga: el estudio | Mitos / barriga |
 | 27 | Día 10 | Carrusel | Barriga a los 40: lo que funciona y lo que no | Barriga +40 |
 | 28 | Día 11 | Yapping | 3 señales de que necesitas ayuda y no más información | Método / PLAN |
@@ -74,12 +74,12 @@ Plan sin fechas: empiezas por el **Día 1 (lunes)** y sigues en orden hasta el *
 | 32 | Día 12 | Carrusel | Así trabajo: Fuerte Otra Vez en 3 fases | Método / PLAN |
 | 33 | Día 12 | YouTube | Cómo perder barriga después de los 40 sin vivir a dieta | Barriga +40 |
 | 34 | Día 13 | Yapping | Qué pasa en una llamada de diagnóstico conmigo | Método / PLAN |
-| 35 | Día 13 | Voz en off | Más fuerte. Más sano. Más presente | Padre ejemplo / porqué |
-| 36 | Día 14 | Yapping | Esto no es para todo el mundo | Método / PLAN |
+| 35 | Día 13 | Voz en off | Duermes ocho horas y te levantas reventado | Sueño / salud |
+| 36 | Día 14 | Yapping | ¿Pesas o cardio primero? | Preguntas frecuentes |
 | 37 | Día 14 | Yapping | Lo que te pido esta semana | Mentalidad +40 / PLAN |
 
 ### Sobre los ángulos ganadores
-**No tenemos métricas** de tus reels (ni alcance, ni guardados, ni mensajes). Las piezas marcadas **(apta anuncio)** son versiones nuevas, con otros ganchos, de las que en el plan anterior ya iban como apta anuncio: "Cumplir 40 no es resignarse", "Tu metabolismo no se ha roto a los 40", "El sofá no descansa", "No tengo tiempo", "Me levantaba con dolores. No era la edad", "La confianza por el suelo" y "Esto no es por el físico". Son tus ángulos con más pinta de funcionar, pero sin datos es una apuesta. **Antes de grabar, mira tus 5 reels del plan anterior con más alcance y más mensajes** y, si alguno de otro ángulo ha funcionado mejor, cambiamos una pieza por una versión de ese.
+**No tenemos métricas** de tus reels (ni alcance, ni guardados, ni mensajes). Por eso en este plan **no repetimos piezas del plan anterior**: las 10 que más se parecían a las de diciembre las hemos cambiado por temas que no habías tocado (mitos de gimnasio, la tensión, técnica en la prensa, volver tras un parón, cenas con amigos, postura, apnea del sueño…). Las marcadas **(apta anuncio)** son las 7 con el gancho más fuerte y que cumplen las normas de Meta (01, 02, 04, 10, 15, 25 y 36), pero sin datos siguen siendo una apuesta. **Cuando me pases tus 5 reels del plan anterior con más alcance y más mensajes**, rehacemos 2 o 3 de ellos como versión nueva (otro gancho, otro formato) y los metemos en lugar de alguna de estas.
 
 ---
 
@@ -89,26 +89,26 @@ Plan sin fechas: empiezas por el **Día 1 (lunes)** y sigues en orden hasta el *
 
 **Sesión 1 · Día 1 (lunes) · 2 bloques seguidos, unos 90–120 min**
 - YouTube 09 (VSL encubierta, energía): primero, que es lo que más energía pide. En horizontal.
-- Yapping 01 y 06. Green screen 02, 05 y 07 (graba tú delante de un fondo liso o verde; la imagen se pone en edición).
+- Yapping 01 (mito rápido: graba el mito y la respuesta como dos tomas) y 06. Green screen 02, 05 y 07 (graba tú delante de un fondo liso o verde; la imagen se pone en edición).
 - Voz en off 04: solo audio, con el micro, en una habitación sin eco.
 
 **Sesión 2 · Día 4 (jueves) · 1 bloque y medio, unos 75 min**
 - YouTube 19, la parte del gimnasio: tu entreno y los ejercicios explicados. En horizontal.
-- Yapping 10, 12, 16 y 18. Green screen 13 y 17.
+- Yapping 10 (con la bolsa al hombro), 12, 16 y 18. Green screen 13 y 17.
 - Voces en off 11 y 15: solo audio.
 - **La parte de la comida del YouTube 19** se graba a lo largo del Día 5 o del Día 6, un día normal, con el móvil en horizontal.
 
 **Sesión 3 · Día 8 (lunes) · 2 bloques seguidos, unos 90–120 min**
 - YouTube 33 (VSL encubierta, barriga): se publica el Día 12, pero se graba hoy para no ir justo.
-- Yapping 20 y 25. Green screen 21, 23 y 26.
+- Yapping 20 y 25 (en la prensa de piernas: primero la versión con medio recorrido, luego la buena). Green screen 21, 23 y 26.
 - Voz en off 24: solo audio.
 
 **Sesión 4 · Día 11 (jueves) · 1 bloque y medio, unos 75 min**
-- Yapping 28, 34, 36 y 37. Green screen 29 y 31.
+- Yapping 28, 34, 36 (con las máquinas de cardio detrás) y 37. Green screen 29 y 31.
 - Voces en off 30 y 35: solo audio.
 
 **Los carruseles no se graban:** se montan en Canva con su texto (fondo azul marino, título en blanco, palabra clave en amarillo, como tus portadas).
-**Voces en off:** las imágenes salen de tu banco de recursos (entrenando, caminando, cocinando, atándote las zapatillas, revisando el móvil). Si te falta algo, graba 5–10 segundos de cada plano al acabar la sesión.
+**Voces en off:** las imágenes salen de tu banco de recursos (entrenando, caminando, cocinando, atándote las zapatillas, revisando el móvil). Para estas 2 semanas hacen falta también: sentado con el portátil y levantándote (15), saliendo a la calle y la puerta de casa desde fuera (04), tu plato de mediodía y la bolsa del gimnasio (24), y el despertador y el borde de la cama (35). Si te falta algo, graba 5–10 segundos de cada plano al acabar la sesión.
 
 ---
 
@@ -171,57 +171,57 @@ Entre 6 y 10 historias al día, en 4 momentos. Igual que en el plan anterior: lo
 
 # Semana 1 · Días 1–7 · Volver a empezar sin esperar al lunes perfecto
 
-### 01 · Día 1 · Semana 1 · YAPPING — "A los 48 estoy mejor que a los 30. No es genética" (apta anuncio)
-**Ángulo:** Mentalidad +40 — "A mi edad ya es lo que hay."
-**Mensaje central:** Lo que perdiste con los años lo perdiste sobre todo por lo que dejaste de hacer, y vuelve cuando lo vuelves a hacer. Versión nueva de "Cumplir 40 no es resignarse".
-**Duración:** 40–50 s
-**Cómo grabarlo:** a cámara, de pie en el gimnasio, plano medio. Sin b-roll.
+### 01 · Día 1 · Semana 1 · YAPPING — "Estirar antes de entrenar no te libra de lesionarte" (apta anuncio)
+**Ángulo:** Mitos / lesiones — "Estiro bien antes de entrenar, así no me lesiono."
+**Mensaje central:** Estirar antes de entrenar apenas cambia el riesgo de lesión; lo que más protege es calentar con el propio ejercicio y entrenar fuerza.
+**Duración:** 35–45 s
+**Cómo grabarlo:** a cámara, de pie en el gimnasio, en formato mito rápido: dices el mito, corte, das la respuesta. En edición, "MITO" y "LO QUE SE HA VISTO" en pantalla en cada corte. Sin b-roll.
 
 **Ganchos (3 para trial reels):**
-1. "A los 48 estoy mejor que a los 30. Y no es genética."
-2. "La mayoría de hombres de mi edad cree que lo suyo ya no tiene arreglo."
-3. "Con 30 años estaba peor que ahora con 48. Te cuento por qué."
+1. "La mayoría estira antes de entrenar para no lesionarse. Los estudios dicen otra cosa."
+2. "Mito de gimnasio en 30 segundos: estirar antes te protege de lesiones."
+3. "Lo que de verdad te protege de lesionarte a los 45 no es estirar."
 
 **Guion:**
-> A los 48 estoy mejor que a los 30. Y no es genética.
-> A los 30 estaba cansado, con barriga, con dolores al levantarme y con la confianza por el suelo. Y pensaba que era lo normal: trabajo, casa, poco tiempo.
-> No era la edad. Era lo que había dejado de hacer.
-> Había dejado de entrenar fuerza. Había dejado de dormir. Comía de pie y a cualquier hora.
-> Cuando volví a hacerlo, poco a poco, volvió casi todo. La energía, la fuerza, las ganas.
-> Y no entreno como a los 20. Dos o tres días de fuerza, comida normal y una hora fija para acostarme.
-> Así que si piensas que lo tuyo ya no tiene arreglo, piensa qué has dejado de hacer. Ahí está la respuesta.
+> La mayoría estira antes de entrenar para no lesionarse. Los estudios dicen otra cosa.
+> **Mito:** "estira bien antes y no te lesionas".
+> **Lo que se ha visto:** en un análisis de 25 estudios con más de 26.000 personas, estirar apenas cambiaba el riesgo de lesión. Lo que más protegía era entrenar fuerza.
+> Entonces, ¿qué haces antes de entrenar? Calentar. Cinco minutos moviéndote y las primeras series del ejercicio con poco peso.
+> ¿Y estirar? Si te gusta y te sienta bien, después o en otro momento. No es malo. Solo que no es tu seguro.
+> Tu seguro es la fuerza.
 
-**Cierre:** Sígueme si tú tampoco piensas resignarte.
-**Texto en pantalla:** "NO ERA LA EDAD"
-**Pie de post:** A los 30 estaba peor que ahora con 48. No es genética: es lo que dejé de hacer y lo que volví a hacer. Fuerza 2–3 días, comida normal y dormir. ¿Qué es lo que tú has dejado de hacer? Te leo en comentarios.
+**Cierre:** Sígueme si quieres más mitos de gimnasio desmontados en 30 segundos.
+**Texto en pantalla:** "ESTIRAR NO ES TU SEGURO. LA FUERZA, SÍ"
+**Pie de post:** Estirar antes de entrenar apenas cambia el riesgo de lesión: en un análisis de 25 estudios, lo que más protegía era entrenar fuerza. Antes de entrenar, calentar 5 minutos y primeras series con poco peso. ¿Tú estiras o calientas?
+
+**Fuentes, por si preguntan:** Lauersen J. B., Bertelsen D. M. y Andersen L. B., "The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials", British Journal of Sports Medicine, 2014: 25 ensayos y 26.610 participantes; los estiramientos no mostraron efecto protector y el entrenamiento de fuerza dejó las lesiones en cerca de un tercio. Son estudios en población activa y deportistas, no en hombres de +40 en concreto.
 
 ---
 
-### 02 · Día 1 · Semana 1 · GREEN SCREEN — "Tu cuerpo gasta casi lo mismo que a los 25" (apta anuncio)
-**Ángulo:** Metabolismo +40 — "Con la edad el metabolismo se ralentiza, no hay nada que hacer."
-**Mensaje central:** El gasto de energía, ajustado al tamaño del cuerpo, se mantiene bastante estable de los 20 a los 60; lo que cambia es cuánto te mueves y cuánto músculo tienes. Versión nueva de "Tu metabolismo no se ha roto a los 40".
+### 02 · Día 1 · Semana 1 · GREEN SCREEN — "Casi la mitad no sabe que tiene la tensión alta" (apta anuncio)
+**Ángulo:** Salud +40 — "Me encuentro bien, no necesito ir al médico."
+**Mensaje central:** La tensión alta casi nunca avisa; a partir de los 40, medirte la tensión y hacerte la analítica que te diga tu médico es parte de ponerte en forma, no algo aparte.
 **Duración:** 40–50 s
-**Fondo:** captura del título del estudio (Science, 2021) o fondo azul con el texto "20–60 AÑOS: CASI IGUAL".
+**Fondo:** captura de la nota de la OMS sobre hipertensión o fondo azul con el texto "1 DE CADA 2 NO LO SABE".
 
 **Ganchos (3 para trial reels):**
-1. "Un estudio con más de 6.000 personas dice que tu metabolismo a los 45 es casi el de los 25."
-2. "Me pasé años culpando a mi metabolismo. Este estudio me quitó la excusa."
-3. "La mayoría de hombres de 45 cree que su metabolismo se ha roto. Los datos dicen otra cosa."
+1. "Casi la mitad de los adultos con la tensión alta no sabe que la tiene."
+2. "Encontrarte bien no quiere decir que tu tensión esté bien."
+3. "Antes de cambiar tu entreno o tu dieta, mira este número."
 
 **Guion:**
-> Un estudio con más de 6.000 personas dice que tu metabolismo a los 45 es casi el de los 25.
-> Lo publicó la revista Science. Midieron cuánta energía gasta la gente desde que nace hasta los noventa y tantos años.
-> Y de los 20 a los 60, ajustando por el tamaño del cuerpo, el gasto apenas cambia. Empieza a bajar a partir de los 60, y poco a poco.
-> Entonces, ¿por qué engordas comiendo "lo mismo"?
-> Porque te mueves menos que antes. Porque tienes menos músculo, que es lo que más gasta. Y porque "lo mismo" muchas veces no es lo mismo: más picoteo, más cenas fuera, más cervezas.
-> La buena noticia es que eso sí lo puedes cambiar. Fuerza dos o tres días para recuperar músculo. Más pasos. Y comida que puedas mantener.
-> Tu metabolismo no se ha roto. Lo que ha cambiado es tu día.
+> Casi la mitad de los adultos con la tensión alta no sabe que la tiene.
+> Lo dice la Organización Mundial de la Salud. Y tiene lógica: la tensión alta casi nunca duele ni avisa. Te encuentras bien. Hasta que un día no.
+> Por eso, a partir de los 40, "me encuentro bien" no basta. Hay que mirar números.
+> La tensión. Una analítica con lo que te pida tu médico. Y tu cintura.
+> No te lo digo para asustarte. Te lo digo porque entrenar fuerza, caminar, dormir y comer mejor ayudan a casi todo eso. Pero primero hay que saber de dónde partes.
+> Yo no soy tu médico. Lo que sí te digo: si hace años que no te mides la tensión, esta semana pide cita. En muchas farmacias también te la miden.
 
-**Cierre:** Sígueme si quieres más ciencia para hombres de +40, sin humo.
-**Texto en pantalla:** "20–60 AÑOS: EL GASTO CASI NO CAMBIA"
-**Pie de post:** Un estudio con más de 6.000 personas (Science, 2021): de los 20 a los 60, el gasto de energía ajustado al tamaño del cuerpo apenas cambia. Lo que cambia es cuánto te mueves y cuánto músculo tienes. Y eso tiene arreglo. Guárdalo para la próxima vez que alguien te diga que es el metabolismo.
+**Cierre:** Sígueme si quieres cuidarte con cabeza después de los 40.
+**Texto en pantalla:** "LA TENSIÓN ALTA NO AVISA"
+**Pie de post:** Según la OMS, casi la mitad de los adultos con la tensión alta no sabe que la tiene. No duele ni avisa. A partir de los 40: tensión, analítica con tu médico y cintura. ¿Cuándo te la mediste por última vez?
 
-**Fuentes, por si preguntan:** Pontzer H. y cols., "Daily energy expenditure through the human life course", Science, 2021: 6.421 personas de 8 días a 95 años; el gasto ajustado a la masa libre de grasa se mantiene estable de los 20 a los 60 y baja a partir de ahí.
+**Fuentes, por si preguntan:** Organización Mundial de la Salud, nota descriptiva "Hipertensión" (2023): se calcula que el 46 % de los adultos con hipertensión no sabe que la tiene. Contenido educativo: qué mirar en la analítica y qué hacer con los resultados lo decide el médico.
 
 ---
 
@@ -248,28 +248,29 @@ Entre 6 y 10 historias al día, en 4 momentos. Igual que en el plan anterior: lo
 
 ---
 
-### 04 · Día 2 · Semana 1 · VOZ EN OFF — "Las siete de la tarde ya no son mi peor hora" (apta anuncio)
-**Ángulo:** Energía al llegar a casa — "Llego a casa y no me queda nada." Versión nueva de "El sofá no descansa".
-**Mensaje central:** El bajón de la tarde no se arregla con más sofá; se arregla con lo que haces durante el día.
+### 04 · Día 2 · Semana 1 · VOZ EN OFF — "Veinte minutos entre el trabajo y la puerta de casa" (apta anuncio)
+**Ángulo:** Estrés / llegar a casa — "Llego a casa con la cabeza todavía en el trabajo."
+**Mensaje central:** Si entras en casa con el trabajo encima, lo pagan los tuyos; un rato de movimiento entre una cosa y otra ayuda a cerrar el día antes de abrir la puerta.
 **Duración:** 30–40 s
-**Imágenes:** banco de recursos: llegar a casa y dejar las llaves, cocinar, caminar, entrenar, atarte las zapatillas. Nadie de tu familia en plano.
+**Imágenes:** banco de recursos: cerrar el portátil, salir a la calle, caminar a buen paso, guardar el móvil en el bolsillo, entrenar, la puerta de casa desde fuera con las llaves. Nadie de tu familia en plano.
 
 **Ganchos (3 para trial reels):**
-1. "Durante años, las siete de la tarde eran mi peor hora."
-2. "Llegaba a casa a las siete y no me quedaba nada. Ya no."
-3. "La mayoría de padres llega a casa sin energía. Yo también llegaba."
+1. "La mayoría de padres entra en casa con el trabajo todavía en la cabeza."
+2. "Entre el trabajo y la puerta de casa, veinte minutos. Así cambia la tarde."
+3. "Lo que haces justo antes de entrar en casa decide cómo va a ser la tarde."
 
 **Guion:**
-> Durante años, las siete de la tarde eran mi peor hora.
-> Llegaba a casa sin nada. Cena, sofá, móvil. Y a la cama sin haber estado con nadie.
-> Pensaba que necesitaba descansar más. Y cuanto más sofá, peor.
-> Lo que me cambió las tardes fue lo que hacía por la mañana y a mediodía. Moverme. Comer con proteína. No vivir a base de café.
-> Hoy llego a las siete con ganas. Y eso, en casa, se nota.
-> No es el físico. Es la energía para estar.
+> La mayoría de padres entra en casa con el trabajo todavía en la cabeza.
+> El correo sin contestar. La reunión que ha salido torcida. Y en casa, sin darte cuenta, lo pagan los que no tienen la culpa.
+> Lo que mejor funciona es un pasillo entre una cosa y otra. Veinte minutos para ti antes de abrir la puerta.
+> Caminar a buen paso. Entrenar, si ese día toca. Con el móvil en el bolsillo.
+> [Cómo lo haces tú, si lo haces: caminando desde el trabajo, aparcando más lejos, entrenando antes de volver… Si no, quita la frase.]
+> No es tiempo que le quitas a casa. Es para llegar entero.
+> Cierra el trabajo con el cuerpo. Luego abre la puerta.
 
-**Cierre:** Sígueme si quieres que tus tardes vuelvan a ser tuyas.
-**Texto en pantalla:** "LAS 7 DE LA TARDE YA NO SON MI PEOR HORA"
-**Pie de post:** Más sofá no me daba más energía. Me la dio lo que hacía durante el día: moverme, comer con proteína y no vivir a base de café. ¿A qué hora te quedas tú sin pilas? Cuéntamelo.
+**Cierre:** Sígueme si quieres llegar a casa entero.
+**Texto en pantalla:** "CIERRA EL TRABAJO ANTES DE ABRIR LA PUERTA"
+**Pie de post:** Si entras en casa con el trabajo encima, lo pagan los tuyos. Veinte minutos de pasillo entre una cosa y otra: caminar a buen paso o entrenar, con el móvil en el bolsillo. ¿Cómo es tu camino de vuelta a casa?
 
 ---
 
@@ -435,28 +436,30 @@ Este vídeo es educativo. Si el cansancio no se va, consulta con tu médico.
 
 ---
 
-### 10 · Día 4 · Semana 1 · YAPPING — "'No tengo tiempo': hice la cuenta" (apta anuncio)
-**Ángulo:** Tiempo / objeciones — "No tengo tiempo para entrenar." Versión nueva de "No tengo tiempo".
-**Mensaje central:** Dos o tres entrenos de 45 minutos son poco más del 1 % de tu semana; el problema no es el tiempo, es que no tienen hueco fijo.
+### 10 · Día 4 · Semana 1 · YAPPING — "Una semana sin entrenar: cómo se vuelve" (apta anuncio)
+**Ángulo:** Volver tras un parón — "Me he puesto malo una semana y he perdido todo lo que había ganado."
+**Mensaje central:** En una o dos semanas parado se pierde muy poca fuerza; lo que hace daño es volver con prisa o no volver. Primer entreno, más suave; el segundo, normal.
 **Duración:** 40–50 s
-**Cómo grabarlo:** a cámara, con la libreta o el móvil en la mano, como si hicieras la cuenta.
+**Cómo grabarlo:** a cámara, en el gimnasio, con la bolsa al hombro como si acabaras de llegar. Los dos entrenos, contando con los dedos.
 
 **Ganchos (3 para trial reels):**
-1. "Durante años dije que no tenía tiempo. Un día hice la cuenta."
-2. "La semana tiene 168 horas. Esto es lo que necesitas para entrenar."
-3. "La mayoría de padres dice que no tiene tiempo. Hagamos la cuenta."
+1. "Una semana sin entrenar no te quita lo que has ganado. Lo que te lo quita es esto."
+2. "Después de una semana parado, la mayoría hace una de estas dos cosas. Las dos están mal."
+3. "Un viaje o un resfriado. Así es el primer entreno de vuelta."
 
 **Guion:**
-> Durante años dije que no tenía tiempo. Un día hice la cuenta.
-> La semana tiene 168 horas. Quita 50 de dormir, 50 de trabajo y desplazamientos, y te quedan unas 68. Casa, comidas, familia… vale. Pero algo queda.
-> Dos entrenos de 45 minutos son hora y media. Tres, poco más de dos horas.
-> Menos de lo que pasas con el móvil en un par de días.
-> No es que no tengas tiempo. Es que el entreno no tiene un hueco fijo, y lo que no tiene hueco fijo, se lo come todo lo demás.
-> Así que hoy no te pido que entrenes. Te pido que abras el calendario y pongas dos huecos. Con día y hora. Como una reunión que no se mueve.
+> Una semana sin entrenar no te quita lo que has ganado. Lo que te lo quita es esto.
+> Un viaje, un resfriado, una semana de lío. Pasa. Y en una o dos semanas la fuerza apenas se pierde.
+> El problema es cómo vuelves. O vuelves a lo loco, para "recuperar", y te pasas tres días con agujetas. O lo vas dejando porque ya has perdido el ritmo, y la semana se convierte en un mes.
+> Así se vuelve:
+> **Primer entreno:** los mismos ejercicios, una serie menos y algo menos de peso. Sales con ganas, no reventado.
+> **Segundo entreno:** el plan normal, el día que tocaba.
+> Y si has estado malo: con fiebre o malestar general, no se entrena. Si no tienes claro si estás para entrenar, pregunta a tu médico.
+> No tienes que recuperar nada. Solo volver.
 
-**Cierre:** Sígueme si esta semana pones tus dos huecos.
-**Texto en pantalla:** "168 HORAS · NECESITAS 1,5"
-**Pie de post:** La semana tiene 168 horas. Dos entrenos son hora y media. El problema casi nunca es el tiempo: es que el entreno no tiene un hueco fijo. Abre el calendario y pon dos huecos hoy. ¿Qué días eliges?
+**Cierre:** Sígueme si quieres que un parón no te cueste un mes.
+**Texto en pantalla:** "NO RECUPERES. VUELVE"
+**Pie de post:** Una semana parado por un viaje o un resfriado apenas te quita fuerza. Lo que cuesta es volver a lo loco o no volver. Primer entreno: mismos ejercicios, una serie menos y algo menos de peso. Segundo: lo normal. ¿Cuánto te costó volver la última vez?
 
 ---
 
@@ -567,27 +570,30 @@ Este vídeo es educativo. Si el cansancio no se va, consulta con tu médico.
 
 ---
 
-### 15 · Día 6 · Semana 1 · VOZ EN OFF — "La confianza por el suelo" (apta anuncio)
-**Ángulo:** Mi historia — "Ya no me reconozco en el espejo." Versión nueva de "La confianza por el suelo".
-**Mensaje central:** La confianza no vuelve con el espejo: vuelve cuando cumples lo que te prometes, semana a semana.
+### 15 · Día 6 · Semana 1 · VOZ EN OFF — "La postura perfecta no existe" (apta anuncio)
+**Ángulo:** Dolores / horas sentado — "Me duele la espalda porque me siento mal."
+**Mensaje central:** No hay una postura buena para pasar horas en ella; la mejor postura es la siguiente: cambiar a menudo, levantarte y tener fuerza. Con dolor fuerte, médico o fisio.
 **Duración:** 30–40 s
-**Imágenes:** tu foto de antes (espejo), atarte las zapatillas, entrenar, apuntar en la libreta, tu foto de ahora. En anuncio, sin el antes y después (solo los planos de entreno).
+**Imágenes:** banco de recursos: sentado con el portátil, levantarte de la silla, ir a por agua, subir escaleras, una llamada de pie, entrenando remo o peso muerto rumano. Nadie de tu familia en plano.
 
 **Ganchos (3 para trial reels):**
-1. "Hubo una época en la que mi confianza estaba por el suelo."
-2. "Lo que me devolvió la confianza no fue el espejo."
-3. "La mayoría de hombres que pierden la forma pierden algo más importante."
+1. "La postura perfecta no existe. La mejor postura es la siguiente."
+2. "Sentarte recto ocho horas tampoco es la solución."
+3. "La mayoría que tiene la espalda cargada cree que es por sentarse mal."
 
 **Guion:**
-> Hubo una época en la que mi confianza estaba por el suelo.
-> No era solo la barriga. Era que me prometía cosas y no las cumplía. El lunes empiezo. Este mes sí. Y nada.
-> Lo que me la devolvió no fue el espejo. Fue cumplir. Ir al gimnasio el día que dije. Una semana. Y otra. Y otra.
-> El cuerpo cambió después. La confianza, antes.
-> Porque cuando vuelves a fiarte de ti, todo lo demás empieza a moverse.
+> La postura perfecta no existe. La mejor postura es la siguiente.
+> Toda la vida nos han dicho: siéntate recto. Y luego pasas ocho horas recto, sin moverte, y la espalda igual.
+> Lo que se sabe hoy es que no hay una postura buena para estar horas en ella. Muchas veces el problema no es cómo te sientas. Es cuánto tiempo pasas sin cambiar.
+> Así que cambia. Cada rato, levántate. Ve a por agua. Sube unas escaleras. Haz esa llamada de pie.
+> Y entrena fuerza. Una espalda fuerte aguanta mejor cualquier postura.
+> Si el dolor es fuerte, baja a la pierna o no se va, médico o fisio.
 
-**Cierre:** Sígueme si quieres volver a fiarte de ti.
-**Texto en pantalla:** "LA CONFIANZA VOLVIÓ ANTES QUE EL CUERPO"
-**Pie de post:** Mi confianza no volvió con el espejo. Volvió cuando empecé a cumplir lo que me prometía, semana a semana. El cuerpo vino después. ¿Qué te prometes cada lunes y no cumples?
+**Cierre:** Sígueme si pasas el día sentado y quieres que tu espalda lo note.
+**Texto en pantalla:** "LA MEJOR POSTURA ES LA SIGUIENTE"
+**Pie de post:** No hay una postura perfecta para pasar ocho horas. La mejor postura es la siguiente: levántate cada rato, cambia de posición y entrena fuerza. Dolor fuerte, que baja a la pierna o que no se va: médico o fisio. ¿Cuánto tiempo seguido pasas sentado?
+
+**Fuentes, por si preguntan:** Slater D. y cols., "'Sit up straight': time to re-evaluate", Journal of Orthopaedic & Sports Physical Therapy, 2019: no hay pruebas sólidas de que una postura "correcta" prevenga el dolor de espalda; se recomienda variar de postura y moverse. Cada caso es distinto: el dolor fuerte o con otros síntomas lo valora un profesional sanitario.
 
 ---
 
@@ -775,26 +781,26 @@ Vídeo educativo. Con dolor fuerte o lesión, consulta con tu médico o fisio an
 
 ---
 
-### 22 · Día 8 · Semana 2 · CARRUSEL — "Proteína sin batidos: lo que lleva cada comida"
-**Ángulo:** Comida familiar — "Para llegar a la proteína tendría que tomar batidos."
-**Mensaje central:** Con comida normal se llega a la proteína si cada comida tiene una ración.
-**Formato:** carrusel de 7 diapositivas. Fotos de cada alimento (de tu cocina) o iconos sobre fondo azul.
+### 22 · Día 8 · Semana 2 · CARRUSEL — "Cena con amigos sin ser el raro de la mesa"
+**Ángulo:** Comida social — "Si salgo a cenar con los amigos, se me va todo lo de la semana."
+**Mensaje central:** Una cena con amigos no se arregla pidiendo ensalada y agua mientras te miran; se arregla con cuatro decisiones que nadie nota.
+**Formato:** carrusel de 7 diapositivas. Fondo azul marino, una decisión por diapositiva con su número grande en amarillo.
 
 **Ganchos para la portada:**
-1. "Proteína sin batidos: lo que lleva cada comida"
-2. "Cuánta proteína tiene lo que ya comes"
-3. "No necesitas batidos. Necesitas esto en cada comida"
+1. "Cena con amigos sin ser el raro de la mesa"
+2. "Cervezas, cena y amigos: sin deshacer la semana"
+3. "No tienes que pedir ensalada"
 
 **Guion (diapositivas):**
-1. **Portada:** "Proteína sin batidos" · en amarillo: "Lo que lleva cada comida (aprox.)".
-2. "**Desayuno:** 2 huevos ≈ 12 g · 1 vaso de leche ≈ 8 g · 1 yogur alto en proteína o skyr ≈ 10–15 g (mira la etiqueta)."
-3. "**Comida:** 150 g de pollo o pavo (en crudo) ≈ 30 g · 1 plato de lentejas o garbanzos ≈ 15–18 g."
-4. "**Cena:** 150 g de merluza o salmón ≈ 25–30 g · 1 lata pequeña de atún ≈ 15 g · 2 huevos en tortilla ≈ 12 g."
-5. "**Picoteo con sentido:** queso fresco batido (250 g) ≈ 20 g · un puñado de frutos secos ≈ 5 g."
-6. "**La regla:** una ración de proteína en cada comida, del tamaño de tu palma o un poco más. Sin contar gramos todos los días."
-7. "Los batidos no son malos, pero no son obligatorios. ¿Quieres que mire cómo comes tú? Escríbeme PLAN." · en pequeño: "Valores aproximados. Si tienes algún problema de riñón, habla antes con tu médico."
+1. **Portada:** "Cena con amigos sin ser el raro de la mesa" · en amarillo: "4 decisiones que nadie nota".
+2. "**El error:** no comer en todo el día 'para guardar sitio'. Llegas con un hambre que no controla nadie."
+3. "**1 · Llega comido normal.** Si la cena es tarde, una merienda con proteína: un yogur o un bocadillo pequeño de jamón o de atún."
+4. "**2 · Elige tu plato primero.** Uno con proteína: carne, pescado o huevos. Del centro, lo que de verdad te apetece, no todo lo que pasa."
+5. "**3 · Cerveza sí, a tu ritmo.** Una con un vaso de agua al lado; la siguiente, cuando acabes el agua. Nadie cuenta las tuyas."
+6. "**4 · Sin explicaciones.** 'Mañana madrugo' basta. Al día siguiente, desayuno normal y el entreno que tocaba."
+7. "Cuidarte no es dejar de salir. ¿Quieres un plan que aguante tus cenas? Escríbeme PLAN." · en pequeño: "Si tomas medicación, pregunta a tu médico por el alcohol."
 
-**Pie de post:** No hacen falta batidos para llegar a la proteína: huevos, leche, yogur, pollo, pescado, legumbre y queso fresco. Una ración en cada comida, del tamaño de tu palma o un poco más. Guárdalo para la próxima compra. Si quieres que mire cómo comes tú, escríbeme PLAN.
+**Pie de post:** Una cena con amigos no deshace la semana. Llega comido normal, elige tu plato con proteína, cerveza con agua al lado y sin dar explicaciones. Al día siguiente, normal. Guárdalo para la próxima cena. Si quieres un plan que aguante tus cenas, escríbeme PLAN.
 
 ---
 
@@ -826,56 +832,55 @@ Vídeo educativo. Con dolor fuerte o lesión, consulta con tu médico o fisio an
 
 ---
 
-### 24 · Día 9 · Semana 2 · VOZ EN OFF — "Comiendo lo mismo que mi familia"
-**Ángulo:** Comida familiar — "No puedo hacer dos comidas distintas en casa."
-**Mensaje central:** No hace falta cocinar aparte: misma comida, otra forma de servirte.
+### 24 · Día 9 · Semana 2 · VOZ EN OFF — "Si entrenas por la tarde, el hidrato va a mediodía"
+**Ángulo:** Comida y entreno — "Llego al entreno de la tarde sin fuerza."
+**Mensaje central:** Si entrenas por la tarde, la comida de mediodía con su hidrato y, si hace falta, algo pequeño antes te dan gasolina; quitar el hidrato justo ese día es entrenar con el depósito vacío.
 **Duración:** 30–40 s
-**Imágenes:** banco de recursos: la olla, servir tu plato (proteína y verdura primero), el plato terminado desde arriba, la mesa sin caras. Nadie de tu familia en plano.
+**Imágenes:** banco de recursos: el plato de mediodía desde arriba (proteína, verdura y arroz o patata), una fruta o un yogur en la bolsa del gimnasio, la hora en el reloj, entrenando con ganas. Nadie de tu familia en plano.
 
 **Ganchos (3 para trial reels):**
-1. "No cocino aparte. Como lo mismo que mi familia."
-2. "Durante años pensé que para bajar barriga tenía que comer distinto. No."
-3. "La mayoría de padres que quieren bajar barriga hacen dos comidas. No hace falta."
+1. "Si entrenas por la tarde y vas sin fuerza, mira lo que has comido a mediodía."
+2. "Quitarte el arroz justo el día que entrenas es ir con el depósito vacío."
+3. "La mayoría que entrena por la tarde llega sin gasolina. Esto es lo que suele faltar."
 
 **Guion:**
-> No cocino aparte. Como lo mismo que mi familia.
-> Durante años pensé que para bajar barriga tenía que comer distinto. Pechuga y arroz en un táper mientras los demás comían otra cosa. Me duraba una semana.
-> Ahora la olla es la misma. Lo que cambia es cómo me sirvo.
-> Primero la proteína y la verdura. Luego el resto, en una cantidad que se vea en el plato, no que lo tape.
-> Y sin repetir por inercia.
-> Comer en familia no es el problema. Es parte de la solución.
+> Si entrenas por la tarde y vas sin fuerza, mira lo que has comido a mediodía.
+> Muchos hombres que quieren bajar barriga hacen esto: a mediodía, solo ensalada, sin nada de hidrato. Y a las siete, al gimnasio, sin fuerza para nada.
+> Los hidratos son la gasolina del entreno. No hace falta quitarlos. Hace falta ponerlos donde sirven.
+> A mediodía, tu plato normal con su parte de arroz, patata, pan o pasta.
+> Si entre la comida y el entreno pasan muchas horas, algo pequeño una o dos horas antes: una fruta, un yogur, un bocadillo pequeño.
+> Y después del entreno, la cena con su proteína.
+> Comer para entrenar no es comer más. Es comer a la hora que toca.
 
-**Cierre:** Sígueme si quieres bajar barriga sin comer aparte.
-**Texto en pantalla:** "MISMA OLLA. OTRO PLATO"
-**Pie de post:** No cocino aparte: la olla es la misma, lo que cambia es cómo me sirvo. Proteína y verdura primero, el resto en una cantidad que se vea, y sin repetir por inercia. ¿Tú comes lo mismo que tu familia o te haces algo aparte?
+**Cierre:** Sígueme si quieres entrenar con fuerza sin vivir a dieta.
+**Texto en pantalla:** "EL HIDRATO, DONDE SIRVE"
+**Pie de post:** Si entrenas por la tarde, que la comida de mediodía lleve su arroz, patata, pan o pasta, y si pasan muchas horas, algo pequeño 1–2 horas antes. Comer para entrenar no es comer más: es comer a la hora que toca. Si tienes diabetes, el reparto de hidratos lo ves con tu médico. ¿A qué hora entrenas tú?
 
 ---
 
-### 25 · Día 10 · Semana 2 · YAPPING — "Me levantaba con dolores: lo primero que cambié" (apta anuncio)
-**Ángulo:** Dolores al levantarse — "A mi edad es normal levantarse oxidado." Versión nueva de "Me levantaba con dolores. No era la edad".
-**Mensaje central:** Lo primero que cambió las mañanas no fue descansar más, fue moverme más y mejor; con dolor fuerte, primero médico o fisio.
+### 25 · Día 10 · Semana 2 · YAPPING — "Mucho peso, medio recorrido: el error que más veo" (apta anuncio)
+**Ángulo:** Técnica / rol de entrenador — "Si no subo el peso, no avanzo."
+**Mensaje central:** Cargar de más y hacer medio recorrido parece progreso, pero no lo es; con menos peso y el recorrido completo que controlas trabajas más y cuidas las articulaciones.
 **Duración:** 40–50 s
-**Cómo grabarlo:** a cámara, recién levantado o en casa por la mañana, luz natural.
+**Cómo grabarlo:** en el gimnasio, en la prensa de piernas. Primero 2–3 repeticiones cortas con más peso (lo que no hay que hacer, sin pasarte: un peso con el que estés seguro), luego con menos peso y recorrido completo. Hablas a cámara entre una cosa y otra.
 
 **Ganchos (3 para trial reels):**
-1. "Me levantaba con dolores. Lo primero que cambié no fue lo que imaginas."
-2. "Tenía dolores al levantarme. No me ayudó descansar más."
-3. "La mayoría de hombres de 45 se levanta oxidado y cree que es para siempre."
+1. "El error que más veo en el gimnasio: mucho peso y medio recorrido."
+2. "Esto parece progreso. No lo es."
+3. "Quítale peso a la máquina. Te explico por qué vas a avanzar más."
 
 **Guion:**
-> Me levantaba con dolores. Lo primero que cambié no fue lo que imaginas.
-> Lo lógico era moverme menos para no hacerme daño. Y cuanto menos me movía, peor me levantaba.
-> [Dónde te dolía, con tus palabras: espalda, rodillas, cuello… Si no lo quieres decir, quita la frase.]
-> Lo primero que cambié fue esto: cinco minutos de movilidad al levantarme, caminar cada día y volver a la fuerza con pesos que controlaba.
-> No fue de un día para otro. [Cuánto tardaste en notarlo, si lo recuerdas.]
-> Y ojo: si el dolor es fuerte, baja a la pierna, te despierta por la noche o viene de un golpe, primero médico o fisio. Siempre.
-> Pero si es ese dolor de levantarte oxidado, muchas veces a tu cuerpo no le falta descanso. Le falta movimiento.
+> El error que más veo en el gimnasio: mucho peso y medio recorrido.
+> Mira. Esto es la prensa cargada hasta arriba bajando un palmo. Parece que mueves mucho.
+> Y esto, con menos peso, bajando hasta donde controlas sin dolor y subiendo sin rebotar.
+> La segunda suele dar más resultado. Y te deja más tranquilo con las rodillas y la espalda.
+> El número de la máquina no es lo que avanza. Lo que avanza es mover un poco más de peso con el mismo recorrido, semana a semana.
+> Así que si hoy haces medio recorrido, quítale peso. Haz el recorrido completo que controlas. Y desde ahí, sube.
+> Si en algún punto del recorrido hay dolor, eso lo mira un fisio.
 
-**Cierre:** Si quieres un plan adaptado a tus molestias, escríbeme PLAN.
-**Texto en pantalla:** "NO ME FALTABA DESCANSO. ME FALTABA MOVIMIENTO"
-**Pie de post:** "Tenía dolores al levantarme." Lo primero que cambié no fue descansar más: 5 minutos de movilidad al levantarme, caminar cada día y volver a la fuerza con pesos que controlaba. Dolor fuerte, que baja a la pierna o te despierta: médico o fisio. Si quieres un plan adaptado a tus molestias, escríbeme PLAN.
-
-**Fuentes, por si preguntan:** en el dolor lumbar común, las guías recomiendan mantenerse activo y el ejercicio por delante del reposo (Foster N. E. y cols., The Lancet, 2018). Cada caso es distinto: el dolor fuerte o con otros síntomas lo valora un profesional sanitario.
+**Cierre:** Sígueme para más correcciones de gimnasio en un minuto.
+**Texto en pantalla:** "MENOS PESO. RECORRIDO COMPLETO"
+**Pie de post:** Mucho peso y medio recorrido parece progreso, pero no lo es. Quítale peso, haz el recorrido completo que controlas sin dolor y sube desde ahí, semana a semana. ¿En qué ejercicio te pasa? Cuéntamelo y te respondo.
 
 ---
 
@@ -1142,52 +1147,57 @@ Vídeo educativo. Si tienes diabetes, tensión alta o tomas medicación, consult
 
 ---
 
-### 35 · Día 13 · Semana 2 · VOZ EN OFF — "Más fuerte. Más sano. Más presente." (apta anuncio)
-**Ángulo:** Padre ejemplo / porqué — "Esto no es por el físico." Versión nueva de "Esto no es por el físico".
-**Mensaje central:** Lo que te mueve no es el espejo: es la vida que quieres vivir y el ejemplo que das en casa.
-**Duración:** 25–35 s
-**Imágenes:** banco de recursos: entrenar al amanecer, caminar, cocinar, atarte las zapatillas, una puerta de casa abriéndose. Nadie de tu familia en plano.
+### 35 · Día 13 · Semana 2 · VOZ EN OFF — "Duermes ocho horas y te levantas reventado"
+**Ángulo:** Sueño / salud — "Duermo mis horas y me levanto como si no hubiera dormido."
+**Mensaje central:** Roncar fuerte, parar de respirar mientras duermes y caerte de sueño de día pueden ser señales de apnea del sueño, más frecuente en hombres, con los años y con barriga; no se arregla con café y lo valora el médico.
+**Duración:** 30–40 s
+**Imágenes:** banco de recursos: el despertador, sentarte en el borde de la cama, el primer café, un bostezo en el coche aparcado, caminar, entrenar. Nadie de tu familia en plano.
 
 **Ganchos (3 para trial reels):**
-1. "Más fuerte. Más sano. Más presente. Por eso entreno."
-2. "No entreno por el físico. Entreno por esto."
-3. "La mayoría cree que entrenar a los 48 es por vanidad."
+1. "Duermes ocho horas y te levantas reventado. Puede que no sea cansancio."
+2. "Roncar fuerte no es una broma de pareja. A veces es un aviso."
+3. "Tres señales de que tu sueño no te está descansando."
 
 **Guion:**
-> Más fuerte. Más sano. Más presente.
-> No entreno por el espejo. Entreno para levantarme sin dolores. Para llegar a casa con energía. Para no ser el que se queda atrás.
-> Para llegar a los 60 así. O mejor.
-> Y porque en casa no se aprende lo que dices. Se aprende lo que ven que haces.
-> Esto no es por el físico. Es por la vida que quiero vivir.
+> Duermes ocho horas y te levantas reventado. Puede que no sea cansancio.
+> Hay tres señales que conviene mirar.
+> Roncas fuerte, casi todas las noches.
+> Alguien te ha dicho que paras de respirar un momento mientras duermes.
+> Y de día te caes de sueño: en el sofá, en una reunión o, peor, conduciendo.
+> Si te ves en esto, puede ser apnea del sueño. Es más frecuente en hombres, con los años y con barriga. Y no se arregla con más café.
+> No es para asustarte ni para diagnosticarte. Es para que se lo cuentes a tu médico, que es quien lo valora.
+> Bajar barriga, moverte y beber menos alcohol suelen ayudar. Pero primero, el médico.
 
-**Cierre:** Sígueme si tú también entrenas por algo más que el espejo.
-**Texto en pantalla:** "MÁS FUERTE · MÁS SANO · MÁS PRESENTE"
-**Pie de post:** No entreno por el espejo. Entreno para levantarme sin dolores, llegar a casa con energía y llegar a los 60 así o mejor. Esto no es por el físico: es por la vida que quiero vivir. ¿Y tú, por qué lo harías?
+**Cierre:** Sígueme si quieres dormir para descansar, no solo para cumplir horas.
+**Texto en pantalla:** "RONCAS + TE CAES DE SUEÑO = MÉDICO"
+**Pie de post:** Roncar fuerte casi cada noche, parar de respirar mientras duermes y caerte de sueño de día pueden ser señales de apnea del sueño, más frecuente en hombres, con los años y con barriga. No se arregla con café: cuéntaselo a tu médico. Contenido educativo, no es un diagnóstico.
+
+**Fuentes, por si preguntan:** Senaratna C. V. y cols., "Prevalence of obstructive sleep apnea in the general population: a systematic review", Sleep Medicine Reviews, 2017: la apnea obstructiva del sueño es más frecuente en hombres, aumenta con la edad y con el sobrepeso. El diagnóstico lo hace el médico, normalmente con un estudio del sueño.
 
 ---
 
-### 36 · Día 14 · Semana 2 · YAPPING — "Esto no es para todo el mundo" (apta anuncio)
-**Ángulo:** Método / PLAN — "No sé si esto es para mí." Versión nueva de "Para quién es esto (y para quién no)".
-**Mensaje central:** Decir claro para quién no es hace que el que sí encaja se sienta llamado.
-**Duración:** 40–50 s
-**Cómo grabarlo:** a cámara, de pie, tono firme y tranquilo.
+### 36 · Día 14 · Semana 2 · YAPPING — "¿Pesas o cardio primero?" (apta anuncio)
+**Ángulo:** Preguntas frecuentes — "No sé si hacer primero pesas o cinta."
+**Mensaje central:** Si quieres fuerza, músculo y bajar barriga, primero las pesas, con energía; el cardio después, otro día o en forma de pasos. Con poco tiempo, la fuerza no se recorta.
+**Duración:** 35–45 s
+**Cómo grabarlo:** a cámara, en el gimnasio, con las máquinas de cardio detrás. Empiezas leyendo la pregunta en el móvil (sin enseñar la pantalla ni quién la hace).
 
 **Ganchos (3 para trial reels):**
-1. "Lo que hago no es para todo el mundo. Te digo para quién no es."
-2. "Hay hombres a los que les digo que no. Te cuento por qué."
-3. "La mayoría de programas son para todo el mundo. El mío no."
+1. "Una pregunta que me hacen mucho: ¿primero pesas o primero cardio?"
+2. "Cinta antes de las pesas: el orden que te está costando fuerza."
+3. "Si solo tienes 45 minutos en el gimnasio, esto va primero."
 
 **Guion:**
-> Lo que hago no es para todo el mundo. Te digo para quién no es.
-> No es para el que busca una pastilla mágica ni bajar diez kilos en un mes.
-> No es para el que quiere entrenar seis días y vivir a pechuga y arroz.
-> No es para el que no está dispuesto a poner dos o tres huecos a la semana.
-> Es para el padre de más de 40, con trabajo y familia, que quiere volver a sentirse fuerte, con energía y seguro de sí mismo. Y que quiere hacerlo bien, para que le dure.
-> Si eres ese, hablamos.
+> Una pregunta que me hacen mucho: ¿primero pesas o primero cardio?
+> Respuesta corta: si quieres fuerza, músculo y bajar barriga, primero las pesas.
+> Porque llegas con energía a lo que más te importa. Si te metes veinte minutos de cinta a tope antes, llegas a la sentadilla cansado y haces menos.
+> ¿Y el cardio? Después, si te queda tiempo. U otro día. O en forma de pasos durante la semana, que para un padre con poco tiempo es lo más fácil.
+> Calentar sí: cinco minutos suaves en la bici o en la cinta. Eso no es hacer cardio, es preparar el cuerpo.
+> Y si solo tienes 45 minutos, lo que no se recorta es la fuerza.
 
-**Cierre:** Si eres ese, escríbeme PLAN.
-**Texto en pantalla:** "NO ES PARA TODO EL MUNDO"
-**Pie de post:** No es para el que busca una pastilla mágica, ni para el que quiere vivir a dieta, ni para el que no puede poner 2–3 huecos a la semana. Es para el padre de más de 40 que quiere volver a sentirse fuerte, con energía y seguro, y que le dure. Si eres ese, escríbeme PLAN.
+**Cierre:** Si quieres que te monte el orden de tu entreno según tu tiempo, escríbeme PLAN.
+**Texto en pantalla:** "PRIMERO PESAS. LUEGO, PASOS"
+**Pie de post:** ¿Pesas o cardio primero? Si quieres fuerza, músculo y bajar barriga: primero pesas, con energía. Cardio después, otro día o en pasos. Calentar 5 minutos suave, sí. ¿Qué otra duda tienes del gimnasio? Déjamela en comentarios. Y si quieres que te monte el orden de tu entreno, escríbeme PLAN.
 
 ---
 
@@ -1221,7 +1231,7 @@ Vídeo educativo. Si tienes diabetes, tensión alta o tomas medicación, consult
 1. **Enlace para agendar** la llamada de diagnóstico que va en las descripciones de YouTube y en la secuencia PLAN (hoy, javifittrainer.com/Fuerteotravez). [confirmar]
 2. **Su día real de comida** para el YouTube 19 (desayuno, comida, merienda y cena) y sus **días y horas de entreno** para la pieza 11 y el YouTube 19. [confirmar]
 3. **El momento en que decidió cambiar** (YouTube 09) y **qué probó antes que no le funcionó** (YouTube 33). Si no lo quiere contar, se quita la frase. [confirmar]
-4. **Dónde le dolía y cuánto tardó en notarlo** (pieza 25). [confirmar]
+4. **Cómo hace el paso entre el trabajo y casa** (pieza 04), si lo hace. Si no, se quita la frase. [confirmar]
 5. **Qué pasaba en su vida a los 35** (pieza 16), solo lo que quiera contar. [confirmar]
 6. **Cuántos huecos para llamadas** abre cada semana (secuencia PLAN y Estados). [confirmar]
-7. **Sus 5 reels del plan anterior con más alcance y más mensajes**, para confirmar o cambiar los ángulos marcados como apta anuncio.
+7. **Sus 5 reels del plan anterior con más alcance y más mensajes**, para rehacer 2 o 3 como versión nueva y elegir mejor las apta anuncio.
